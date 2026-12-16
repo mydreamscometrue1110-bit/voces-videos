@@ -1,0 +1,39 @@
+{
+ "titulo": "¿Y si durmieras como un koala?",
+ "escena": "koala",
+ "tope_caracteres": 1700,
+ "previous_text": "¡Madre mía, tienes que escuchar esto!",
+ "pausa_max_s": 0.3,
+ "textos_desde": 75,
+ "lineas": [
+  {"who": "C", "texto": "¿Y si durmieras como un koala? Spoiler: solo estarías despierto un ratito al día.", "tts": "[excited] ¿Y si durmieras como un koala? Spoiler: solo estarías despierto un ratito al día."},
+  {"who": "C", "texto": "Un koala puede pasarse hasta veinte horas al día durmiendo o descansando.", "tts": "Un koala puede pasarse hasta veinte horas al día durmiendo o descansando."},
+  {"who": "C", "texto": "Te acuestas a las ocho de la tarde… y no te levantas hasta las cuatro de la tarde del día siguiente.", "tts": "Te acuestas a las ocho de la tarde… y no te levantas hasta las cuatro de la tarde del día siguiente."},
+  {"who": "C", "texto": "Te pierdes el cole entero. Y el recreo.", "tts": "Te pierdes el cole entero. Y el recreo."},
+  {"who": "C", "texto": "¿Por qué? Come hojas de eucalipto, que le dan muy poca energía. Así que la ahorra durmiendo.", "tts": "¿Por qué? Come hojas de eucalipto, que le dan muy poca energía. Así que la ahorra durmiendo."},
+  {"who": "C", "texto": "Y en todo el día se come más o menos medio kilo de hojas. Nada más.", "tts": "Y en todo el día se come más o menos medio kilo de hojas. Nada más."},
+  {"who": "C", "texto": "¿Qué poder animal quieres probar ahora? Te leo en comentarios.", "tts": "¿Qué poder animal quieres probar ahora? Te leo en comentarios."}
+ ],
+ "eventos": {
+  "gancho": "1:^", "koala": "2:^", "veinte": "2:veinte",
+  "acuestas": "3:^", "ocho": "3:ocho", "levantas": "3:levantas", "cuatro": "3:cuatro",
+  "cole": "4:^", "recreo": "4:recreo",
+  "porque": "5:^", "eucalipto": "5:eucalipto", "energia": "5:energía", "ahorra": "5:ahorra",
+  "dia": "6:^", "medio": "6:medio", "nada": "6:Nada", "cta": "7:^"
+ },
+ "textos": [
+  ["2:^", "KOALA"],
+  ["2:veinte", "HASTA 20 HORAS"],
+  ["3:ocho", "20:00 A DORMIR"],
+  ["3:cuatro", "16:00 ¿YA?"],
+  ["4:recreo", "¡SIN RECREO!"],
+  ["5:eucalipto", "SOLO EUCALIPTO"],
+  ["5:ahorra", "AHORRA ENERGÍA"],
+  ["6:medio", "½ KG DE HOJAS AL DÍA"],
+  ["7:^", "¿QUÉ PODER QUIERES?"]
+ ],
+ "tarjetas": [],
+ "checklist": {"items": [], "fin": "7:$"},
+ "sfx": [["1:^", "whoosh", 0.35], ["2:veinte", "pop", 0.35], ["3:cuatro", "whoosh", 0.4], ["4:recreo", "golpe", 0.4], ["6:medio", "pop", 0.35], ["7:^-4f", "pop", 0.3]],
+ "musica": {"pista": "/home/user/videos/musica/koala.wav", "bajo_voz_db": 17, "desde": 0, "fade_final": 0.3}
+}

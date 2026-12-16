@@ -1,0 +1,140 @@
+{
+ "titulo": "¿Cuántas abejas hacen falta para llenar un bote de miel?",
+ "escena": "abejas",
+ "tope_caracteres": 1700,
+ "previous_text": "¡Madre mía, tienes que escuchar esto!",
+ "pausa_max_s": 0.3,
+ "textos_desde": 75,
+ "lineas": [
+  {
+   "who": "C",
+   "texto": "¿Y si tuvieras que llenar tú un bote de miel… siendo una abeja? Spoiler: no te da la vida.",
+   "tts": "[excited] ¿Y si tuvieras que llenar tú un bote de miel… siendo una abeja? Spoiler: no te da la vida."
+  },
+  {
+   "who": "C",
+   "texto": "En toda tu vida de abeja fabricarías solo una doceava parte de una cucharadita. Esto. Nada más.",
+   "tts": "En toda tu vida de abeja fabricarías solo una doceava parte de una cucharadita. Esto. Nada más."
+  },
+  {
+   "who": "C",
+   "texto": "Para llenar una cucharadita entera hacen falta doce abejas trabajando toda su vida.",
+   "tts": "Para llenar una cucharadita entera hacen falta doce abejas trabajando toda su vida."
+  },
+  {
+   "who": "C",
+   "texto": "¿Y para este bote de medio kilo? Casi ochocientas abejas. Tú no llegas ni a la tapa.",
+   "tts": "¿Y para este bote de medio kilo? Casi ochocientas abejas. Tú no llegas ni a la tapa."
+  },
+  {
+   "who": "C",
+   "texto": "Entre todas visitáis unos dos millones de flores y voláis más de ochenta y ocho mil kilómetros. ¡Más de dos vueltas al mundo!",
+   "tts": "Entre todas visitáis unos dos millones de flores y voláis más de ochenta y ocho mil kilómetros. ¡Más de dos vueltas al mundo!"
+  },
+  {
+   "who": "C",
+   "texto": "Y todo eso viviendo solo unas seis semanas en verano.",
+   "tts": "Y todo eso viviendo solo unas seis semanas en verano."
+  },
+  {
+   "who": "C",
+   "texto": "¿Qué animal quieres ser ahora? Te leo en comentarios.",
+   "tts": "¿Qué animal quieres ser ahora? Te leo en comentarios."
+  }
+ ],
+ "eventos": {
+  "gancho": "1:^",
+  "una": "2:^",
+  "gota": "2:Esto",
+  "doce": "3:^",
+  "doce_n": "3:doce",
+  "bote": "4:^",
+  "ocho": "4:ochocientas",
+  "flores": "5:^",
+  "km": "5:kilómetros",
+  "vueltas": "5:vueltas",
+  "vida": "6:^",
+  "semanas": "6:semanas",
+  "cta": "7:^"
+ },
+ "textos": [
+  [
+   "2:^",
+   "1 ABEJA = 1/12 CUCHARADITA"
+  ],
+  [
+   "3:^",
+   "1 CUCHARADITA"
+  ],
+  [
+   "3:doce",
+   "12 ABEJAS"
+  ],
+  [
+   "4:^",
+   "BOTE DE 1/2 KILO"
+  ],
+  [
+   "4:ochocientas",
+   "~800 ABEJAS"
+  ],
+  [
+   "5:^",
+   "2 MILLONES DE FLORES"
+  ],
+  [
+   "5:kilómetros",
+   "+88.000 KM"
+  ],
+  [
+   "5:vueltas",
+   "¡2 VUELTAS AL MUNDO!"
+  ],
+  [
+   "6:semanas",
+   "VIVE ~6 SEMANAS"
+  ],
+  [
+   "7:^",
+   "¿QUÉ ANIMAL SERÁS?"
+  ]
+ ],
+ "tarjetas": [],
+ "checklist": {
+  "items": [],
+  "fin": "7:$"
+ },
+ "sfx": [
+  [
+   "1:^",
+   "whoosh",
+   0.35
+  ],
+  [
+   "3:doce",
+   "pop",
+   0.35
+  ],
+  [
+   "4:ochocientas",
+   "golpe",
+   0.4
+  ],
+  [
+   "5:vueltas",
+   "whoosh",
+   0.45
+  ],
+  [
+   "7:^-4f",
+   "pop",
+   0.3
+  ]
+ ],
+ "musica": {
+  "pista": "/home/user/videos/musica/abejas.wav",
+  "bajo_voz_db": 17,
+  "desde": 0,
+  "fade_final": 0.3
+ }
+}

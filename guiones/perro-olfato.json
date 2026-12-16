@@ -1,0 +1,134 @@
+{
+ "titulo": "¿Y si tuvieras la nariz de un perro?",
+ "escena": "perro",
+ "tope_caracteres": 1700,
+ "previous_text": "¡Madre mía, tienes que escuchar esto!",
+ "pausa_max_s": 0.3,
+ "textos_desde": 75,
+ "lineas": [
+  {
+   "who": "C",
+   "texto": "¿Y si tuvieras la nariz de un perro? Spoiler: nadie podría volver a esconderte el chocolate.",
+   "tts": "[excited] ¿Y si tuvieras la nariz de un perro? Spoiler: nadie podría volver a esconderte el chocolate."
+  },
+  {
+   "who": "C",
+   "texto": "Los científicos calculan que su olfato es entre diez mil y cien mil veces más fino que el nuestro.",
+   "tts": "Los científicos calculan que su olfato es entre diez mil y cien mil veces más fino que el nuestro."
+  },
+  {
+   "who": "C",
+   "texto": "Tiene hasta trescientos millones de detectores de olor en la nariz. Tú, unos seis millones.",
+   "tts": "Tiene hasta trescientos millones de detectores de olor en la nariz. Tú, unos seis millones."
+  },
+  {
+   "who": "C",
+   "texto": "Una experta en perros calcula que notaría una cucharadita de azúcar… en dos piscinas olímpicas de agua.",
+   "tts": "Una experta en perros calcula que notaría una cucharadita de azúcar… en dos piscinas olímpicas de agua."
+  },
+  {
+   "who": "C",
+   "texto": "Así que tu madre esconde el chocolate en el último armario… y tú lo hueles desde la puerta.",
+   "tts": "Así que tu madre esconde el chocolate en el último armario… y tú lo hueles desde la puerta."
+  },
+  {
+   "who": "C",
+   "texto": "¿Qué poder animal quieres probar ahora? Te leo en comentarios.",
+   "tts": "¿Qué poder animal quieres probar ahora? Te leo en comentarios."
+  }
+ ],
+ "eventos": {
+  "gancho": "1:^",
+  "cientificos": "2:^",
+  "diezmil": "2:diez",
+  "cienmil": "2:cien",
+  "nuestro": "2:nuestro",
+  "tiene": "3:^",
+  "trescientos": "3:trescientos",
+  "nariz": "3:nariz",
+  "tu": "3:Tú",
+  "seis": "3:seis",
+  "experta": "4:^",
+  "cucharadita": "4:cucharadita",
+  "piscinas": "4:piscinas",
+  "agua": "4:agua",
+  "asi": "5:^",
+  "armario": "5:armario",
+  "hueles": "5:hueles",
+  "puerta": "5:puerta",
+  "cta": "6:^"
+ },
+ "textos": [
+  [
+   "2:diez",
+   "×10.000 A ×100.000"
+  ],
+  [
+   "3:trescientos",
+   "PERRO: 300 MILLONES"
+  ],
+  [
+   "3:Tú",
+   "TÚ: 6 MILLONES"
+  ],
+  [
+   "4:cucharadita",
+   "1 CUCHARADITA DE AZÚCAR"
+  ],
+  [
+   "4:piscinas",
+   "EN 2 PISCINAS OLÍMPICAS"
+  ],
+  [
+   "5:hueles",
+   "¡PILLADO!"
+  ],
+  [
+   "6:^",
+   "¿QUÉ PODER QUIERES?"
+  ]
+ ],
+ "tarjetas": [],
+ "checklist": {
+  "items": [],
+  "fin": "6:$"
+ },
+ "sfx": [
+  [
+   "1:^",
+   "whoosh",
+   0.35
+  ],
+  [
+   "2:cien",
+   "pop",
+   0.35
+  ],
+  [
+   "3:Tú",
+   "golpe",
+   0.35
+  ],
+  [
+   "4:piscinas",
+   "whoosh",
+   0.4
+  ],
+  [
+   "5:hueles",
+   "pop",
+   0.4
+  ],
+  [
+   "6:^-4f",
+   "pop",
+   0.3
+  ]
+ ],
+ "musica": {
+  "pista": "/home/user/videos/musica/perro.wav",
+  "bajo_voz_db": 17,
+  "desde": 0,
+  "fade_final": 0.3
+ }
+}
