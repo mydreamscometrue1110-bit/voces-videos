@@ -1,0 +1,76 @@
+{
+ "titulo": "León contra leona: ¿quién caza de verdad?",
+ "escena": "leon_rey",
+ "tope_caracteres": 1700,
+ "previous_text": "¡Madre mía, tienes que escuchar esto!",
+ "pausa_max_s": 0.3,
+ "textos_desde": 75,
+ "lineas": [
+  {
+   "who": "C",
+   "texto": "León contra leona: ¿quién trae la comida a casa? Spoiler: él no.",
+   "tts": "[excited] León contra leona: ¿quién trae la comida a casa? Spoiler: él no."
+  },
+  {
+   "who": "C",
+   "texto": "Las que cazan son ellas. Van en grupo y hacen la gran mayoría de las cacerías.",
+   "tts": "[excited] Las que cazan son ellas. Van en grupo y hacen la gran mayoría de las cacerías."
+  },
+  {
+   "who": "C",
+   "texto": "¿Y el macho? Defiende el territorio… y cuando hay comida, come primero.",
+   "tts": "¿Y el macho? Defiende el territorio… y cuando hay comida, come primero."
+  },
+  {
+   "who": "C",
+   "texto": "Y otra cosa: ni siquiera vive en la selva.",
+   "tts": "Y otra cosa: ni siquiera vive en la selva."
+  },
+  {
+   "who": "C",
+   "texto": "Vive en la sabana: hierba alta, pocos árboles y mucho sol.",
+   "tts": "Vive en la sabana: hierba alta, pocos árboles y mucho sol."
+  },
+  {
+   "who": "C",
+   "texto": "Así que el rey de la selva… ni es de la selva, ni caza. Etiqueta al vago de tu grupo.",
+   "tts": "Así que el rey de la selva… ni es de la selva, ni caza. Etiqueta al vago de tu grupo."
+  }
+ ],
+ "textos": [
+  [
+   "1:^",
+   "¿QUIÉN CAZA?"
+  ],
+  [
+   "2:^",
+   "LAS LEONAS"
+  ],
+  [
+   "3:^",
+   "ÉL COME PRIMERO"
+  ],
+  [
+   "4:^",
+   "NI EN LA SELVA"
+  ],
+  [
+   "5:^",
+   "SABANA"
+  ],
+  [
+   "6:^",
+   "ETIQUETA AL VAGO"
+  ]
+ ],
+ "eventos": {},
+ "sfx": [
+  [
+   "1:^",
+   "whoosh",
+   0.4
+  ]
+ ],
+ "tarjetas": [],
+ "checklist": []
+}

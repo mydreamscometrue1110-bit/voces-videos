@@ -1,0 +1,16 @@
+{
+ "total": 0,
+ "llamadas": [],
+ "total_es": 423,
+ "llamadas_es": [
+  {
+   "linea": 1,
+   "who": "C",
+   "texto": "[excited] León contra leona: ¿quién trae la comida a casa? Spoiler: él no. [excited] Las que cazan son ellas. Van en grupo y hacen la gran mayoría de las cacerías. ¿Y el macho? Defiende el territorio… y cuando hay comida, come primero. Y otra cosa: ni siquiera vive en la selva. Vive en la sabana: hierba alta, pocos árboles y mucho sol. Así que el rey de la selva… ni es de la selva, ni caza. Etiqueta al vago de tu grupo.",
+   "caracteres": 423,
+   "modelo": "eleven_v4",
+   "seed": 89931858,
+   "fecha": "2026-12-16 22:52"
+  }
+ ]
+}
