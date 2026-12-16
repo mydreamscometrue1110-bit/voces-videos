@@ -1,0 +1,76 @@
+{
+ "titulo": "¿Y si pudieras oír con los pies?",
+ "escena": "elefante_pies",
+ "tope_caracteres": 1700,
+ "previous_text": "¡Madre mía, tienes que escuchar esto!",
+ "pausa_max_s": 0.3,
+ "textos_desde": 75,
+ "lineas": [
+  {
+   "who": "C",
+   "texto": "¿Y si pudieras oír con los pies? Spoiler: los elefantes ya lo hacen.",
+   "tts": "[excited] ¿Y si pudieras oír con los pies? Spoiler: los elefantes ya lo hacen."
+  },
+  {
+   "who": "C",
+   "texto": "Cuando un elefante llama a otro, hace un ruido tan grave que tú casi ni lo oyes.",
+   "tts": "Cuando un elefante llama a otro, hace un ruido tan grave que tú casi ni lo oyes."
+  },
+  {
+   "who": "C",
+   "texto": "Ese ruido viaja por el suelo como un pequeño terremoto… ¡a más de dos kilómetros!",
+   "tts": "[excited] Ese ruido viaja por el suelo como un pequeño terremoto… ¡a más de dos kilómetros!"
+  },
+  {
+   "who": "C",
+   "texto": "Los otros lo notan en las patas: tienen sensores en las plantas de los pies.",
+   "tts": "Los otros lo notan en las patas: tienen sensores en las plantas de los pies."
+  },
+  {
+   "who": "C",
+   "texto": "Tú, descalzo, notarías a un amigo llamándote… desde dos kilómetros.",
+   "tts": "Tú, descalzo, notarías a un amigo llamándote… desde dos kilómetros."
+  },
+  {
+   "who": "C",
+   "texto": "Por eso a veces se quedan quietos, con una pata levantada. Así que quítate los zapatos… y escucha.",
+   "tts": "Por eso a veces se quedan quietos, con una pata levantada. Así que quítate los zapatos… y escucha."
+  }
+ ],
+ "textos": [
+  [
+   "1:^",
+   "¿OÍR CON LOS PIES?"
+  ],
+  [
+   "2:^",
+   "RUIDO SUPERGRAVE"
+  ],
+  [
+   "3:^",
+   "+2 KM POR EL SUELO"
+  ],
+  [
+   "4:^",
+   "SENSORES EN LOS PIES"
+  ],
+  [
+   "5:^",
+   "A 2 KM"
+  ],
+  [
+   "6:^",
+   "¿LO OYES?"
+  ]
+ ],
+ "eventos": {},
+ "sfx": [
+  [
+   "1:^",
+   "whoosh",
+   0.4
+  ]
+ ],
+ "tarjetas": [],
+ "checklist": []
+}

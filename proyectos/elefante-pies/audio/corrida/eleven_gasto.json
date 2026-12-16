@@ -1,0 +1,16 @@
+{
+ "total": 0,
+ "llamadas": [],
+ "total_es": 495,
+ "llamadas_es": [
+  {
+   "linea": 1,
+   "who": "C",
+   "texto": "[excited] ¿Y si pudieras oír con los pies? Spoiler: los elefantes ya lo hacen. Cuando un elefante llama a otro, hace un ruido tan grave que tú casi ni lo oyes. [excited] Ese ruido viaja por el suelo como un pequeño terremoto… ¡a más de dos kilómetros! Los otros lo notan en las patas: tienen sensores en las plantas de los pies. Tú, descalzo, notarías a un amigo llamándote… desde dos kilómetros. Por eso a veces se quedan quietos, con una pata levantada. Así que quítate los zapatos… y escucha.",
+   "caracteres": 495,
+   "modelo": "eleven_v4",
+   "seed": 1377005542,
+   "fecha": "2026-12-16 22:48"
+  }
+ ]
+}

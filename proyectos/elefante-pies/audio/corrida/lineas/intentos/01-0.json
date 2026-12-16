@@ -1,0 +1,13 @@
+{
+ "texto": "[excited] ¿Y si pudieras oír con los pies? Spoiler: los elefantes ya lo hacen. Cuando un elefante llama a otro, hace un ruido tan grave que tú casi ni lo oyes. [excited] Ese ruido viaja por el suelo como un pequeño terremoto… ¡a más de dos kilómetros! Los otros lo notan en las patas: tienen sensores en las plantas de los pies. Tú, descalzo, notarías a un amigo llamándote… desde dos kilómetros. Por eso a veces se quedan quietos, con una pata levantada. Así que quítate los zapatos… y escucha.",
+ "guion": "¿Y si pudieras oír con los pies? Spoiler: los elefantes ya lo hacen. Cuando un elefante llama a otro, hace un ruido tan grave que tú casi ni lo oyes. Ese ruido viaja por el suelo como un pequeño terremoto… ¡a más de dos kilómetros! Los otros lo notan en las patas: tienen sensores en las plantas de los pies. Tú, descalzo, notarías a un amigo llamándote… desde dos kilómetros. Por eso a veces se quedan quietos, con una pata levantada. Así que quítate los zapatos… y escucha.",
+ "modelo": "eleven_v4",
+ "seed": 1377005542,
+ "ajustes": {
+  "stability": 0.5,
+  "similarity_boost": 0.85
+ },
+ "who": "C",
+ "voz": "TX3LPaxmHKxFdv7VOQHJ",
+ "lang": "es"
+}
