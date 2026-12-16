@@ -1,5 +1,5 @@
 {
- "titulo": "El cocodrilo NO puede sacar la lengua",
+ "titulo": "¿Y si abrieras la boca bajo el agua como un cocodrilo?",
  "escena": "cocodrilo_lengua",
  "tope_caracteres": 1700,
  "previous_text": "¡Madre mía, tienes que escuchar esto!",
@@ -8,28 +8,18 @@
  "lineas": [
   {
    "who": "C",
-   "texto": "El cocodrilo no puede sacar la lengua. Ni un poquito.",
-   "tts": "[excited] El cocodrilo no puede sacar la lengua. Ni un poquito."
+   "texto": "¿Y si abrieras la boca debajo del agua como un cocodrilo? Spoiler: tú te tragas la piscina. Él, ni una gota.",
+   "tts": "[excited] ¿Y si abrieras la boca debajo del agua como un cocodrilo? Spoiler: tú te tragas la piscina. Él, ni una gota."
   },
   {
    "who": "C",
-   "texto": "La tiene sujeta al fondo de la boca. Por mucho que lo intente, no sale.",
-   "tts": "La tiene sujeta al fondo de la boca. Por mucho que lo intente, no sale."
+   "texto": "Detrás de la lengua tiene una puerta: la válvula del paladar.",
+   "tts": "Detrás de la lengua tiene una puerta: la válvula del paladar."
   },
   {
    "who": "C",
-   "texto": "Pero esa lengua esconde un truco.",
-   "tts": "Pero esa lengua esconde un truco."
-  },
-  {
-   "who": "C",
-   "texto": "Detrás de ella tiene una especie de puerta: la válvula del paladar.",
-   "tts": "Detrás de ella tiene una especie de puerta: la válvula del paladar."
-  },
-  {
-   "who": "C",
-   "texto": "¡Cuando se cierra, puede abrir la boca bajo el agua sin tragarse el río!",
-   "tts": "[excited] ¡Cuando se cierra, puede abrir la boca bajo el agua sin tragarse el río!"
+   "texto": "La cierra… y puede abrir la boca bajo el agua sin tragarse el río.",
+   "tts": "[excited] La cierra… y puede abrir la boca bajo el agua sin tragarse el río."
   },
   {
    "who": "C",
@@ -38,37 +28,38 @@
   },
   {
    "who": "C",
-   "texto": "¿Tú puedes tocarte la nariz con la lengua? Dímelo en comentarios.",
-   "tts": "¿Tú puedes tocarte la nariz con la lengua? Dímelo en comentarios."
+   "texto": "Pero hay algo que tú puedes hacer y él no: sacar la lengua. La tiene pegada al fondo de la boca.",
+   "tts": "Pero hay algo que tú puedes hacer y él no: sacar la lengua. La tiene pegada al fondo de la boca."
+  },
+  {
+   "who": "C",
+   "texto": "Así que saca la lengua… y ahora imagina que abres la boca debajo del agua.",
+   "tts": "Así que saca la lengua… y ahora imagina que abres la boca debajo del agua."
   }
  ],
  "textos": [
   [
    "1:^",
-   "¿SACA LA LENGUA?"
+   "¿BOCA ABIERTA BAJO EL AGUA?"
   ],
   [
    "2:^",
-   "SUJETA AL FONDO"
-  ],
-  [
-   "3:^",
-   "UN TRUCO"
-  ],
-  [
-   "4:^",
    "VÁLVULA DEL PALADAR"
   ],
   [
-   "5:^",
-   "BOCA ABIERTA BAJO EL AGUA"
+   "3:^",
+   "NI UNA GOTA"
   ],
   [
-   "6:^",
+   "4:^",
    "NO SE AHOGA"
   ],
   [
-   "7:^",
+   "5:^",
+   "NO PUEDE SACAR LA LENGUA"
+  ],
+  [
+   "6:^",
    "¿Y TÚ?"
   ]
  ],

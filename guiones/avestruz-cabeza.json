@@ -1,5 +1,5 @@
 {
- "titulo": "El avestruz NO esconde la cabeza",
+ "titulo": "¿Qué pasa si metes la cabeza bajo tierra como el avestruz?",
  "escena": "avestruz_cabeza",
  "tope_caracteres": 1700,
  "previous_text": "¡Madre mía, tienes que escuchar esto!",
@@ -8,23 +8,23 @@
  "lineas": [
   {
    "who": "C",
-   "texto": "El avestruz no esconde la cabeza bajo tierra. Nunca.",
-   "tts": "[excited] El avestruz no esconde la cabeza bajo tierra. Nunca."
+   "texto": "¿Qué pasa si metes la cabeza bajo tierra como dicen que hace el avestruz? Spoiler: te ahogas. Y él también.",
+   "tts": "[excited] ¿Qué pasa si metes la cabeza bajo tierra como dicen que hace el avestruz? Spoiler: te ahogas. Y él también."
   },
   {
    "who": "C",
-   "texto": "Si lo hiciera, no podría respirar. Se ahogaría.",
-   "tts": "Si lo hiciera, no podría respirar. Se ahogaría."
+   "texto": "Por eso no lo hace. Nunca.",
+   "tts": "Por eso no lo hace. Nunca."
   },
   {
    "who": "C",
-   "texto": "Entonces, ¿de dónde sale el mito?",
-   "tts": "Entonces, ¿de dónde sale el mito?"
+   "texto": "Entonces, ¿qué está haciendo en esa foto tan famosa?",
+   "tts": "Entonces, ¿qué está haciendo en esa foto tan famosa?"
   },
   {
    "who": "C",
-   "texto": "El avestruz cava su nido en el suelo, un agujero poco profundo.",
-   "tts": "El avestruz cava su nido en el suelo, un agujero poco profundo."
+   "texto": "Cava su nido en el suelo: un agujero poco profundo.",
+   "tts": "Cava su nido en el suelo: un agujero poco profundo."
   },
   {
    "who": "C",
@@ -33,31 +33,26 @@
   },
   {
    "who": "C",
-   "texto": "Desde lejos parece que tiene la cabeza enterrada. Pero solo está cuidando a sus crías.",
-   "tts": "Desde lejos parece que tiene la cabeza enterrada. Pero solo está cuidando a sus crías."
-  },
-  {
-   "who": "C",
-   "texto": "¿Tú también te lo creías? Dímelo en comentarios.",
-   "tts": "¿Tú también te lo creías? Dímelo en comentarios."
+   "texto": "Desde lejos parece que se ha enterrado… pero solo está cuidando a sus crías. Etiqueta al que se lo creía.",
+   "tts": "Desde lejos parece que se ha enterrado… pero solo está cuidando a sus crías. Etiqueta al que se lo creía."
   }
  ],
  "textos": [
   [
    "1:^",
-   "NO ESCONDE LA CABEZA"
+   "¿CABEZA BAJO TIERRA?"
   ],
   [
    "2:^",
-   "SE AHOGARÍA"
+   "NUNCA"
   ],
   [
    "3:^",
-   "¿Y EL MITO?"
+   "¿ENTONCES?"
   ],
   [
    "4:^",
-   "NIDO EN EL SUELO"
+   "SU NIDO"
   ],
   [
    "5:^",
@@ -65,11 +60,7 @@
   ],
   [
    "6:^",
-   "CUIDANDO A SUS CRÍAS"
-  ],
-  [
-   "7:^",
-   "¿TE LO CREÍAS?"
+   "ETIQUETA AL QUE SE LO CREÍA"
   ]
  ],
  "eventos": {},

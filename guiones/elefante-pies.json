@@ -1,5 +1,5 @@
 {
- "titulo": "Los elefantes oyen con los pies",
+ "titulo": "¿Y si pudieras oír con los pies?",
  "escena": "elefante_pies",
  "tope_caracteres": 1700,
  "previous_text": "¡Madre mía, tienes que escuchar esto!",
@@ -8,8 +8,8 @@
  "lineas": [
   {
    "who": "C",
-   "texto": "Los elefantes pueden oír… con los pies.",
-   "tts": "[excited] Los elefantes pueden oír… con los pies."
+   "texto": "¿Y si pudieras oír con los pies? Spoiler: los elefantes ya lo hacen.",
+   "tts": "[excited] ¿Y si pudieras oír con los pies? Spoiler: los elefantes ya lo hacen."
   },
   {
    "who": "C",
@@ -18,34 +18,29 @@
   },
   {
    "who": "C",
-   "texto": "Ese ruido viaja por el aire… y también por el suelo, como un pequeño terremoto.",
-   "tts": "Ese ruido viaja por el aire… y también por el suelo, como un pequeño terremoto."
+   "texto": "Ese ruido viaja por el suelo como un pequeño terremoto… ¡a más de dos kilómetros!",
+   "tts": "[excited] Ese ruido viaja por el suelo como un pequeño terremoto… ¡a más de dos kilómetros!"
   },
   {
    "who": "C",
-   "texto": "¡Y por el suelo puede llegar a más de dos kilómetros!",
-   "tts": "[excited] ¡Y por el suelo puede llegar a más de dos kilómetros!"
+   "texto": "Los otros lo notan en las patas: tienen sensores en las plantas de los pies.",
+   "tts": "Los otros lo notan en las patas: tienen sensores en las plantas de los pies."
   },
   {
    "who": "C",
-   "texto": "Los otros elefantes lo notan en las patas. Tienen sensores en las plantas de los pies.",
-   "tts": "Los otros elefantes lo notan en las patas. Tienen sensores en las plantas de los pies."
+   "texto": "Tú, descalzo, notarías a un amigo llamándote… desde dos kilómetros.",
+   "tts": "Tú, descalzo, notarías a un amigo llamándote… desde dos kilómetros."
   },
   {
    "who": "C",
-   "texto": "Por eso a veces se quedan quietos, con una pata levantada… escuchando el suelo.",
-   "tts": "Por eso a veces se quedan quietos, con una pata levantada… escuchando el suelo."
-  },
-  {
-   "who": "C",
-   "texto": "¿Qué animal quieres que pruebe ahora? Te leo en comentarios.",
-   "tts": "¿Qué animal quieres que pruebe ahora? Te leo en comentarios."
+   "texto": "Por eso a veces se quedan quietos, con una pata levantada. Así que quítate los zapatos… y escucha.",
+   "tts": "Por eso a veces se quedan quietos, con una pata levantada. Así que quítate los zapatos… y escucha."
   }
  ],
  "textos": [
   [
    "1:^",
-   "¿OYEN CON LOS PIES?"
+   "¿OÍR CON LOS PIES?"
   ],
   [
    "2:^",
@@ -53,23 +48,19 @@
   ],
   [
    "3:^",
-   "VIAJA POR EL SUELO"
+   "+2 KM POR EL SUELO"
   ],
   [
    "4:^",
-   "+2 KM"
-  ],
-  [
-   "5:^",
    "SENSORES EN LOS PIES"
   ],
   [
-   "6:^",
-   "ESCUCHANDO EL SUELO"
+   "5:^",
+   "A 2 KM"
   ],
   [
-   "7:^",
-   "¿QUÉ ANIMAL SIGUE?"
+   "6:^",
+   "¿LO OYES?"
   ]
  ],
  "eventos": {},
