@@ -2,12 +2,12 @@
  "texto": "[excited] ¿Y si durmieras como un koala? Spoiler: solo estarías despierto un ratito al día. Un koala puede pasarse hasta veinte horas al día durmiendo o descansando. Te acuestas a las ocho de la tarde… y no te levantas hasta las cuatro de la tarde del día siguiente. Te pierdes el cole entero. Y el recreo. ¿Por qué? Come hojas de eucalipto, que le dan muy poca energía. Así que la ahorra durmiendo. Y en todo el día se come más o menos medio kilo de hojas. Nada más. ¿Qué poder animal quieres probar ahora? Te leo en comentarios.",
  "guion": "¿Y si durmieras como un koala? Spoiler: solo estarías despierto un ratito al día. Un koala puede pasarse hasta veinte horas al día durmiendo o descansando. Te acuestas a las ocho de la tarde… y no te levantas hasta las cuatro de la tarde del día siguiente. Te pierdes el cole entero. Y el recreo. ¿Por qué? Come hojas de eucalipto, que le dan muy poca energía. Así que la ahorra durmiendo. Y en todo el día se come más o menos medio kilo de hojas. Nada más. ¿Qué poder animal quieres probar ahora? Te leo en comentarios.",
  "modelo": "eleven_v4",
- "seed": 1185870658,
+ "seed": 645253655,
  "ajustes": {
   "stability": 0.5,
   "similarity_boost": 0.85
  },
  "who": "C",
- "voz": "EXAVITQu4vr4xnSDxMaL",
+ "voz": "TX3LPaxmHKxFdv7VOQHJ",
  "lang": "es"
 }
