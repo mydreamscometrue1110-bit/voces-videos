@@ -17,7 +17,7 @@ La otra sesión (la que renderiza los vídeos) no puede usarla, así que aquí s
    La herramienta llama a `api.elevenlabs.io`. Si el secreto está guardado para `api.us.elevenlabs.io`,
    cambia el host en `herramienta/motor/herramientas/eleven_es.py` (las 2 URL) a `api.us.elevenlabs.io`.
    Si da 401/403, prueba con el otro host.
-3. Para cada guion de `guiones/` (todos los .json de guiones/; primero zifio-buceo, topo-tunel, aguila-escondite, koala-dormir, perro-olfato, abejas-miel, huevo-avestruz; luego hipo-sudor, elefante-pies, avestruz-cabeza, leon-rey):
+3. Para cada guion de `guiones/` (todos los .json de guiones/; primero zifio-buceo, topo-tunel, aguila-escondite, koala-dormir, perro-olfato, abejas-miel, huevo-avestruz; luego cocodrilo-lengua, elefante-pies, avestruz-cabeza, leon-rey):
    ```bash
    p=zifio-buceo
    mkdir -p proyectos/$p && cp guiones/$p.json proyectos/$p/guion.json
