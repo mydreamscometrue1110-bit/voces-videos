@@ -1,19 +1,63 @@
 {
  "ok": true,
- "sha1": "afad2b63c1fc27ebb31bb9f5bf2ca04ace6a3b88",
+ "sha1": "d6cef3992a6619a3d069194504f43c80ce0d63bc",
  "modelo": "eleven_v4",
- "literal": "El cocodrilo no puede sacar la lengua, ni un poquito. La tiene sujeta al fondo de la boca. Por mucho que lo intente, no sale. Pero esa lengua esconde un truco. Detrás de ella tiene una especie de puerta, la válvula del paladar. Cuando se cierra, puede abrir la boca bajo el agua sin tragarse el río. Así sujeta a su presa sumergida y no se ahoga. ¿Tú puedes tocarte la nariz con la lengua? Dímelo en comentarios.",
+ "literal": "¿Y si abrieras la boca debajo del agua como un cocodrilo? Spoiler, tú te tragas la piscina. Él ni una gota. Detrás de la lengua tiene una puerta, la válvula del paladar. La cierra y puede abrir la boca bajo el agua sin tragarse el río. Así sujeta a su presa sumergida y no se ahoga. Pero hay algo que tú puedes hacer y él no. Sacar la lengua. La tiene pegada al fondo de la boca. Así que saca la lengua y ahora imagina que abres la boca debajo del agua.",
  "fallas": [],
  "motivos": [],
  "aceptadas": [
   {
    "oido": [
-    "El"
+    "Gracias"
+   ],
+   "guion": [],
+   "razon": "sin energía de voz en 30.08-30.14 s: Whisper la inventó en silencio"
+  },
+  {
+   "oido": [
+    "por"
+   ],
+   "guion": [],
+   "razon": "sin energía de voz en 30.14-30.20 s: Whisper la inventó en silencio"
+  },
+  {
+   "oido": [
+    "ver"
+   ],
+   "guion": [],
+   "razon": "sin energía de voz en 30.20-30.52 s: Whisper la inventó en silencio"
+  },
+  {
+   "oido": [
+    "el"
+   ],
+   "guion": [],
+   "razon": "sin energía de voz en 30.52-30.54 s: Whisper la inventó en silencio"
+  },
+  {
+   "oido": [
+    "video."
+   ],
+   "guion": [],
+   "razon": "sin energía de voz en 30.54-30.56 s: Whisper la inventó en silencio"
+  },
+  {
+   "oido": [
+    "¿Y"
    ],
    "guion": [
-    "El"
+    "¿Y"
    ],
-   "razon": "marca de 0.54 s pero 0.14 s de voz continua: es la pausa, no una vocal alargada"
+   "razon": "marca de 0.48 s pero 0.07 s de voz continua: es la pausa, no una vocal alargada"
+  },
+  {
+   "oido": [
+    "y"
+   ],
+   "guion": [
+    "y"
+   ],
+   "razon": "marca de 0.48 s pero 0.21 s de voz continua: es la pausa, no una vocal alargada"
   },
   {
    "oido": [
@@ -22,495 +66,609 @@
    "guion": [
     "Pero"
    ],
-   "razon": "marca de 0.46 s pero 0.27 s de voz continua: es la pausa, no una vocal alargada"
+   "razon": "marca de 0.48 s pero 0.32 s de voz continua: es la pausa, no una vocal alargada"
   },
   {
    "oido": [
-    "Así"
+    "y"
    ],
    "guion": [
-    "Así"
+    "y"
    ],
-   "razon": "marca de 0.54 s pero 0.28 s de voz continua: es la pausa, no una vocal alargada"
+   "razon": "marca de 0.50 s pero 0.17 s de voz continua: es la pausa, no una vocal alargada"
   },
   {
    "oido": [
-    "El"
+    "¿Y"
    ],
    "guion": [
-    "El"
+    "¿Y"
    ],
-   "razon": "marca de 0.54 s pero 0.14 s de voz continua: es la pausa, no una vocal alargada"
+   "razon": "marca de 0.48 s pero 0.07 s de voz continua: es la pausa, no una vocal alargada"
   }
  ],
  "palabras": [
   [
-   "El",
+   "¿Y",
    0.0,
-   0.54,
-   0.96
+   0.48,
+   0.86
   ],
   [
-   "cocodrilo",
-   0.54,
-   0.56,
+   "si",
+   0.48,
+   0.14,
    1.0
   ],
   [
-   "no",
-   1.1,
-   0.18,
-   1.0
-  ],
-  [
-   "puede",
-   1.28,
-   0.36,
-   1.0
-  ],
-  [
-   "sacar",
-   1.64,
-   0.3,
-   1.0
+   "abrieras",
+   0.62,
+   0.42,
+   0.91
   ],
   [
    "la",
-   1.94,
-   0.2,
-   1.0
-  ],
-  [
-   "lengua,",
-   2.14,
-   0.4,
-   1.0
-  ],
-  [
-   "ni",
-   2.7,
-   0.3,
-   0.72
-  ],
-  [
-   "un",
-   3.0,
-   0.18,
-   1.0
-  ],
-  [
-   "poquito.",
-   3.18,
-   0.44,
-   1.0
-  ],
-  [
-   "La",
-   3.92,
-   0.24,
-   1.0
-  ],
-  [
-   "tiene",
-   4.16,
-   0.2,
-   0.98
-  ],
-  [
-   "sujeta",
-   4.36,
-   0.42,
-   1.0
-  ],
-  [
-   "al",
-   4.78,
-   0.16,
-   1.0
-  ],
-  [
-   "fondo",
-   4.94,
-   0.34,
-   1.0
-  ],
-  [
-   "de",
-   5.28,
-   0.14,
-   1.0
-  ],
-  [
-   "la",
-   5.42,
-   0.1,
-   1.0
-  ],
-  [
-   "boca.",
-   5.52,
-   0.28,
-   1.0
-  ],
-  [
-   "Por",
-   6.0,
-   0.4,
-   1.0
-  ],
-  [
-   "mucho",
-   6.4,
-   0.34,
-   1.0
-  ],
-  [
-   "que",
-   6.74,
-   0.14,
-   1.0
-  ],
-  [
-   "lo",
-   6.88,
-   0.1,
-   1.0
-  ],
-  [
-   "intente,",
-   6.98,
-   0.42,
-   1.0
-  ],
-  [
-   "no",
-   7.52,
-   0.3,
-   1.0
-  ],
-  [
-   "sale.",
-   7.82,
-   0.34,
-   1.0
-  ],
-  [
-   "Pero",
-   8.38,
-   0.46,
-   1.0
-  ],
-  [
-   "esa",
-   8.84,
-   0.22,
-   1.0
-  ],
-  [
-   "lengua",
-   9.06,
-   0.36,
-   1.0
-  ],
-  [
-   "esconde",
-   9.42,
-   0.38,
-   1.0
-  ],
-  [
-   "un",
-   9.8,
-   0.14,
-   1.0
-  ],
-  [
-   "truco.",
-   9.94,
-   0.36,
-   1.0
-  ],
-  [
-   "Detrás",
-   10.7,
-   0.36,
-   1.0
-  ],
-  [
-   "de",
-   11.06,
+   1.04,
    0.12,
    1.0
   ],
   [
-   "ella",
-   11.18,
+   "boca",
+   1.16,
    0.22,
    1.0
   ],
   [
-   "tiene",
-   11.4,
-   0.24,
-   1.0
-  ],
-  [
-   "una",
-   11.64,
-   0.16,
-   1.0
-  ],
-  [
-   "especie",
-   11.8,
-   0.3,
-   1.0
-  ],
-  [
-   "de",
-   12.1,
-   0.2,
-   1.0
-  ],
-  [
-   "puerta,",
-   12.3,
-   0.42,
-   1.0
-  ],
-  [
-   "la",
-   13.02,
-   0.32,
-   1.0
-  ],
-  [
-   "válvula",
-   13.34,
-   0.48,
-   1.0
-  ],
-  [
-   "del",
-   13.82,
-   0.16,
-   1.0
-  ],
-  [
-   "paladar.",
-   13.98,
-   0.48,
-   1.0
-  ],
-  [
-   "Cuando",
-   14.8,
-   0.36,
-   1.0
-  ],
-  [
-   "se",
-   15.16,
-   0.2,
-   1.0
-  ],
-  [
-   "cierra,",
-   15.36,
+   "debajo",
+   1.38,
    0.34,
    1.0
   ],
   [
-   "puede",
-   15.88,
-   0.22,
-   1.0
-  ],
-  [
-   "abrir",
-   16.1,
-   0.22,
-   1.0
-  ],
-  [
-   "la",
-   16.32,
-   0.16,
-   1.0
-  ],
-  [
-   "boca",
-   16.48,
-   0.22,
-   1.0
-  ],
-  [
-   "bajo",
-   16.7,
-   0.22,
-   1.0
-  ],
-  [
-   "el",
-   16.92,
+   "del",
+   1.72,
    0.16,
    1.0
   ],
   [
    "agua",
-   17.08,
+   1.88,
    0.2,
    1.0
   ],
   [
-   "sin",
-   17.28,
-   0.28,
+   "como",
+   2.08,
+   0.22,
    1.0
   ],
   [
-   "tragarse",
-   17.56,
-   0.58,
+   "un",
+   2.3,
+   0.12,
    1.0
   ],
   [
-   "el",
-   18.14,
+   "cocodrilo?",
+   2.42,
+   0.52,
+   1.0
+  ],
+  [
+   "Spoiler,",
+   3.34,
+   0.52,
+   0.87
+  ],
+  [
+   "tú",
+   4.2,
    0.14,
    1.0
   ],
   [
-   "río.",
-   18.28,
-   0.3,
+   "te",
+   4.34,
+   0.2,
    1.0
   ],
   [
-   "Así",
-   18.82,
-   0.54,
+   "tragas",
+   4.54,
+   0.32,
    1.0
   ],
   [
-   "sujeta",
-   19.36,
+   "la",
+   4.86,
+   0.12,
+   1.0
+  ],
+  [
+   "piscina.",
+   4.98,
    0.44,
    1.0
   ],
   [
-   "a",
-   19.8,
+   "Él",
+   5.74,
+   0.38,
+   0.98
+  ],
+  [
+   "ni",
+   6.12,
+   0.44,
+   0.84
+  ],
+  [
+   "una",
+   6.56,
+   0.3,
+   1.0
+  ],
+  [
+   "gota.",
+   6.86,
+   0.38,
+   1.0
+  ],
+  [
+   "Detrás",
+   7.5,
+   0.52,
+   1.0
+  ],
+  [
+   "de",
+   8.02,
+   0.1,
+   1.0
+  ],
+  [
+   "la",
+   8.12,
    0.08,
+   1.0
+  ],
+  [
+   "lengua",
+   8.2,
+   0.32,
+   1.0
+  ],
+  [
+   "tiene",
+   8.52,
+   0.24,
+   1.0
+  ],
+  [
+   "una",
+   8.76,
+   0.16,
+   1.0
+  ],
+  [
+   "puerta,",
+   8.92,
+   0.36,
+   1.0
+  ],
+  [
+   "la",
+   9.56,
+   0.3,
+   1.0
+  ],
+  [
+   "válvula",
+   9.86,
+   0.48,
+   1.0
+  ],
+  [
+   "del",
+   10.34,
+   0.18,
+   1.0
+  ],
+  [
+   "paladar.",
+   10.52,
+   0.48,
+   1.0
+  ],
+  [
+   "La",
+   11.32,
+   0.22,
+   1.0
+  ],
+  [
+   "cierra",
+   11.54,
+   0.42,
+   1.0
+  ],
+  [
+   "y",
+   11.96,
+   0.48,
+   1.0
+  ],
+  [
+   "puede",
+   12.44,
+   0.3,
+   1.0
+  ],
+  [
+   "abrir",
+   12.74,
+   0.2,
+   1.0
+  ],
+  [
+   "la",
+   12.94,
+   0.16,
+   1.0
+  ],
+  [
+   "boca",
+   13.1,
+   0.18,
+   1.0
+  ],
+  [
+   "bajo",
+   13.28,
+   0.24,
+   0.97
+  ],
+  [
+   "el",
+   13.52,
+   0.16,
+   1.0
+  ],
+  [
+   "agua",
+   13.68,
+   0.18,
+   1.0
+  ],
+  [
+   "sin",
+   13.86,
+   0.3,
+   1.0
+  ],
+  [
+   "tragarse",
+   14.16,
+   0.54,
+   1.0
+  ],
+  [
+   "el",
+   14.7,
+   0.12,
+   1.0
+  ],
+  [
+   "río.",
+   14.82,
+   0.26,
+   1.0
+  ],
+  [
+   "Así",
+   15.46,
+   0.3,
+   1.0
+  ],
+  [
+   "sujeta",
+   15.76,
+   0.42,
+   1.0
+  ],
+  [
+   "a",
+   16.18,
+   0.1,
    0.96
   ],
   [
    "su",
-   19.88,
+   16.28,
    0.1,
    1.0
   ],
   [
    "presa",
-   19.98,
-   0.24,
+   16.38,
+   0.22,
    1.0
   ],
   [
    "sumergida",
-   20.22,
-   0.56,
+   16.6,
+   0.52,
    1.0
   ],
   [
    "y",
-   20.78,
-   0.34,
+   17.12,
+   0.38,
    1.0
   ],
   [
    "no",
-   21.12,
+   17.5,
    0.22,
    1.0
   ],
   [
    "se",
-   21.34,
+   17.72,
    0.16,
    1.0
   ],
   [
    "ahoga.",
-   21.5,
-   0.34,
-   1.0
-  ],
-  [
-   "¿Tú",
-   22.24,
-   0.34,
-   1.0
-  ],
-  [
-   "puedes",
-   22.58,
-   0.26,
-   1.0
-  ],
-  [
-   "tocarte",
-   22.84,
-   0.34,
-   1.0
-  ],
-  [
-   "la",
-   23.18,
-   0.14,
-   1.0
-  ],
-  [
-   "nariz",
-   23.32,
-   0.26,
-   1.0
-  ],
-  [
-   "con",
-   23.58,
-   0.12,
-   1.0
-  ],
-  [
-   "la",
-   23.7,
-   0.12,
-   1.0
-  ],
-  [
-   "lengua?",
-   23.82,
+   17.88,
    0.32,
    1.0
   ],
   [
-   "Dímelo",
-   24.32,
+   "Pero",
+   18.42,
    0.48,
+   1.0
+  ],
+  [
+   "hay",
+   18.9,
+   0.16,
+   1.0
+  ],
+  [
+   "algo",
+   19.06,
+   0.2,
+   1.0
+  ],
+  [
+   "que",
+   19.26,
+   0.2,
+   1.0
+  ],
+  [
+   "tú",
+   19.46,
+   0.26,
+   1.0
+  ],
+  [
+   "puedes",
+   19.72,
+   0.32,
+   1.0
+  ],
+  [
+   "hacer",
+   20.04,
+   0.34,
+   1.0
+  ],
+  [
+   "y",
+   20.38,
+   0.28,
+   1.0
+  ],
+  [
+   "él",
+   20.66,
+   0.16,
+   1.0
+  ],
+  [
+   "no.",
+   20.82,
+   0.18,
+   1.0
+  ],
+  [
+   "Sacar",
+   21.4,
+   0.52,
+   0.99
+  ],
+  [
+   "la",
+   21.92,
+   0.14,
+   1.0
+  ],
+  [
+   "lengua.",
+   22.06,
+   0.4,
+   1.0
+  ],
+  [
+   "La",
+   22.7,
+   0.3,
+   1.0
+  ],
+  [
+   "tiene",
+   23.0,
+   0.2,
+   1.0
+  ],
+  [
+   "pegada",
+   23.2,
+   0.34,
+   1.0
+  ],
+  [
+   "al",
+   23.54,
+   0.18,
+   1.0
+  ],
+  [
+   "fondo",
+   23.72,
+   0.28,
+   1.0
+  ],
+  [
+   "de",
+   24.0,
+   0.12,
+   1.0
+  ],
+  [
+   "la",
+   24.12,
+   0.1,
+   1.0
+  ],
+  [
+   "boca.",
+   24.22,
+   0.24,
+   1.0
+  ],
+  [
+   "Así",
+   24.74,
+   0.4,
+   0.99
+  ],
+  [
+   "que",
+   25.14,
+   0.16,
+   1.0
+  ],
+  [
+   "saca",
+   25.3,
+   0.44,
    0.98
   ],
   [
-   "en",
-   24.8,
-   0.08,
+   "la",
+   25.74,
+   0.06,
    1.0
   ],
   [
-   "comentarios.",
-   24.88,
-   0.44,
+   "lengua",
+   25.8,
+   0.38,
    1.0
+  ],
+  [
+   "y",
+   26.18,
+   0.5,
+   0.99
+  ],
+  [
+   "ahora",
+   26.68,
+   0.24,
+   1.0
+  ],
+  [
+   "imagina",
+   26.92,
+   0.64,
+   1.0
+  ],
+  [
+   "que",
+   27.56,
+   0.16,
+   1.0
+  ],
+  [
+   "abres",
+   27.72,
+   0.28,
+   1.0
+  ],
+  [
+   "la",
+   28.0,
+   0.12,
+   1.0
+  ],
+  [
+   "boca",
+   28.12,
+   0.24,
+   1.0
+  ],
+  [
+   "debajo",
+   28.36,
+   0.4,
+   1.0
+  ],
+  [
+   "del",
+   28.76,
+   0.16,
+   1.0
+  ],
+  [
+   "agua.",
+   28.92,
+   0.26,
+   1.0
+  ],
+  [
+   "Gracias",
+   30.08,
+   0.06,
+   0.5
+  ],
+  [
+   "por",
+   30.14,
+   0.06,
+   0.46
+  ],
+  [
+   "ver",
+   30.2,
+   0.32,
+   0.97
+  ],
+  [
+   "el",
+   30.52,
+   0.02,
+   0.99
+  ],
+  [
+   "video.",
+   30.54,
+   0.02,
+   0.94
   ]
  ]
 }
