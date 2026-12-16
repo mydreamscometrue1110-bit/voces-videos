@@ -1,0 +1,85 @@
+{
+ "titulo": "El cocodrilo NO puede sacar la lengua",
+ "escena": "cocodrilo_lengua",
+ "tope_caracteres": 1700,
+ "previous_text": "¡Madre mía, tienes que escuchar esto!",
+ "pausa_max_s": 0.3,
+ "textos_desde": 75,
+ "lineas": [
+  {
+   "who": "C",
+   "texto": "El cocodrilo no puede sacar la lengua. Ni un poquito.",
+   "tts": "[excited] El cocodrilo no puede sacar la lengua. Ni un poquito."
+  },
+  {
+   "who": "C",
+   "texto": "La tiene sujeta al fondo de la boca. Por mucho que lo intente, no sale.",
+   "tts": "La tiene sujeta al fondo de la boca. Por mucho que lo intente, no sale."
+  },
+  {
+   "who": "C",
+   "texto": "Pero esa lengua esconde un truco.",
+   "tts": "Pero esa lengua esconde un truco."
+  },
+  {
+   "who": "C",
+   "texto": "Detrás de ella tiene una especie de puerta: la válvula del paladar.",
+   "tts": "Detrás de ella tiene una especie de puerta: la válvula del paladar."
+  },
+  {
+   "who": "C",
+   "texto": "¡Cuando se cierra, puede abrir la boca bajo el agua sin tragarse el río!",
+   "tts": "[excited] ¡Cuando se cierra, puede abrir la boca bajo el agua sin tragarse el río!"
+  },
+  {
+   "who": "C",
+   "texto": "Así sujeta a su presa sumergida… y no se ahoga.",
+   "tts": "Así sujeta a su presa sumergida… y no se ahoga."
+  },
+  {
+   "who": "C",
+   "texto": "¿Tú puedes tocarte la nariz con la lengua? Dímelo en comentarios.",
+   "tts": "¿Tú puedes tocarte la nariz con la lengua? Dímelo en comentarios."
+  }
+ ],
+ "textos": [
+  [
+   "1:^",
+   "¿SACA LA LENGUA?"
+  ],
+  [
+   "2:^",
+   "SUJETA AL FONDO"
+  ],
+  [
+   "3:^",
+   "UN TRUCO"
+  ],
+  [
+   "4:^",
+   "VÁLVULA DEL PALADAR"
+  ],
+  [
+   "5:^",
+   "BOCA ABIERTA BAJO EL AGUA"
+  ],
+  [
+   "6:^",
+   "NO SE AHOGA"
+  ],
+  [
+   "7:^",
+   "¿Y TÚ?"
+  ]
+ ],
+ "eventos": {},
+ "sfx": [
+  [
+   "1:^",
+   "whoosh",
+   0.4
+  ]
+ ],
+ "tarjetas": [],
+ "checklist": []
+}

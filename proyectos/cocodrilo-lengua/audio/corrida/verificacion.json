@@ -1,0 +1,9 @@
+{
+ "ok": true,
+ "tts": "[excited] El cocodrilo no puede sacar la lengua. Ni un poquito. La tiene sujeta al fondo de la boca. Por mucho que lo intente, no sale. Pero esa lengua esconde un truco. Detrás de ella tiene una especie de puerta: la válvula del paladar. [excited] ¡Cuando se cierra, puede abrir la boca bajo el agua sin tragarse el río! Así sujeta a su presa sumergida… y no se ahoga. ¿Tú puedes tocarte la nariz con la lengua? Dímelo en comentarios.",
+ "modelo": "eleven_v4",
+ "n_motivos": 0,
+ "motivos": [],
+ "literal": "El cocodrilo no puede sacar la lengua, ¡ni un poquito! La tiene sujeta al fondo de la boca. Por mucho que lo intente, no sale. Pero esa lengua esconde un truco. Detrás de ella tiene una especie de puerta, la válvula del paladar. Cuando se cierra, puede abrir la boca bajo el agua sin tragarse el río. Así sujeta a su presa sumergida y no se ahoga. ¿Tú puedes tocarte la nariz con la lengua? Dímelo en comentarios.",
+ "p_es": 0.9991
+}
