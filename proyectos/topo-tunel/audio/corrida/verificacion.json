@@ -1,11 +1,9 @@
 {
- "ok": false,
+ "ok": true,
  "tts": "[excited] ¿Y si pudieras cavar como un topo? En una hora te haces un túnel secreto… de cincuenta metros. Un topo mide unos dieciocho centímetros, y en tierra suelta cava hasta cinco metros y medio en una hora. Eso es unas treinta veces su cuerpo. A tu tamaño, más de cincuenta metros de túnel… con las manos. Sales de tu habitación, pasas bajo el jardín… y apareces en el parque. Sin que nadie te vea. Pero cavar da hambre: un topo come cada día casi lo mismo que pesa. Si pesas cincuenta kilos, te tocarían unos cuarenta kilos de lombrices. Hoy. Y mañana, otra vez. ¿Qué poder animal quieres probar ahora? Te leo en comentarios.",
  "modelo": "eleven_v4",
- "n_motivos": 1,
- "motivos": [
-  "texto: «y si pudieras cavar como un topo en una hora te haces un tunel secreto de cincuenta metros un topo mide unos dieciocho centimetros y en tierra suelta cava hasta cinco metros y medio en una hora eso es unas treinta veces su cuerpo a tu tamano mas de cincuenta metros de tunel con las manos sales de tu habitacion pasas bajo el jardin y apareces en el parque sin que nadie te vea pero cavar da hambre un topo come cada dia casi lo mismo que pesa si pesa cincuenta kilos te tocarian unos cuarenta kilos de lombrices hoy y manana otra vez que poder animal quieres probar ahora te leo en comentarios» ≠ «y si pudieras cavar como un topo en una hora te haces un tunel secreto de cincuenta metros un topo mide unos dieciocho centimetros y en tierra suelta cava hasta cinco metros y medio en una hora eso es unas treinta veces su cuerpo a tu tamano mas de cincuenta metros de tunel con las manos sales de tu habitacion pasas bajo el jardin y apareces en el parque sin que nadie te vea pero cavar da hambre un topo come cada dia casi lo mismo que pesa si pesas cincuenta kilos te tocarian unos cuarenta kilos de lombrices hoy y manana otra vez que poder animal quieres probar ahora te leo en comentarios»"
- ],
- "literal": "¿Y si pudieras cavar como un topo? En una hora te haces un túnel secreto, de 50 metros. Un topo mide unos 18 centímetros, y en tierra suelta cava hasta 5 metros y medio en una hora. Eso es unas 30 veces su cuerpo. A tu tamaño, más de 50 metros de túnel, con las manos. Sales de tu habitación, pasas bajo el jardín, y apareces en el parque, sin que nadie te vea. Pero cabar da hambre. Un topo come cada día casi lo mismo que pesa. Si pesa 50 kilos, te tocarían unos 40 kilos de lombrices. Hoy. Y mañana, otra vez. ¿Qué poder animal quieres probar ahora? Te leo en comentarios.",
- "p_es": 0.9991
+ "n_motivos": 0,
+ "motivos": [],
+ "literal": "¿Y si pudieras cavar como un topo? En una hora te haces un túnel secreto, de 50 metros. Un topo mide unos 18 centímetros, y en tierra suelta cava hasta 5 metros y medio en una hora. Eso es unas 30 veces su cuerpo. A tu tamaño, más de 50 metros de túnel, con las manos. Sales de tu habitación, pasas bajo el jardín, y apareces en el parque, sin que nadie te vea. Pero cavar da hambre. Un topo come cada día casi lo mismo que pesa. Si pesas 50 kilos, te tocarían unos 40 kilos de lombrices. Hoy. Y mañana, otra vez. ¿Qué poder animal quieres probar ahora? Te leo en comentarios.",
+ "p_es": 0.9992
 }
