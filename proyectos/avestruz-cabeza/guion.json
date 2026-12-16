@@ -1,0 +1,76 @@
+{
+ "titulo": "¿Qué pasa si metes la cabeza bajo tierra como el avestruz?",
+ "escena": "avestruz_cabeza",
+ "tope_caracteres": 1700,
+ "previous_text": "¡Madre mía, tienes que escuchar esto!",
+ "pausa_max_s": 0.3,
+ "textos_desde": 75,
+ "lineas": [
+  {
+   "who": "C",
+   "texto": "¿Qué pasa si metes la cabeza bajo tierra como dicen que hace el avestruz? Spoiler: te ahogas. Y él también.",
+   "tts": "[excited] ¿Qué pasa si metes la cabeza bajo tierra como dicen que hace el avestruz? Spoiler: te ahogas. Y él también."
+  },
+  {
+   "who": "C",
+   "texto": "Por eso no lo hace. Nunca.",
+   "tts": "Por eso no lo hace. Nunca."
+  },
+  {
+   "who": "C",
+   "texto": "Entonces, ¿qué está haciendo en esa foto tan famosa?",
+   "tts": "Entonces, ¿qué está haciendo en esa foto tan famosa?"
+  },
+  {
+   "who": "C",
+   "texto": "Cava su nido en el suelo: un agujero poco profundo.",
+   "tts": "Cava su nido en el suelo: un agujero poco profundo."
+  },
+  {
+   "who": "C",
+   "texto": "¡Y varias veces al día mete el pico para dar la vuelta a sus huevos!",
+   "tts": "[excited] ¡Y varias veces al día mete el pico para dar la vuelta a sus huevos!"
+  },
+  {
+   "who": "C",
+   "texto": "Desde lejos parece que se ha enterrado… pero solo está cuidando a sus crías. Etiqueta al que se lo creía.",
+   "tts": "Desde lejos parece que se ha enterrado… pero solo está cuidando a sus crías. Etiqueta al que se lo creía."
+  }
+ ],
+ "textos": [
+  [
+   "1:^",
+   "¿CABEZA BAJO TIERRA?"
+  ],
+  [
+   "2:^",
+   "NUNCA"
+  ],
+  [
+   "3:^",
+   "¿ENTONCES?"
+  ],
+  [
+   "4:^",
+   "SU NIDO"
+  ],
+  [
+   "5:^",
+   "DA LA VUELTA A LOS HUEVOS"
+  ],
+  [
+   "6:^",
+   "ETIQUETA AL QUE SE LO CREÍA"
+  ]
+ ],
+ "eventos": {},
+ "sfx": [
+  [
+   "1:^",
+   "whoosh",
+   0.4
+  ]
+ ],
+ "tarjetas": [],
+ "checklist": []
+}

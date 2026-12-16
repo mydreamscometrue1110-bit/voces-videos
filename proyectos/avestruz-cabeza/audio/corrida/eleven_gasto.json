@@ -1,0 +1,16 @@
+{
+ "total": 0,
+ "llamadas": [],
+ "total_es": 434,
+ "llamadas_es": [
+  {
+   "linea": 1,
+   "who": "C",
+   "texto": "[excited] ¿Qué pasa si metes la cabeza bajo tierra como dicen que hace el avestruz? Spoiler: te ahogas. Y él también. Por eso no lo hace. Nunca. Entonces, ¿qué está haciendo en esa foto tan famosa? Cava su nido en el suelo: un agujero poco profundo. [excited] ¡Y varias veces al día mete el pico para dar la vuelta a sus huevos! Desde lejos parece que se ha enterrado… pero solo está cuidando a sus crías. Etiqueta al que se lo creía.",
+   "caracteres": 434,
+   "modelo": "eleven_v4",
+   "seed": 770681234,
+   "fecha": "2026-12-16 22:50"
+  }
+ ]
+}

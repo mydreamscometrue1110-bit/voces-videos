@@ -1,0 +1,11 @@
+{
+ "ok": false,
+ "tts": "[excited] ¿Qué pasa si metes la cabeza bajo tierra como dicen que hace el avestruz? Spoiler: te ahogas. Y él también. Por eso no lo hace. Nunca. Entonces, ¿qué está haciendo en esa foto tan famosa? Cava su nido en el suelo: un agujero poco profundo. [excited] ¡Y varias veces al día mete el pico para dar la vuelta a sus huevos! Desde lejos parece que se ha enterrado… pero solo está cuidando a sus crías. Etiqueta al que se lo creía.",
+ "modelo": "eleven_v4",
+ "n_motivos": 1,
+ "motivos": [
+  "LITERAL: nº de palabras 79 ≠ 80 «¿Qué pasa si metes la cabeza bajo tierra como dicen que hace el avestruz? Spoiler, te ahogas. Y él también. Por eso no lo hace. Nunca. Entonces, ¿qué está haciendo en esa foto tan famosa? Cabas unido en el suelo. Un agujero poco profundo. Y varias veces al día mete el pico para dar la vuelta a sus huevos. Desde lejos parece que se ha enterrado, pero solo está cuidando a sus crías. Etiqueta al que se lo creía.»"
+ ],
+ "literal": "¿Qué pasa si metes la cabeza bajo tierra como dicen que hace el avestruz? Spoiler, te ahogas. Y él también. Por eso no lo hace. Nunca. Entonces, ¿qué está haciendo en esa foto tan famosa? Cabas unido en el suelo. Un agujero poco profundo. Y varias veces al día mete el pico para dar la vuelta a sus huevos. Desde lejos parece que se ha enterrado, pero solo está cuidando a sus crías. Etiqueta al que se lo creía.",
+ "p_es": 0.9989
+}
