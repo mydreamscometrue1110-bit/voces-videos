@@ -2,12 +2,12 @@
  "texto": "[excited] ¿Y si tuvieras la nariz de un perro? Spoiler: nadie podría volver a esconderte el chocolate. Los científicos calculan que su olfato es entre diez mil y cien mil veces más fino que el nuestro. Tiene hasta trescientos millones de detectores de olor en la nariz. Tú, unos seis millones. Una experta en perros calcula que notaría una cucharadita de azúcar… en dos piscinas olímpicas de agua. Así que tu madre esconde el chocolate en el último armario… y tú lo hueles desde la puerta. ¿Qué poder animal quieres probar ahora? Te leo en comentarios.",
  "guion": "¿Y si tuvieras la nariz de un perro? Spoiler: nadie podría volver a esconderte el chocolate. Los científicos calculan que su olfato es entre diez mil y cien mil veces más fino que el nuestro. Tiene hasta trescientos millones de detectores de olor en la nariz. Tú, unos seis millones. Una experta en perros calcula que notaría una cucharadita de azúcar… en dos piscinas olímpicas de agua. Así que tu madre esconde el chocolate en el último armario… y tú lo hueles desde la puerta. ¿Qué poder animal quieres probar ahora? Te leo en comentarios.",
  "modelo": "eleven_v4",
- "seed": 206940289,
+ "seed": 1798119507,
  "ajustes": {
   "stability": 0.5,
   "similarity_boost": 0.85
  },
  "who": "C",
- "voz": "EXAVITQu4vr4xnSDxMaL",
+ "voz": "TX3LPaxmHKxFdv7VOQHJ",
  "lang": "es"
 }
