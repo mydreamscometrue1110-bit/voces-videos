@@ -1,0 +1,13 @@
+{
+ "texto": "[excited] ¿Cuántos huevos de gallina tendrías que echar en la balanza para igualar un solo huevo de avestruz? Es el huevo más grande de todas las aves vivas. Mide unos quince centímetros y pesa alrededor de kilo y medio. Un huevo de gallina grande pesa unos cincuenta y siete gramos. Vamos a la balanza. Uno… nada. Cinco… nada. Diez… sigue sin moverse. Veinte… ya casi. Y con veinticuatro… ¡equilibrio! Un huevo de avestruz vale como veinticuatro de gallina. Y si lo quieres cocer duro, prepárate: tarda alrededor de hora y media. ¿Qué huevo comparo ahora? Te leo en comentarios.",
+ "guion": "¿Cuántos huevos de gallina tendrías que echar en la balanza para igualar un solo huevo de avestruz? Es el huevo más grande de todas las aves vivas. Mide unos quince centímetros y pesa alrededor de kilo y medio. Un huevo de gallina grande pesa unos cincuenta y siete gramos. Vamos a la balanza. Uno… nada. Cinco… nada. Diez… sigue sin moverse. Veinte… ya casi. Y con veinticuatro… ¡equilibrio! Un huevo de avestruz vale como veinticuatro de gallina. Y si lo quieres cocer duro, prepárate: tarda alrededor de hora y media. ¿Qué huevo comparo ahora? Te leo en comentarios.",
+ "modelo": "eleven_v4",
+ "seed": 2088633403,
+ "ajustes": {
+  "stability": 0.5,
+  "similarity_boost": 0.85
+ },
+ "who": "C",
+ "voz": "EXAVITQu4vr4xnSDxMaL",
+ "lang": "es"
+}

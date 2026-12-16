@@ -1,0 +1,39 @@
+{
+ "titulo": "¿Y si pudieras cavar como un topo?",
+ "escena": "topo",
+ "tope_caracteres": 1700,
+ "previous_text": "¡Madre mía, tienes que escuchar esto!",
+ "pausa_max_s": 0.3,
+ "textos_desde": 75,
+ "lineas": [
+  {"who": "C", "texto": "¿Y si pudieras cavar como un topo? En una hora te haces un túnel secreto… de cincuenta metros.", "tts": "[excited] ¿Y si pudieras cavar como un topo? En una hora te haces un túnel secreto… de cincuenta metros."},
+  {"who": "C", "texto": "Un topo mide unos dieciocho centímetros, y en tierra suelta cava hasta cinco metros y medio en una hora.", "tts": "Un topo mide unos dieciocho centímetros, y en tierra suelta cava hasta cinco metros y medio en una hora."},
+  {"who": "C", "texto": "Eso es unas treinta veces su cuerpo. A tu tamaño, más de cincuenta metros de túnel… con las manos.", "tts": "Eso es unas treinta veces su cuerpo. A tu tamaño, más de cincuenta metros de túnel… con las manos."},
+  {"who": "C", "texto": "Sales de tu habitación, pasas bajo el jardín… y apareces en el parque. Sin que nadie te vea.", "tts": "Sales de tu habitación, pasas bajo el jardín… y apareces en el parque. Sin que nadie te vea."},
+  {"who": "C", "texto": "Pero cavar da hambre: un topo come cada día casi lo mismo que pesa.", "tts": "Pero cavar da hambre: un topo come cada día casi lo mismo que pesa."},
+  {"who": "C", "texto": "Si pesas cincuenta kilos, te tocarían unos cuarenta kilos de lombrices. Hoy. Y mañana, otra vez.", "tts": "Si pesas cincuenta kilos, te tocarían unos cuarenta kilos de lombrices. Hoy. Y mañana, otra vez."},
+  {"who": "C", "texto": "¿Qué poder animal quieres probar ahora? Te leo en comentarios.", "tts": "¿Qué poder animal quieres probar ahora? Te leo en comentarios."}
+ ],
+ "eventos": {
+  "gancho": "1:^", "topo": "2:^", "cm": "2:centímetros", "tierra": "2:tierra", "metros": "2:cinco",
+  "treinta": "3:^", "tamano": "3:tamaño", "manos": "3:manos",
+  "sales": "4:^", "jardin": "4:jardín", "parque": "4:parque", "nadie": "4:nadie",
+  "hambre": "5:^", "pesa": "5:pesa",
+  "kilos": "6:^", "lombrices": "6:lombrices", "manana": "6:mañana", "cta": "7:^"
+ },
+ "textos": [
+  ["2:^", "TOPO: 18 CM"],
+  ["2:cinco", "5,5 M EN 1 HORA"],
+  ["3:^", "×30 SU CUERPO"],
+  ["3:tamaño", "TÚ: +50 M POR HORA"],
+  ["4:parque", "¡AL PARQUE!"],
+  ["5:pesa", "COME CASI SU PESO"],
+  ["6:lombrices", "40 KG DE LOMBRICES"],
+  ["6:mañana", "CADA DÍA"],
+  ["7:^", "¿QUÉ PODER QUIERES?"]
+ ],
+ "tarjetas": [],
+ "checklist": {"items": [], "fin": "7:$"},
+ "sfx": [["1:^", "whoosh", 0.35], ["2:cinco", "whoosh", 0.4], ["4:parque", "pop", 0.35], ["6:lombrices", "golpe", 0.4], ["7:^-4f", "pop", 0.3]],
+ "musica": {"pista": "/home/user/videos/musica/topo.wav", "bajo_voz_db": 17, "desde": 0, "fade_final": 0.3}
+}

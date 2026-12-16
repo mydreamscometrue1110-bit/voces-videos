@@ -1,0 +1,13 @@
+{
+ "ok": false,
+ "tts": "[excited] ¿Hasta dónde bajarías si aguantaras la respiración como este animal? Spoiler: casi tres kilómetros. Es el zifio de Cuvier, una ballena con pico. Coge aire… y bajas con él. Diez metros. Cien metros. A doscientos metros, la luz del sol casi ha desaparecido. A mil metros, oscuridad total. Y él sigue bajando tan tranquilo. Dos mil novecientos noventa y dos metros: el buceo más profundo registrado en un mamífero. Y otro zifio aguantó sin respirar doscientos veintidós minutos. ¡Casi cuatro horas! ¿Qué poder animal quieres probar ahora? Te leo en comentarios.",
+ "modelo": "eleven_v4",
+ "n_motivos": 3,
+ "motivos": [
+  "texto: «hasta donde bajarias si aguantaras la respiracion como este animal spoiler casi tres kilometros es el cifio de cubier una ballena con pico coge aire y bajas con el diez metros cien metros a doscientos metros la luz del sol casi ha desaparecido a mil metros oscuridad total y el sigue bajando tan tranquilo dos mil novecientos noventa y dos metros el buceo mas profundo registrado en un mamifero y otro cifio aguanto sin respirar doscientos veintidos minutos casi cuatro horas que poder animal quieres probar ahora te leo en comentarios» ≠ «hasta donde bajarias si aguantaras la respiracion como este animal spoiler casi tres kilometros es el zifio de cuvier una ballena con pico coge aire y bajas con el diez metros cien metros a doscientos metros la luz del sol casi ha desaparecido a mil metros oscuridad total y el sigue bajando tan tranquilo dos mil novecientos noventa y dos metros el buceo mas profundo registrado en un mamifero y otro zifio aguanto sin respirar doscientos veintidos minutos casi cuatro horas que poder animal quieres probar ahora te leo en comentarios»",
+  "palabras < 0.5: [('1000', 0.459)]",
+  "LITERAL: «1» prob 0.36"
+ ],
+ "literal": "¿Hasta dónde bajarías si aguantaras la respiración como este animal? Spoiler, casi 3 kilómetros. Es el cifio de Cubier, una ballena con pico. Coge aire y bajas con él. 10 metros. 100 metros. A 200 metros, la luz del sol casi ha desaparecido. A 1.000 metros, oscuridad total. Y él sigue bajando tan tranquilo. 2.992 metros. El buceo más profundo registrado en un mamífero. Y otro cifio aguantó sin respirar 222 minutos. ¡Casi 4 horas! ¿Qué poder animal quieres probar ahora? Te leo en comentarios.",
+ "p_es": 0.9994
+}

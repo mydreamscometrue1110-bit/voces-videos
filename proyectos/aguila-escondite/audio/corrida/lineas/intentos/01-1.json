@@ -1,0 +1,13 @@
+{
+ "texto": "[excited] ¿Y si jugaras al escondite con los ojos de un águila? Spoiler: nadie te gana. El águila real, volando alto, ve moverse un conejo a más de un kilómetro y medio. Eso son unos quince campos de fútbol, uno detrás de otro. Tu amigo se esconde tras un arbusto, en la otra punta… y aun así le ves moverse. ¡Pillado! Y para llegar antes que él, te lanzas en picado como ella: a más de doscientos cuarenta kilómetros por hora. El doble de rápido que un coche en la autopista. ¿Qué poder animal quieres probar ahora? Te leo en comentarios.",
+ "guion": "¿Y si jugaras al escondite con los ojos de un águila? Spoiler: nadie te gana. El águila real, volando alto, ve moverse un conejo a más de un kilómetro y medio. Eso son unos quince campos de fútbol, uno detrás de otro. Tu amigo se esconde tras un arbusto, en la otra punta… y aun así le ves moverse. ¡Pillado! Y para llegar antes que él, te lanzas en picado como ella: a más de doscientos cuarenta kilómetros por hora. El doble de rápido que un coche en la autopista. ¿Qué poder animal quieres probar ahora? Te leo en comentarios.",
+ "modelo": "eleven_v4",
+ "seed": 214971109,
+ "ajustes": {
+  "stability": 0.5,
+  "similarity_boost": 0.85
+ },
+ "who": "C",
+ "voz": "EXAVITQu4vr4xnSDxMaL",
+ "lang": "es"
+}

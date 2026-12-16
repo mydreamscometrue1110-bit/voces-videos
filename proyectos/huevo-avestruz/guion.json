@@ -1,0 +1,162 @@
+{
+ "titulo": "¿Cuántos huevos de gallina caben en un huevo de avestruz?",
+ "escena": "avestruz",
+ "tope_caracteres": 1700,
+ "previous_text": "¡Madre mía, tienes que escuchar esto!",
+ "pausa_max_s": 0.3,
+ "textos_desde": 75,
+ "lineas": [
+  {
+   "who": "C",
+   "texto": "¿Cuántos huevos de gallina tendrías que echar en la balanza para igualar un solo huevo de avestruz?",
+   "tts": "[excited] ¿Cuántos huevos de gallina tendrías que echar en la balanza para igualar un solo huevo de avestruz?"
+  },
+  {
+   "who": "C",
+   "texto": "Es el huevo más grande de todas las aves vivas. Mide unos quince centímetros y pesa alrededor de kilo y medio.",
+   "tts": "Es el huevo más grande de todas las aves vivas. Mide unos quince centímetros y pesa alrededor de kilo y medio."
+  },
+  {
+   "who": "C",
+   "texto": "Un huevo de gallina grande pesa unos cincuenta y siete gramos. Vamos a la balanza.",
+   "tts": "Un huevo de gallina grande pesa unos cincuenta y siete gramos. Vamos a la balanza."
+  },
+  {
+   "who": "C",
+   "texto": "Uno… nada. Cinco… nada. Diez… sigue sin moverse.",
+   "tts": "Uno… nada. Cinco… nada. Diez… sigue sin moverse."
+  },
+  {
+   "who": "C",
+   "texto": "Veinte… ya casi. Y con veinticuatro… ¡equilibrio! Un huevo de avestruz vale como veinticuatro de gallina.",
+   "tts": "Veinte… ya casi. Y con veinticuatro… ¡equilibrio! Un huevo de avestruz vale como veinticuatro de gallina."
+  },
+  {
+   "who": "C",
+   "texto": "Y si lo quieres cocer duro, prepárate: tarda alrededor de hora y media.",
+   "tts": "Y si lo quieres cocer duro, prepárate: tarda alrededor de hora y media."
+  },
+  {
+   "who": "C",
+   "texto": "¿Qué huevo comparo ahora? Te leo en comentarios.",
+   "tts": "¿Qué huevo comparo ahora? Te leo en comentarios."
+  }
+ ],
+ "eventos": {
+  "gancho": "1:^",
+  "grande": "2:^",
+  "quince": "2:quince",
+  "kilo": "2:kilo",
+  "gallina": "3:^",
+  "balanza": "3:balanza",
+  "uno": "4:^",
+  "cinco": "4:Cinco",
+  "diez": "4:Diez",
+  "sigue": "4:sigue",
+  "veinte": "5:^",
+  "veinti4": "5:veinticuatro",
+  "equi": "5:equilibrio",
+  "vale": "5:vale",
+  "cocer": "6:^",
+  "hora": "6:hora",
+  "cta": "7:^"
+ },
+ "textos": [
+  [
+   "2:^",
+   "EL HUEVO MÁS GRANDE"
+  ],
+  [
+   "2:quince",
+   "~15 CM"
+  ],
+  [
+   "2:kilo",
+   "~1,5 KG"
+  ],
+  [
+   "3:^",
+   "HUEVO DE GALLINA ≈ 57 G"
+  ],
+  [
+   "4:^",
+   "1 HUEVO"
+  ],
+  [
+   "4:Cinco",
+   "5 HUEVOS"
+  ],
+  [
+   "4:Diez",
+   "10 HUEVOS"
+  ],
+  [
+   "5:^",
+   "20 HUEVOS"
+  ],
+  [
+   "5:veinticuatro",
+   "24 HUEVOS"
+  ],
+  [
+   "5:equilibrio",
+   "¡EQUILIBRIO!"
+  ],
+  [
+   "6:hora",
+   "~1 HORA Y MEDIA"
+  ],
+  [
+   "7:^",
+   "¿QUÉ HUEVO SIGUE?"
+  ]
+ ],
+ "tarjetas": [],
+ "checklist": {
+  "items": [],
+  "fin": "7:$"
+ },
+ "sfx": [
+  [
+   "1:^",
+   "whoosh",
+   0.35
+  ],
+  [
+   "4:^",
+   "pop",
+   0.3
+  ],
+  [
+   "4:Cinco",
+   "pop",
+   0.3
+  ],
+  [
+   "4:Diez",
+   "pop",
+   0.3
+  ],
+  [
+   "5:^",
+   "pop",
+   0.3
+  ],
+  [
+   "5:equilibrio",
+   "golpe",
+   0.45
+  ],
+  [
+   "7:^-4f",
+   "pop",
+   0.3
+  ]
+ ],
+ "musica": {
+  "pista": "/home/user/videos/musica/avestruz.wav",
+  "bajo_voz_db": 17,
+  "desde": 0,
+  "fade_final": 0.3
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "texto": "[excited] ¿Y si tuvieras que llenar tú un bote de miel… siendo una abeja? Spoiler: no te da la vida. En toda tu vida de abeja fabricarías solo una doceava parte de una cucharadita. Esto. Nada más. Para llenar una cucharadita entera hacen falta doce abejas trabajando toda su vida. ¿Y para este bote de medio kilo? Casi ochocientas abejas. Tú no llegas ni a la tapa. Entre todas visitáis unos dos millones de flores y voláis más de ochenta y ocho mil kilómetros. ¡Más de dos vueltas al mundo! Y todo eso viviendo solo unas seis semanas en verano. ¿Qué animal quieres ser ahora? Te leo en comentarios.",
+ "guion": "¿Y si tuvieras que llenar tú un bote de miel… siendo una abeja? Spoiler: no te da la vida. En toda tu vida de abeja fabricarías solo una doceava parte de una cucharadita. Esto. Nada más. Para llenar una cucharadita entera hacen falta doce abejas trabajando toda su vida. ¿Y para este bote de medio kilo? Casi ochocientas abejas. Tú no llegas ni a la tapa. Entre todas visitáis unos dos millones de flores y voláis más de ochenta y ocho mil kilómetros. ¡Más de dos vueltas al mundo! Y todo eso viviendo solo unas seis semanas en verano. ¿Qué animal quieres ser ahora? Te leo en comentarios.",
+ "modelo": "eleven_v4",
+ "seed": 965088534,
+ "ajustes": {
+  "stability": 0.5,
+  "similarity_boost": 0.85
+ },
+ "who": "C",
+ "voz": "EXAVITQu4vr4xnSDxMaL",
+ "lang": "es"
+}

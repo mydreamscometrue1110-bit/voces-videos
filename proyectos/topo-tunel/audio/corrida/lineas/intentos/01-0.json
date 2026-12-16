@@ -1,0 +1,13 @@
+{
+ "texto": "[excited] ¿Y si pudieras cavar como un topo? En una hora te haces un túnel secreto… de cincuenta metros. Un topo mide unos dieciocho centímetros, y en tierra suelta cava hasta cinco metros y medio en una hora. Eso es unas treinta veces su cuerpo. A tu tamaño, más de cincuenta metros de túnel… con las manos. Sales de tu habitación, pasas bajo el jardín… y apareces en el parque. Sin que nadie te vea. Pero cavar da hambre: un topo come cada día casi lo mismo que pesa. Si pesas cincuenta kilos, te tocarían unos cuarenta kilos de lombrices. Hoy. Y mañana, otra vez. ¿Qué poder animal quieres probar ahora? Te leo en comentarios.",
+ "guion": "¿Y si pudieras cavar como un topo? En una hora te haces un túnel secreto… de cincuenta metros. Un topo mide unos dieciocho centímetros, y en tierra suelta cava hasta cinco metros y medio en una hora. Eso es unas treinta veces su cuerpo. A tu tamaño, más de cincuenta metros de túnel… con las manos. Sales de tu habitación, pasas bajo el jardín… y apareces en el parque. Sin que nadie te vea. Pero cavar da hambre: un topo come cada día casi lo mismo que pesa. Si pesas cincuenta kilos, te tocarían unos cuarenta kilos de lombrices. Hoy. Y mañana, otra vez. ¿Qué poder animal quieres probar ahora? Te leo en comentarios.",
+ "modelo": "eleven_v4",
+ "seed": 2003106271,
+ "ajustes": {
+  "stability": 0.5,
+  "similarity_boost": 0.85
+ },
+ "who": "C",
+ "voz": "EXAVITQu4vr4xnSDxMaL",
+ "lang": "es"
+}

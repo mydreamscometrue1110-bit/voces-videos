@@ -1,0 +1,147 @@
+{
+ "titulo": "¿Hasta dónde bajarías si aguantaras la respiración como este animal?",
+ "escena": "zifio",
+ "tope_caracteres": 1700,
+ "previous_text": "¡Madre mía, tienes que escuchar esto!",
+ "pausa_max_s": 0.3,
+ "textos_desde": 75,
+ "lineas": [
+  {
+   "who": "C",
+   "texto": "¿Hasta dónde bajarías si aguantaras la respiración como este animal? Spoiler: casi tres kilómetros.",
+   "tts": "[excited] ¿Hasta dónde bajarías si aguantaras la respiración como este animal? Spoiler: casi tres kilómetros."
+  },
+  {
+   "who": "C",
+   "texto": "Es el zifio de Cuvier, una ballena con pico. Coge aire… y bajas con él.",
+   "tts": "Es el zifio de Cuvier, una ballena con pico. Coge aire… y bajas con él."
+  },
+  {
+   "who": "C",
+   "texto": "Diez metros. Cien metros. A doscientos metros, la luz del sol casi ha desaparecido.",
+   "tts": "Diez metros. Cien metros. A doscientos metros, la luz del sol casi ha desaparecido."
+  },
+  {
+   "who": "C",
+   "texto": "A mil metros, oscuridad total. Y él sigue bajando tan tranquilo.",
+   "tts": "A mil metros, oscuridad total. Y él sigue bajando tan tranquilo."
+  },
+  {
+   "who": "C",
+   "texto": "Dos mil novecientos noventa y dos metros: el buceo más profundo registrado en un mamífero.",
+   "tts": "Dos mil novecientos noventa y dos metros: el buceo más profundo registrado en un mamífero."
+  },
+  {
+   "who": "C",
+   "texto": "Y otro zifio aguantó sin respirar doscientos veintidós minutos. ¡Casi cuatro horas!",
+   "tts": "Y otro zifio aguantó sin respirar doscientos veintidós minutos. ¡Casi cuatro horas!"
+  },
+  {
+   "who": "C",
+   "texto": "¿Qué poder animal quieres probar ahora? Te leo en comentarios.",
+   "tts": "¿Qué poder animal quieres probar ahora? Te leo en comentarios."
+  }
+ ],
+ "eventos": {
+  "gancho": "1:^",
+  "zifio": "2:^",
+  "aire": "2:Coge",
+  "baja": "2:bajas",
+  "diez": "3:^",
+  "cien": "3:Cien",
+  "doscientos": "3:doscientos",
+  "mil": "4:^",
+  "sigue": "4:sigue",
+  "record": "5:^",
+  "mamifero": "5:mamífero",
+  "otro": "6:^",
+  "minutos": "6:minutos",
+  "cuatro": "6:Casi",
+  "cta": "7:^"
+ },
+ "textos": [
+  [
+   "2:^",
+   "ZIFIO DE CUVIER"
+  ],
+  [
+   "3:^",
+   "10 M"
+  ],
+  [
+   "3:Cien",
+   "100 M"
+  ],
+  [
+   "3:doscientos",
+   "200 M: ADIÓS AL SOL"
+  ],
+  [
+   "4:^",
+   "1.000 M: OSCURIDAD TOTAL"
+  ],
+  [
+   "5:^",
+   "2.992 M"
+  ],
+  [
+   "5:mamífero",
+   "¡RÉCORD DE UN MAMÍFERO!"
+  ],
+  [
+   "6:minutos",
+   "222 MINUTOS SIN RESPIRAR"
+  ],
+  [
+   "6:Casi",
+   "¡CASI 4 HORAS!"
+  ],
+  [
+   "7:^",
+   "¿QUÉ PODER QUIERES?"
+  ]
+ ],
+ "tarjetas": [],
+ "checklist": {
+  "items": [],
+  "fin": "7:$"
+ },
+ "sfx": [
+  [
+   "1:^",
+   "whoosh",
+   0.35
+  ],
+  [
+   "2:Coge",
+   "whoosh",
+   0.4
+  ],
+  [
+   "4:^",
+   "golpe",
+   0.4
+  ],
+  [
+   "5:mamífero",
+   "pop",
+   0.35
+  ],
+  [
+   "6:Casi",
+   "golpe",
+   0.4
+  ],
+  [
+   "7:^-4f",
+   "pop",
+   0.3
+  ]
+ ],
+ "musica": {
+  "pista": "/home/user/videos/musica/zifio.wav",
+  "bajo_voz_db": 17,
+  "desde": 0,
+  "fade_final": 0.3
+ }
+}

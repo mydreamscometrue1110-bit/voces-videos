@@ -1,0 +1,34 @@
+{
+ "total": 0,
+ "llamadas": [],
+ "total_es": 1617,
+ "llamadas_es": [
+  {
+   "linea": 1,
+   "who": "C",
+   "texto": "[excited] ¿Y si jugaras al escondite con los ojos de un águila? Spoiler: nadie te gana. El águila real, volando alto, ve moverse un conejo a más de un kilómetro y medio. Eso son unos quince campos de fútbol, uno detrás de otro. Tu amigo se esconde tras un arbusto, en la otra punta… y aun así le ves moverse. ¡Pillado! Y para llegar antes que él, te lanzas en picado como ella: a más de doscientos cuarenta kilómetros por hora. El doble de rápido que un coche en la autopista. ¿Qué poder animal quieres probar ahora? Te leo en comentarios.",
+   "caracteres": 539,
+   "modelo": "eleven_v4",
+   "seed": 1399182380,
+   "fecha": "2026-12-16 09:35"
+  },
+  {
+   "linea": 1,
+   "who": "C",
+   "texto": "[excited] ¿Y si jugaras al escondite con los ojos de un águila? Spoiler: nadie te gana. El águila real, volando alto, ve moverse un conejo a más de un kilómetro y medio. Eso son unos quince campos de fútbol, uno detrás de otro. Tu amigo se esconde tras un arbusto, en la otra punta… y aun así le ves moverse. ¡Pillado! Y para llegar antes que él, te lanzas en picado como ella: a más de doscientos cuarenta kilómetros por hora. El doble de rápido que un coche en la autopista. ¿Qué poder animal quieres probar ahora? Te leo en comentarios.",
+   "caracteres": 539,
+   "modelo": "eleven_v4",
+   "seed": 214971109,
+   "fecha": "2026-12-16 09:49"
+  },
+  {
+   "linea": 1,
+   "who": "C",
+   "texto": "[excited] ¿Y si jugaras al escondite con los ojos de un águila? Spoiler: nadie te gana. El águila real, volando alto, ve moverse un conejo a más de un kilómetro y medio. Eso son unos quince campos de fútbol, uno detrás de otro. Tu amigo se esconde tras un arbusto, en la otra punta… y aun así le ves moverse. ¡Pillado! Y para llegar antes que él, te lanzas en picado como ella: a más de doscientos cuarenta kilómetros por hora. El doble de rápido que un coche en la autopista. ¿Qué poder animal quieres probar ahora? Te leo en comentarios.",
+   "caracteres": 539,
+   "modelo": "eleven_v4",
+   "seed": 251747979,
+   "fecha": "2026-12-16 09:50"
+  }
+ ]
+}
