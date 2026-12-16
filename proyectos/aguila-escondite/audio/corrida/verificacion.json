@@ -1,11 +1,12 @@
 {
  "ok": false,
- "tts": "[excited] ¿Y si jugaras al escondite con los ojos de un águila? Spoiler: nadie te gana. El águila real, volando alto, ve moverse un conejo a más de un kilómetro y medio. Eso son unos quince campos de fútbol, uno detrás de otro. Tu amigo se esconde tras un arbusto, en la otra punta… y aun así le ves moverse. ¡Pillado! Y para llegar antes que él, te lanzas en picado como ella: a más de doscientos cuarenta kilómetros por hora. El doble de rápido que un coche en la autopista. ¿Qué poder animal quieres probar ahora? Te leo en comentarios.",
+ "tts": "[excited] ¿Y si jugaras al escondite con los ojos de un águila? Spoiler: nadie te gana. El águila real, volando alto, ve moverse un conejo a más de un kilómetro y medio. Eso equivale a unos quince campos de fútbol, uno detrás de otro. Tu amigo se esconde tras un arbusto, en la otra punta… y aun así le ves moverse. ¡Pillado! Y para llegar antes que él, te lanzas en picado como ella: a más de doscientos cuarenta kilómetros por hora. El doble de rápido que un coche en la autopista. ¿Qué poder animal quieres probar ahora? Te leo en comentarios.",
  "modelo": "eleven_v4",
- "n_motivos": 1,
+ "n_motivos": 2,
  "motivos": [
-  "palabras < 0.5: [('El', 0.449)]"
+  "palabras < 0.5: [('Te', 0.466)]",
+  "LITERAL: «Te» prob 0.47"
  ],
- "literal": "¿Y si jugaras al escondite con los ojos de un águila? Spoiler, nadie te gana. El águila real, volando alto, ve moverse un conejo a más de un kilómetro y medio. Esos son unos 15 campos de fútbol, uno detrás de otro. Tu amigo se esconde tras un arbusto, en la otra punta, y aún así le ves moverse. ¡Pillado! Y para llegar antes que él, te lanzas en picado como ella, a más de 240 kilómetros por hora, el doble de rápido que un coche en la autopista. ¿Qué poder animal quieres probar ahora? Te leo en comentarios.",
- "p_es": 0.9994
+ "literal": "¿Y si jugaras al escondite con los ojos de un águila? Spoiler, nadie te gana. El águila real, volando alto, ve moverse un conejo a más de un kilómetro y medio. Eso equivale a unos 15 campos de fútbol, uno detrás de otro. Tu amigo se esconde tras un arbusto, en la otra punta, y aún así le ves moverse. ¡Pillado! Y para llegar antes que él, te lanzas en picado como ella, a más de 240 kilómetros por hora. El doble de rápido que un coche en la autopista. ¿Qué poder animal quieres probar ahora? Te leo en comentarios.",
+ "p_es": 0.9992
 }

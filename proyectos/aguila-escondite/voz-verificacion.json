@@ -1,11 +1,9 @@
 {
- "ok": false,
- "sha1": "baa54087a7414c23e42cb492ba7c6ae323fee4aa",
+ "ok": true,
+ "sha1": "35373fe0259b9fe3267040259aa2ecf99b9805c2",
  "modelo": "eleven_v4",
- "literal": "¿Y si jugaras al escondite con los ojos de un águila? Spoiler, nadie te gana. El águila real, volando alto, ve moverse un conejo a más de un kilómetro y medio. Esos son unos 15 campos de fútbol, uno detrás de otro. Tu amigo se esconde tras un arbusto, en la otra punta, y aún así le ves moverse. ¡Pillado! Y para llegar antes que él, te lanzas en picado como ella, a más de 240 kilómetros por hora, el doble de rápido que un coche en la autopista. ¿Qué poder animal quieres probar ahora? Te leo en comentarios.",
- "fallas": [
-  "distinta «esos» por «eso»"
- ],
+ "literal": "¿Y si jugaras al escondite con los ojos de un águila? Spoiler, nadie te gana. El águila real, volando alto, ve moverse un conejo a más de un kilómetro y medio. Eso equivale a unos 15 campos de fútbol, uno detrás de otro. Tu amigo se esconde tras un arbusto, en la otra punta, y aún así le ves moverse. ¡Pillado! Y para llegar antes que él, te lanzas en picado como ella, a más de 240 kilómetros por hora. El doble de rápido que un coche en la autopista. ¿Qué poder animal quieres probar ahora? Te leo en comentarios.",
+ "fallas": [],
  "motivos": [],
  "aceptadas": [
   {
@@ -19,30 +17,12 @@
   },
   {
    "oido": [
-    "El"
+    "Eso"
    ],
    "guion": [
-    "El"
+    "Eso"
    ],
-   "razon": "marca de 0.48 s pero 0.29 s de voz continua: es la pausa, no una vocal alargada"
-  },
-  {
-   "oido": [
-    "Esos"
-   ],
-   "guion": [
-    "Esos"
-   ],
-   "razon": "marca de 0.52 s pero 0.25 s de voz continua: es la pausa, no una vocal alargada"
-  },
-  {
-   "oido": [
-    "y"
-   ],
-   "guion": [
-    "y"
-   ],
-   "razon": "marca de 0.46 s pero 0.24 s de voz continua: es la pausa, no una vocal alargada"
+   "razon": "marca de 0.46 s pero 0.27 s de voz continua: es la pausa, no una vocal alargada"
   },
   {
    "oido": [
@@ -51,7 +31,7 @@
    "guion": [
     "Y"
    ],
-   "razon": "marca de 0.72 s pero 0.34 s de voz continua: es la pausa, no una vocal alargada"
+   "razon": "marca de 0.46 s pero 0.33 s de voz continua: es la pausa, no una vocal alargada"
   },
   {
    "oido": [
@@ -60,7 +40,7 @@
    "guion": [
     "¿Qué"
    ],
-   "razon": "marca de 0.50 s pero 0.07 s de voz continua: es la pausa, no una vocal alargada"
+   "razon": "marca de 0.68 s pero 0.12 s de voz continua: es la pausa, no una vocal alargada"
   },
   {
    "oido": [
@@ -88,584 +68,590 @@
   [
    "jugaras",
    0.62,
-   0.44,
-   0.87
+   0.42,
+   0.79
   ],
   [
    "al",
-   1.06,
-   0.12,
+   1.04,
+   0.14,
    1.0
   ],
   [
    "escondite",
    1.18,
-   0.44,
+   0.42,
    1.0
   ],
   [
    "con",
-   1.62,
+   1.6,
    0.18,
    1.0
   ],
   [
    "los",
-   1.8,
+   1.78,
    0.14,
    1.0
   ],
   [
    "ojos",
-   1.94,
-   0.26,
+   1.92,
+   0.24,
    1.0
   ],
   [
    "de",
-   2.2,
+   2.16,
    0.12,
    1.0
   ],
   [
    "un",
-   2.32,
-   0.12,
+   2.28,
+   0.14,
    1.0
   ],
   [
    "águila?",
-   2.44,
-   0.3,
+   2.42,
+   0.28,
    1.0
   ],
   [
    "Spoiler,",
-   3.22,
-   0.52,
-   0.9
+   3.08,
+   0.48,
+   0.87
   ],
   [
    "nadie",
-   4.04,
-   0.46,
-   0.99
+   3.82,
+   0.42,
+   1.0
   ],
   [
    "te",
-   4.5,
-   0.24,
+   4.24,
+   0.22,
    1.0
   ],
   [
    "gana.",
-   4.74,
-   0.32,
+   4.46,
+   0.28,
    1.0
   ],
   [
    "El",
-   5.28,
-   0.48,
+   4.98,
+   0.42,
    1.0
   ],
   [
    "águila",
-   5.76,
+   5.4,
    0.28,
    1.0
   ],
   [
    "real,",
-   6.04,
-   0.42,
-   1.0
-  ],
-  [
-   "volando",
-   6.62,
-   0.38,
-   1.0
-  ],
-  [
-   "alto,",
-   7.0,
+   5.68,
    0.34,
    1.0
   ],
   [
+   "volando",
+   6.22,
+   0.34,
+   1.0
+  ],
+  [
+   "alto,",
+   6.56,
+   0.3,
+   1.0
+  ],
+  [
    "ve",
-   7.76,
+   7.28,
    0.16,
    1.0
   ],
   [
    "moverse",
-   7.92,
-   0.38,
+   7.44,
+   0.32,
    1.0
   ],
   [
    "un",
-   8.3,
-   0.14,
-   0.96
+   7.76,
+   0.16,
+   1.0
   ],
   [
    "conejo",
-   8.44,
+   7.92,
+   0.36,
+   1.0
+  ],
+  [
+   "a",
+   8.28,
+   0.14,
+   1.0
+  ],
+  [
+   "más",
+   8.42,
+   0.2,
+   1.0
+  ],
+  [
+   "de",
+   8.62,
+   0.14,
+   1.0
+  ],
+  [
+   "un",
+   8.76,
+   0.2,
+   0.95
+  ],
+  [
+   "kilómetro",
+   8.96,
+   0.52,
+   1.0
+  ],
+  [
+   "y",
+   9.48,
+   0.18,
+   1.0
+  ],
+  [
+   "medio.",
+   9.66,
+   0.24,
+   1.0
+  ],
+  [
+   "Eso",
+   10.2,
+   0.46,
+   0.98
+  ],
+  [
+   "equivale",
+   10.66,
    0.38,
    1.0
   ],
   [
    "a",
-   8.82,
-   0.18,
-   1.0
-  ],
-  [
-   "más",
-   9.0,
-   0.26,
-   1.0
-  ],
-  [
-   "de",
-   9.26,
-   0.16,
-   1.0
-  ],
-  [
-   "un",
-   9.42,
-   0.18,
-   0.99
-  ],
-  [
-   "kilómetro",
-   9.6,
-   0.5,
-   1.0
-  ],
-  [
-   "y",
-   10.1,
-   0.16,
-   1.0
-  ],
-  [
-   "medio.",
-   10.26,
-   0.26,
-   1.0
-  ],
-  [
-   "Esos",
-   10.84,
-   0.52,
-   1.0
-  ],
-  [
-   "son",
-   11.36,
-   0.2,
-   1.0
-  ],
-  [
-   "unos",
-   11.56,
-   0.3,
-   1.0
-  ],
-  [
-   "15",
-   11.86,
-   0.4,
-   0.87
-  ],
-  [
-   "campos",
-   12.26,
-   0.44,
-   1.0
-  ],
-  [
-   "de",
-   12.7,
+   11.04,
    0.1,
    1.0
   ],
   [
-   "fútbol,",
-   12.8,
+   "unos",
+   11.14,
+   0.22,
+   1.0
+  ],
+  [
+   "15",
+   11.36,
+   0.46,
+   0.91
+  ],
+  [
+   "campos",
+   11.82,
    0.44,
    1.0
   ],
   [
+   "de",
+   12.26,
+   0.12,
+   1.0
+  ],
+  [
+   "fútbol,",
+   12.38,
+   0.42,
+   1.0
+  ],
+  [
    "uno",
-   13.48,
-   0.2,
+   13.04,
+   0.18,
    1.0
   ],
   [
    "detrás",
-   13.68,
-   0.38,
-   1.0
-  ],
-  [
-   "de",
-   14.06,
-   0.14,
-   1.0
-  ],
-  [
-   "otro.",
-   14.2,
-   0.26,
-   1.0
-  ],
-  [
-   "Tu",
-   14.98,
-   0.22,
-   1.0
-  ],
-  [
-   "amigo",
-   15.2,
-   0.28,
-   1.0
-  ],
-  [
-   "se",
-   15.48,
-   0.18,
-   1.0
-  ],
-  [
-   "esconde",
-   15.66,
+   13.22,
    0.36,
    1.0
   ],
   [
-   "tras",
-   16.02,
+   "de",
+   13.58,
+   0.12,
+   1.0
+  ],
+  [
+   "otro.",
+   13.7,
+   0.24,
+   1.0
+  ],
+  [
+   "Tu",
+   14.44,
    0.18,
    1.0
   ],
   [
+   "amigo",
+   14.62,
+   0.24,
+   1.0
+  ],
+  [
+   "se",
+   14.86,
+   0.16,
+   1.0
+  ],
+  [
+   "esconde",
+   15.02,
+   0.32,
+   1.0
+  ],
+  [
+   "tras",
+   15.34,
+   0.16,
+   1.0
+  ],
+  [
    "un",
-   16.2,
-   0.22,
+   15.5,
+   0.2,
    1.0
   ],
   [
    "arbusto,",
-   16.42,
-   0.46,
+   15.7,
+   0.44,
    1.0
   ],
   [
    "en",
-   17.06,
+   16.28,
    0.16,
    1.0
   ],
   [
    "la",
-   17.22,
-   0.1,
+   16.44,
+   0.08,
    1.0
   ],
   [
    "otra",
-   17.32,
-   0.18,
-   1.0
-  ],
-  [
-   "punta,",
-   17.5,
-   0.42,
-   1.0
-  ],
-  [
-   "y",
-   18.06,
-   0.46,
-   1.0
-  ],
-  [
-   "aún",
-   18.52,
-   0.24,
-   0.99
-  ],
-  [
-   "así",
-   18.76,
-   0.34,
-   1.0
-  ],
-  [
-   "le",
-   19.1,
-   0.34,
-   1.0
-  ],
-  [
-   "ves",
-   19.44,
-   0.24,
-   1.0
-  ],
-  [
-   "moverse.",
-   19.68,
-   0.46,
-   1.0
-  ],
-  [
-   "¡Pillado!",
-   20.62,
-   0.52,
-   0.98
-  ],
-  [
-   "Y",
-   21.14,
-   0.72,
-   0.9
-  ],
-  [
-   "para",
-   21.86,
+   16.52,
    0.2,
    1.0
   ],
   [
-   "llegar",
-   22.06,
-   0.24,
+   "punta,",
+   16.72,
+   0.38,
    1.0
   ],
   [
-   "antes",
-   22.3,
-   0.3,
+   "y",
+   17.24,
+   0.38,
    1.0
   ],
   [
-   "que",
-   22.6,
-   0.22,
+   "aún",
+   17.62,
+   0.26,
    1.0
   ],
   [
-   "él,",
-   22.82,
-   0.22,
-   0.99
+   "así",
+   17.88,
+   0.32,
+   1.0
   ],
   [
-   "te",
-   23.2,
+   "le",
+   18.2,
+   0.16,
+   1.0
+  ],
+  [
+   "ves",
+   18.36,
+   0.16,
+   1.0
+  ],
+  [
+   "moverse.",
+   18.52,
+   0.44,
+   1.0
+  ],
+  [
+   "¡Pillado!",
+   19.4,
+   0.48,
+   0.97
+  ],
+  [
+   "Y",
+   20.06,
+   0.46,
+   1.0
+  ],
+  [
+   "para",
+   20.52,
    0.18,
    1.0
   ],
   [
+   "llegar",
+   20.7,
+   0.22,
+   1.0
+  ],
+  [
+   "antes",
+   20.92,
+   0.24,
+   1.0
+  ],
+  [
+   "que",
+   21.16,
+   0.2,
+   1.0
+  ],
+  [
+   "él,",
+   21.36,
+   0.2,
+   1.0
+  ],
+  [
+   "te",
+   21.7,
+   0.14,
+   1.0
+  ],
+  [
    "lanzas",
-   23.38,
-   0.52,
+   21.84,
+   0.42,
    1.0
   ],
   [
    "en",
-   23.9,
-   0.16,
-   0.9
+   22.26,
+   0.14,
+   0.82
   ],
   [
    "picado",
-   24.06,
+   22.4,
    0.34,
    1.0
   ],
   [
    "como",
-   24.4,
-   0.24,
-   1.0
-  ],
-  [
-   "ella,",
-   24.64,
-   0.3,
-   1.0
-  ],
-  [
-   "a",
-   25.14,
-   0.38,
-   1.0
-  ],
-  [
-   "más",
-   25.52,
+   22.74,
    0.2,
    1.0
   ],
   [
+   "ella,",
+   22.94,
+   0.28,
+   1.0
+  ],
+  [
+   "a",
+   23.44,
+   0.26,
+   1.0
+  ],
+  [
+   "más",
+   23.7,
+   0.18,
+   1.0
+  ],
+  [
    "de",
-   25.72,
-   0.14,
+   23.88,
+   0.12,
    1.0
   ],
   [
    "240",
-   25.86,
-   0.86,
+   24.0,
+   0.76,
    1.0
   ],
   [
    "kilómetros",
-   26.72,
-   0.76,
-   0.89
+   24.76,
+   0.84,
+   0.97
   ],
   [
    "por",
-   27.48,
+   25.6,
    0.24,
    1.0
   ],
   [
-   "hora,",
-   27.72,
-   0.24,
+   "hora.",
+   25.84,
+   0.22,
    1.0
   ],
   [
-   "el",
-   28.24,
+   "El",
+   26.3,
    0.4,
-   1.0
+   0.99
   ],
   [
    "doble",
-   28.64,
-   0.38,
+   26.7,
+   0.34,
    1.0
   ],
   [
    "de",
-   29.02,
-   0.14,
+   27.04,
+   0.12,
    1.0
   ],
   [
    "rápido",
-   29.16,
-   0.32,
+   27.16,
+   0.3,
    1.0
   ],
   [
    "que",
-   29.48,
-   0.24,
+   27.46,
+   0.2,
    1.0
   ],
   [
    "un",
-   29.72,
-   0.14,
+   27.66,
+   0.12,
    1.0
   ],
   [
    "coche",
-   29.86,
-   0.28,
+   27.78,
+   0.26,
    1.0
   ],
   [
    "en",
-   30.14,
-   0.1,
-   1.0
-  ],
-  [
-   "la",
-   30.24,
+   28.04,
    0.08,
    1.0
   ],
   [
+   "la",
+   28.12,
+   0.06,
+   1.0
+  ],
+  [
    "autopista.",
-   30.32,
-   0.54,
+   28.18,
+   0.48,
    1.0
   ],
   [
    "¿Qué",
-   31.18,
-   0.5,
-   1.0
+   28.66,
+   0.68,
+   0.93
   ],
   [
    "poder",
-   31.68,
-   0.28,
-   0.99
+   29.34,
+   0.22,
+   1.0
   ],
   [
    "animal",
-   31.96,
+   29.56,
    0.28,
    1.0
   ],
   [
    "quieres",
-   32.24,
+   29.84,
    0.34,
    1.0
   ],
   [
    "probar",
-   32.58,
+   30.18,
    0.4,
    1.0
   ],
   [
    "ahora?",
-   32.98,
-   0.26,
+   30.58,
+   0.2,
    1.0
   ],
   [
    "Te",
-   33.5,
-   0.32,
-   0.98
+   31.04,
+   0.28,
+   0.65
   ],
   [
    "leo",
-   33.82,
-   0.24,
+   31.32,
+   0.18,
    1.0
   ],
   [
    "en",
-   34.06,
+   31.5,
    0.08,
    1.0
   ],
   [
    "comentarios.",
-   34.14,
-   0.46,
-   1.0
+   31.58,
+   0.4,
+   0.99
   ]
  ]
 }
