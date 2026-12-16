@@ -24,8 +24,8 @@ La otra sesión (la que renderiza los vídeos) no puede usarla, así que aquí s
    python herramienta/motor/nucleo/voz.py proyectos/$p saldo
    python herramienta/motor/nucleo/voz.py proyectos/$p
    ```
-   Cada guion cuesta unos 520–630 caracteres. Usa la voz de `herramienta/perfil.json`
-   (voz_id EXAVITQu4vr4xnSDxMaL) y el modelo eleven_v4, como todos los vídeos del canal.
+   Cada guion cuesta unos 520–630 caracteres. Usa `herramienta/perfil.json` TAL CUAL: las líneas llevan who="C", que usa voz_id_2 (TX3LPaxmHKxFdv7VOQHJ, Liam).
+   Esa es la voz de TODO el canal. Modelo eleven_v4. Host que funciona con la clave nueva: api.us.elevenlabs.io.
    La verificación literal tiene que salir bien. Un aviso por números escritos en cifras no es un fallo.
 4. Sube los resultados (`voz.wav`, `voz-seca.wav`, `palabras.json`, `voz-verificacion.json` y la carpeta `audio/` de cada proyecto):
    ```bash
