@@ -1,13 +1,14 @@
 {
  "ok": false,
- "sha1": "4102623fdae05cf0ad2430b51b8e81ccf8c5c2fa",
+ "sha1": "852c81db88253d2cdec9c1923f85aa5c11bea2b4",
  "modelo": "eleven_v4",
- "literal": "¿Hasta dónde bajarías si aguantaras la respiración como este animal? Spoiler, casi tres kilómetros. Es el cifio de Cubier, una ballena con pico. Coge aire y bajas con él. Diez metros. Cien metros. A doscientos metros, la luz del sol casi ha desaparecido. A mil metros, oscuridad total. Y él sigue bajando tan tranquilo. 2 .992 metros, el buceo más profundo registrado en un mamífero. Y otro cifio aguantó sin respirar 222 minutos, ¡casi 4 horas! ¿Qué poder animal quieres probar ahora? Te leo en comentarios.",
+ "literal": "¿Hasta dónde bajarías si aguantaras la respiración como este animal? Spoiler, casi 3 kilómetros. Es el cifio de Cubier, una ballena con pico. Coge aire y bajas con él. 10 metros. 100 metros. A 200 metros, la luz del sol casi ha desaparecido. A mil metros, oscuridad total. Y él sigue bajando tan tranquilo. 2 .992 metros. El buceo más profundo registrado en un mamífero. Y otro cifio aguantó sin respirar 222 minutos. ¡Casi 4 horas! ¿Qué poder animal quieres probar ahora? Te leo en comentarios.",
  "fallas": [
   "falta «mil»"
  ],
  "motivos": [
-  "«.992» dura 1.38 s (1.38 s con voz)"
+  "«.992» dura 1.34 s (1.12 s con voz)",
+  "«222» dura 1.26 s (1.26 s con voz)"
  ],
  "aceptadas": [
   {
@@ -44,7 +45,7 @@
    "guion": [
     "Coge"
    ],
-   "razon": "marca de 0.56 s pero 0.26 s de voz continua: es la pausa, no una vocal alargada"
+   "razon": "marca de 0.46 s pero 0.23 s de voz continua: es la pausa, no una vocal alargada"
   },
   {
    "oido": [
@@ -53,25 +54,7 @@
    "guion": [
     "y"
    ],
-   "razon": "marca de 0.56 s pero 0.19 s de voz continua: es la pausa, no una vocal alargada"
-  },
-  {
-   "oido": [
-    "2"
-   ],
-   "guion": [
-    "2"
-   ],
-   "razon": "marca de 0.98 s pero 0.34 s de voz continua: es la pausa, no una vocal alargada"
-  },
-  {
-   "oido": [
-    "2"
-   ],
-   "guion": [
-    "2"
-   ],
-   "razon": "marca de 0.98 s pero 0.34 s de voz continua: es la pausa, no una vocal alargada"
+   "razon": "marca de 0.68 s pero 0.27 s de voz continua: es la pausa, no una vocal alargada"
   },
   {
    "oido": [
@@ -80,25 +63,25 @@
    "guion": [
     "Y"
    ],
-   "razon": "marca de 0.50 s pero 0.17 s de voz continua: es la pausa, no una vocal alargada"
+   "razon": "marca de 0.56 s pero 0.28 s de voz continua: es la pausa, no una vocal alargada"
   },
   {
    "oido": [
-    "222"
+    "¡Casi"
    ],
    "guion": [
-    "222"
+    "¡Casi"
    ],
-   "razon": "marca de 1.28 s pero 0.66 s de voz continua: es la pausa, no una vocal alargada"
+   "razon": "marca de 0.50 s pero 0.29 s de voz continua: es la pausa, no una vocal alargada"
   },
   {
    "oido": [
-    "¡casi"
+    "¿Qué"
    ],
    "guion": [
-    "¡casi"
+    "¿Qué"
    ],
-   "razon": "marca de 0.50 s pero 0.28 s de voz continua: es la pausa, no una vocal alargada"
+   "razon": "marca de 0.50 s pero 0.29 s de voz continua: es la pausa, no una vocal alargada"
   }
  ],
  "palabras": [
@@ -106,517 +89,517 @@
    "¿Hasta",
    0.0,
    0.66,
-   1.0
+   0.99
   ],
   [
    "dónde",
    0.66,
-   0.28,
+   0.22,
    1.0
   ],
   [
    "bajarías",
-   0.94,
-   0.54,
-   0.96
+   0.88,
+   0.52,
+   0.99
   ],
   [
    "si",
-   1.48,
-   0.16,
-   0.99
+   1.4,
+   0.14,
+   1.0
   ],
   [
    "aguantaras",
-   1.64,
-   0.48,
-   0.99
+   1.54,
+   0.44,
+   1.0
   ],
   [
    "la",
-   2.12,
-   0.16,
+   1.98,
+   0.14,
    1.0
   ],
   [
    "respiración",
-   2.28,
-   0.58,
+   2.12,
+   0.52,
    1.0
   ],
   [
    "como",
+   2.64,
+   0.22,
+   1.0
+  ],
+  [
+   "este",
    2.86,
    0.24,
    1.0
   ],
   [
-   "este",
-   3.1,
-   0.24,
-   1.0
-  ],
-  [
    "animal?",
-   3.34,
-   0.38,
+   3.1,
+   0.34,
    1.0
   ],
   [
    "Spoiler,",
-   4.14,
-   0.6,
-   0.96
+   3.86,
+   0.56,
+   0.89
   ],
   [
    "casi",
-   5.06,
+   4.68,
    0.3,
    1.0
   ],
   [
-   "tres",
-   5.36,
-   0.38,
-   0.41
+   "3",
+   4.98,
+   0.34,
+   0.87
   ],
   [
    "kilómetros.",
-   5.74,
-   0.54,
+   5.32,
+   0.52,
    1.0
   ],
   [
    "Es",
-   6.66,
-   0.44,
+   6.16,
+   0.4,
    1.0
   ],
   [
    "el",
-   7.1,
-   0.2,
+   6.56,
+   0.14,
    1.0
   ],
   [
    "cifio",
-   7.3,
-   0.34,
+   6.7,
+   0.36,
    0.97
   ],
   [
    "de",
-   7.64,
+   7.06,
    0.12,
    1.0
   ],
   [
    "Cubier,",
-   7.76,
+   7.18,
    0.36,
-   0.78
+   0.73
   ],
   [
    "una",
-   8.36,
-   0.28,
+   7.76,
+   0.24,
    1.0
   ],
   [
    "ballena",
-   8.64,
-   0.38,
+   8.0,
+   0.34,
    1.0
   ],
   [
    "con",
-   9.02,
-   0.22,
+   8.34,
+   0.24,
    1.0
   ],
   [
    "pico.",
-   9.24,
+   8.58,
    0.32,
    1.0
   ],
   [
    "Coge",
-   9.82,
-   0.56,
+   9.14,
+   0.46,
    1.0
   ],
   [
    "aire",
-   10.38,
-   0.28,
+   9.6,
+   0.24,
    1.0
   ],
   [
    "y",
-   10.66,
-   0.56,
-   1.0
+   9.84,
+   0.68,
+   0.99
   ],
   [
    "bajas",
-   11.22,
-   0.36,
+   10.52,
+   0.38,
    1.0
   ],
   [
    "con",
-   11.58,
-   0.18,
+   10.9,
+   0.16,
    1.0
   ],
   [
    "él.",
-   11.76,
-   0.22,
-   1.0
-  ],
-  [
-   "Diez",
-   12.4,
-   0.34,
-   0.91
-  ],
-  [
-   "metros.",
-   12.74,
-   0.34,
-   1.0
-  ],
-  [
-   "Cien",
-   13.42,
-   0.42,
-   0.99
-  ],
-  [
-   "metros.",
-   13.84,
-   0.36,
-   1.0
-  ],
-  [
-   "A",
-   14.52,
-   0.44,
-   1.0
-  ],
-  [
-   "doscientos",
-   14.96,
-   0.54,
-   0.95
-  ],
-  [
-   "metros,",
-   15.5,
-   0.3,
-   1.0
-  ],
-  [
-   "la",
-   16.04,
-   0.28,
-   1.0
-  ],
-  [
-   "luz",
-   16.32,
+   11.06,
    0.2,
    1.0
   ],
   [
+   "10",
+   11.58,
+   0.34,
+   0.99
+  ],
+  [
+   "metros.",
+   11.92,
+   0.4,
+   1.0
+  ],
+  [
+   "100",
+   12.6,
+   0.42,
+   1.0
+  ],
+  [
+   "metros.",
+   13.02,
+   0.5,
+   1.0
+  ],
+  [
+   "A",
+   13.76,
+   0.4,
+   1.0
+  ],
+  [
+   "200",
+   14.16,
+   0.38,
+   1.0
+  ],
+  [
+   "metros,",
+   14.54,
+   0.4,
+   1.0
+  ],
+  [
+   "la",
+   15.18,
+   0.12,
+   1.0
+  ],
+  [
+   "luz",
+   15.3,
+   0.16,
+   1.0
+  ],
+  [
    "del",
-   16.52,
-   0.18,
+   15.46,
+   0.16,
    1.0
   ],
   [
    "sol",
-   16.7,
-   0.22,
+   15.62,
+   0.2,
    0.99
   ],
   [
    "casi",
-   16.92,
+   15.82,
    0.44,
    1.0
   ],
   [
    "ha",
-   17.36,
+   16.26,
    0.16,
    1.0
   ],
   [
    "desaparecido.",
-   17.52,
-   0.74,
+   16.42,
+   0.66,
    1.0
   ],
   [
    "A",
-   18.56,
-   0.42,
+   17.5,
+   0.22,
    1.0
   ],
   [
    "mil",
-   18.98,
+   17.72,
    0.18,
-   1.0
+   0.16
   ],
   [
    "metros,",
-   19.16,
-   0.4,
+   17.9,
+   0.38,
    1.0
   ],
   [
    "oscuridad",
-   19.98,
+   18.64,
    0.52,
    1.0
   ],
   [
    "total.",
-   20.5,
-   0.36,
+   19.16,
+   0.4,
    1.0
   ],
   [
    "Y",
-   21.18,
-   0.44,
+   19.84,
+   0.34,
    1.0
   ],
   [
    "él",
-   21.62,
-   0.16,
+   20.18,
+   0.14,
    1.0
   ],
   [
    "sigue",
-   21.78,
+   20.32,
    0.32,
    1.0
   ],
   [
    "bajando",
-   22.1,
-   0.48,
+   20.64,
+   0.44,
    1.0
   ],
   [
    "tan",
-   22.58,
-   0.34,
+   21.08,
+   0.28,
    1.0
   ],
   [
    "tranquilo.",
-   22.92,
-   0.68,
+   21.36,
+   0.56,
    1.0
   ],
   [
    "2",
-   23.6,
-   0.98,
+   22.42,
+   0.4,
    1.0
   ],
   [
    ".992",
-   24.58,
-   1.38,
-   0.99
+   22.82,
+   1.34,
+   0.97
   ],
   [
-   "metros,",
-   25.96,
-   0.34,
+   "metros.",
+   24.16,
+   0.38,
    1.0
   ],
   [
-   "el",
-   26.6,
-   0.38,
+   "El",
+   24.88,
+   0.3,
    1.0
   ],
   [
    "buceo",
-   26.98,
-   0.38,
+   25.18,
+   0.4,
    1.0
   ],
   [
    "más",
-   27.36,
+   25.58,
    0.34,
    1.0
   ],
   [
    "profundo",
-   27.7,
-   0.52,
+   25.92,
+   0.46,
    1.0
   ],
   [
    "registrado",
-   28.22,
-   0.64,
+   26.38,
+   0.58,
    1.0
   ],
   [
    "en",
-   28.86,
-   0.14,
-   1.0
-  ],
-  [
-   "un",
-   29.0,
+   26.96,
    0.12,
    1.0
   ],
   [
-   "mamífero.",
-   29.12,
-   0.62,
+   "un",
+   27.08,
+   0.1,
    1.0
   ],
   [
-   "Y",
-   29.84,
+   "mamífero.",
+   27.18,
    0.5,
    1.0
   ],
   [
+   "Y",
+   27.68,
+   0.56,
+   0.78
+  ],
+  [
    "otro",
-   30.34,
+   28.24,
    0.22,
    1.0
   ],
   [
    "cifio",
-   30.56,
+   28.46,
    0.4,
-   0.97
+   0.95
   ],
   [
    "aguantó",
-   30.96,
-   0.44,
+   28.86,
+   0.46,
    1.0
   ],
   [
    "sin",
-   31.4,
-   0.18,
+   29.32,
+   0.12,
    1.0
   ],
   [
    "respirar",
-   31.58,
-   0.5,
+   29.44,
+   0.48,
    1.0
   ],
   [
    "222",
-   32.08,
-   1.28,
+   29.92,
+   1.26,
    0.99
   ],
   [
-   "minutos,",
-   33.36,
+   "minutos.",
+   31.18,
    0.38,
    1.0
   ],
   [
-   "¡casi",
-   34.06,
+   "¡Casi",
+   31.86,
    0.5,
-   0.9
+   0.99
   ],
   [
    "4",
-   34.56,
+   32.36,
    0.38,
-   0.56
+   0.81
   ],
   [
    "horas!",
-   34.94,
-   0.38,
-   1.0
-  ],
-  [
-   "¿Qué",
-   35.66,
-   0.44,
-   1.0
-  ],
-  [
-   "poder",
-   36.1,
-   0.28,
-   1.0
-  ],
-  [
-   "animal",
-   36.38,
-   0.28,
-   1.0
-  ],
-  [
-   "quieres",
-   36.66,
+   32.74,
    0.34,
    1.0
   ],
   [
-   "probar",
-   37.0,
-   0.38,
+   "¿Qué",
+   33.4,
+   0.5,
    1.0
   ],
   [
-   "ahora?",
-   37.38,
-   0.28,
-   1.0
-  ],
-  [
-   "Te",
-   37.94,
-   0.28,
-   0.91
-  ],
-  [
-   "leo",
-   38.22,
+   "poder",
+   33.9,
    0.24,
    1.0
   ],
   [
+   "animal",
+   34.14,
+   0.26,
+   1.0
+  ],
+  [
+   "quieres",
+   34.4,
+   0.3,
+   1.0
+  ],
+  [
+   "probar",
+   34.7,
+   0.36,
+   1.0
+  ],
+  [
+   "ahora?",
+   35.06,
+   0.2,
+   1.0
+  ],
+  [
+   "Te",
+   35.52,
+   0.26,
+   0.97
+  ],
+  [
+   "leo",
+   35.78,
+   0.22,
+   1.0
+  ],
+  [
    "en",
-   38.46,
+   36.0,
    0.08,
    1.0
   ],
   [
    "comentarios.",
-   38.54,
-   0.46,
-   1.0
+   36.08,
+   0.42,
+   0.99
   ]
  ]
 }
