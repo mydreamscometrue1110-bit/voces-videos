@@ -1,0 +1,85 @@
+{
+ "titulo": "Los elefantes oyen con los pies",
+ "escena": "elefante_pies",
+ "tope_caracteres": 1700,
+ "previous_text": "¡Madre mía, tienes que escuchar esto!",
+ "pausa_max_s": 0.3,
+ "textos_desde": 75,
+ "lineas": [
+  {
+   "who": "C",
+   "texto": "Los elefantes pueden oír… con los pies.",
+   "tts": "[excited] Los elefantes pueden oír… con los pies."
+  },
+  {
+   "who": "C",
+   "texto": "Cuando un elefante llama a otro, hace un ruido tan grave que tú casi ni lo oyes.",
+   "tts": "Cuando un elefante llama a otro, hace un ruido tan grave que tú casi ni lo oyes."
+  },
+  {
+   "who": "C",
+   "texto": "Ese ruido viaja por el aire… y también por el suelo, como un pequeño terremoto.",
+   "tts": "Ese ruido viaja por el aire… y también por el suelo, como un pequeño terremoto."
+  },
+  {
+   "who": "C",
+   "texto": "¡Y por el suelo puede llegar a más de dos kilómetros!",
+   "tts": "[excited] ¡Y por el suelo puede llegar a más de dos kilómetros!"
+  },
+  {
+   "who": "C",
+   "texto": "Los otros elefantes lo notan en las patas. Tienen sensores en las plantas de los pies.",
+   "tts": "Los otros elefantes lo notan en las patas. Tienen sensores en las plantas de los pies."
+  },
+  {
+   "who": "C",
+   "texto": "Por eso a veces se quedan quietos, con una pata levantada… escuchando el suelo.",
+   "tts": "Por eso a veces se quedan quietos, con una pata levantada… escuchando el suelo."
+  },
+  {
+   "who": "C",
+   "texto": "¿Qué animal quieres que pruebe ahora? Te leo en comentarios.",
+   "tts": "¿Qué animal quieres que pruebe ahora? Te leo en comentarios."
+  }
+ ],
+ "textos": [
+  [
+   "1:^",
+   "¿OYEN CON LOS PIES?"
+  ],
+  [
+   "2:^",
+   "RUIDO SUPERGRAVE"
+  ],
+  [
+   "3:^",
+   "VIAJA POR EL SUELO"
+  ],
+  [
+   "4:^",
+   "+2 KM"
+  ],
+  [
+   "5:^",
+   "SENSORES EN LOS PIES"
+  ],
+  [
+   "6:^",
+   "ESCUCHANDO EL SUELO"
+  ],
+  [
+   "7:^",
+   "¿QUÉ ANIMAL SIGUE?"
+  ]
+ ],
+ "eventos": {},
+ "sfx": [
+  [
+   "1:^",
+   "whoosh",
+   0.4
+  ]
+ ],
+ "tarjetas": [],
+ "checklist": []
+}

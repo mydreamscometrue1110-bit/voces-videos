@@ -1,0 +1,85 @@
+{
+ "titulo": "El avestruz NO esconde la cabeza",
+ "escena": "avestruz_cabeza",
+ "tope_caracteres": 1700,
+ "previous_text": "¡Madre mía, tienes que escuchar esto!",
+ "pausa_max_s": 0.3,
+ "textos_desde": 75,
+ "lineas": [
+  {
+   "who": "C",
+   "texto": "El avestruz no esconde la cabeza bajo tierra. Nunca.",
+   "tts": "[excited] El avestruz no esconde la cabeza bajo tierra. Nunca."
+  },
+  {
+   "who": "C",
+   "texto": "Si lo hiciera, no podría respirar. Se ahogaría.",
+   "tts": "Si lo hiciera, no podría respirar. Se ahogaría."
+  },
+  {
+   "who": "C",
+   "texto": "Entonces, ¿de dónde sale el mito?",
+   "tts": "Entonces, ¿de dónde sale el mito?"
+  },
+  {
+   "who": "C",
+   "texto": "El avestruz cava su nido en el suelo, un agujero poco profundo.",
+   "tts": "El avestruz cava su nido en el suelo, un agujero poco profundo."
+  },
+  {
+   "who": "C",
+   "texto": "¡Y varias veces al día mete el pico para dar la vuelta a sus huevos!",
+   "tts": "[excited] ¡Y varias veces al día mete el pico para dar la vuelta a sus huevos!"
+  },
+  {
+   "who": "C",
+   "texto": "Desde lejos parece que tiene la cabeza enterrada. Pero solo está cuidando a sus crías.",
+   "tts": "Desde lejos parece que tiene la cabeza enterrada. Pero solo está cuidando a sus crías."
+  },
+  {
+   "who": "C",
+   "texto": "¿Tú también te lo creías? Dímelo en comentarios.",
+   "tts": "¿Tú también te lo creías? Dímelo en comentarios."
+  }
+ ],
+ "textos": [
+  [
+   "1:^",
+   "NO ESCONDE LA CABEZA"
+  ],
+  [
+   "2:^",
+   "SE AHOGARÍA"
+  ],
+  [
+   "3:^",
+   "¿Y EL MITO?"
+  ],
+  [
+   "4:^",
+   "NIDO EN EL SUELO"
+  ],
+  [
+   "5:^",
+   "DA LA VUELTA A LOS HUEVOS"
+  ],
+  [
+   "6:^",
+   "CUIDANDO A SUS CRÍAS"
+  ],
+  [
+   "7:^",
+   "¿TE LO CREÍAS?"
+  ]
+ ],
+ "eventos": {},
+ "sfx": [
+  [
+   "1:^",
+   "whoosh",
+   0.4
+  ]
+ ],
+ "tarjetas": [],
+ "checklist": []
+}

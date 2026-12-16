@@ -1,0 +1,85 @@
+{
+ "titulo": "El león NO es el rey de la selva",
+ "escena": "leon_rey",
+ "tope_caracteres": 1700,
+ "previous_text": "¡Madre mía, tienes que escuchar esto!",
+ "pausa_max_s": 0.3,
+ "textos_desde": 75,
+ "lineas": [
+  {
+   "who": "C",
+   "texto": "El león no es el rey de la selva.",
+   "tts": "[excited] El león no es el rey de la selva."
+  },
+  {
+   "who": "C",
+   "texto": "Para empezar… el león no vive en la selva.",
+   "tts": "Para empezar… el león no vive en la selva."
+  },
+  {
+   "who": "C",
+   "texto": "Vive en la sabana: hierba alta, pocos árboles y mucho sol.",
+   "tts": "Vive en la sabana: hierba alta, pocos árboles y mucho sol."
+  },
+  {
+   "who": "C",
+   "texto": "Y otra cosa: el que caza casi siempre no es él.",
+   "tts": "Y otra cosa: el que caza casi siempre no es él."
+  },
+  {
+   "who": "C",
+   "texto": "¡Son las leonas! Cazan en grupo, y hacen la gran mayoría de las cacerías.",
+   "tts": "[excited] ¡Son las leonas! Cazan en grupo, y hacen la gran mayoría de las cacerías."
+  },
+  {
+   "who": "C",
+   "texto": "Entonces, ¿qué hace el macho? Defiende el territorio… y come primero.",
+   "tts": "Entonces, ¿qué hace el macho? Defiende el territorio… y come primero."
+  },
+  {
+   "who": "C",
+   "texto": "¿Quién crees que es el verdadero rey? Dímelo en comentarios.",
+   "tts": "¿Quién crees que es el verdadero rey? Dímelo en comentarios."
+  }
+ ],
+ "textos": [
+  [
+   "1:^",
+   "¿REY DE LA SELVA?"
+  ],
+  [
+   "2:^",
+   "NO VIVE EN LA SELVA"
+  ],
+  [
+   "3:^",
+   "VIVE EN LA SABANA"
+  ],
+  [
+   "4:^",
+   "NO CAZA ÉL"
+  ],
+  [
+   "5:^",
+   "CAZAN LAS LEONAS"
+  ],
+  [
+   "6:^",
+   "DEFIENDE… Y COME"
+  ],
+  [
+   "7:^",
+   "¿QUIÉN ES EL REY?"
+  ]
+ ],
+ "eventos": {},
+ "sfx": [
+  [
+   "1:^",
+   "whoosh",
+   0.4
+  ]
+ ],
+ "tarjetas": [],
+ "checklist": []
+}
