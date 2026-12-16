@@ -1,616 +1,616 @@
 {
  "ok": false,
- "sha1": "6629e9742c2a18c41aa07fd2e7cdc8928b444bca",
+ "sha1": "07338fdf42ed22979f4a6cec4f65f844434346ab",
  "modelo": "eleven_v4",
- "literal": "¿Cuántos huevos de gallina tendrías que echar en la balanza para igualar un solo huevo de avestruz? Es el huevo más grande de todas las aves vivas. Mide unos 15 centímetros y pesa alrededor de kilo y medio. Un huevo de gallina grande pesa unos 57 gramos. Vamos a la balanza. Uno, nada. Cinco, nada. Diez, sigue sin moverse. Veinte, ya casi. Y con veinticuatro, ¡equilibrio! Un huevo de avestruz vale como 24 de gallina. Y si lo quieres coser duro, prepárate. Tarda alrededor de hora y media. ¿Qué huevo comparo ahora? Te leo en comentarios.",
+ "literal": "¿Cuántos huevos de gallina tendrías que echar en la balanza para igualar un solo huevo de avestruz? Es el huevo más grande de todas las aves vivas. Mide unos 15 centímetros y pesa alrededor de kilo y medio. Un huevo de gallina grande pesa unos 57 gramos. Vamos a la balanza. Uno, nada. Cinco, nada. Diez, sigue sin moverse. Veinte, ya casi. Y con veinticuatro, equilibrio. Un huevo de avestruz vale como 24 de gallina. Y si lo quieres cocer duro, prepárate. Tarda alrededor de hora y media. ¿Qué huevo comparo ahora? Te leo en comentarios.",
  "fallas": [],
  "motivos": [
-  "«Diez,» dura 0.58 s (0.58 s con voz)"
+  "«Diez,» dura 0.48 s (0.46 s con voz)"
  ],
  "aceptadas": [
   {
    "oido": [
-    "coser"
-   ],
-   "guion": [
-    "cocer"
-   ],
-   "razon": "homófonos"
-  },
-  {
-   "oido": [
     "Es"
    ],
    "guion": [
     "Es"
    ],
-   "razon": "marca de 0.50 s pero 0.30 s de voz continua: es la pausa, no una vocal alargada"
+   "razon": "marca de 0.46 s pero 0.30 s de voz continua: es la pausa, no una vocal alargada"
   },
   {
    "oido": [
-    "¿Qué"
+    "nada."
    ],
    "guion": [
-    "¿Qué"
+    "nada."
    ],
-   "razon": "marca de 0.46 s pero 0.10 s de voz continua: es la pausa, no una vocal alargada"
+   "razon": "marca de 0.46 s pero 0.26 s de voz continua: es la pausa, no una vocal alargada"
+  },
+  {
+   "oido": [
+    "casi."
+   ],
+   "guion": [
+    "casi."
+   ],
+   "razon": "marca de 0.50 s pero 0.34 s de voz continua: es la pausa, no una vocal alargada"
   }
  ],
  "palabras": [
   [
    "¿Cuántos",
    0.0,
-   0.84,
-   1.0
+   0.8,
+   0.95
   ],
   [
    "huevos",
-   0.84,
-   0.32,
+   0.8,
+   0.34,
    1.0
   ],
   [
    "de",
-   1.16,
-   0.1,
+   1.14,
+   0.12,
    1.0
   ],
   [
    "gallina",
    1.26,
-   0.36,
+   0.34,
    1.0
   ],
   [
    "tendrías",
-   1.62,
-   0.48,
+   1.6,
+   0.46,
    1.0
   ],
   [
    "que",
-   2.1,
-   0.14,
+   2.06,
+   0.12,
    1.0
   ],
   [
    "echar",
-   2.24,
+   2.18,
    0.2,
    1.0
   ],
   [
    "en",
-   2.44,
-   0.16,
+   2.38,
+   0.14,
    1.0
   ],
   [
    "la",
-   2.6,
-   0.08,
+   2.52,
+   0.1,
    1.0
   ],
   [
    "balanza",
-   2.68,
-   0.44,
+   2.62,
+   0.38,
    1.0
   ],
   [
    "para",
-   3.12,
-   0.26,
+   3.0,
+   0.24,
    1.0
   ],
   [
    "igualar",
-   3.38,
-   0.42,
+   3.24,
+   0.4,
    1.0
   ],
   [
    "un",
-   3.8,
-   0.36,
-   1.0
-  ],
-  [
-   "solo",
-   4.16,
-   0.32,
-   1.0
-  ],
-  [
-   "huevo",
-   4.48,
-   0.32,
-   1.0
-  ],
-  [
-   "de",
-   4.8,
-   0.12,
-   1.0
-  ],
-  [
-   "avestruz?",
-   4.92,
-   0.54,
-   1.0
-  ],
-  [
-   "Es",
-   5.62,
-   0.5,
-   1.0
-  ],
-  [
-   "el",
-   6.12,
-   0.12,
-   1.0
-  ],
-  [
-   "huevo",
-   6.24,
+   3.64,
    0.26,
    1.0
   ],
   [
-   "más",
-   6.5,
-   0.36,
-   1.0
+   "solo",
+   3.9,
+   0.34,
+   0.99
   ],
   [
-   "grande",
-   6.86,
-   0.36,
+   "huevo",
+   4.24,
+   0.32,
    1.0
   ],
   [
    "de",
-   7.22,
+   4.56,
+   0.1,
+   1.0
+  ],
+  [
+   "avestruz?",
+   4.66,
+   0.52,
+   1.0
+  ],
+  [
+   "Es",
+   5.34,
+   0.46,
+   1.0
+  ],
+  [
+   "el",
+   5.8,
+   0.12,
+   1.0
+  ],
+  [
+   "huevo",
+   5.92,
+   0.24,
+   1.0
+  ],
+  [
+   "más",
+   6.16,
+   0.3,
+   1.0
+  ],
+  [
+   "grande",
+   6.46,
+   0.38,
+   1.0
+  ],
+  [
+   "de",
+   6.84,
    0.22,
    1.0
   ],
   [
    "todas",
-   7.44,
-   0.4,
+   7.06,
+   0.32,
    1.0
   ],
   [
    "las",
-   7.84,
-   0.24,
+   7.38,
+   0.22,
    1.0
   ],
   [
    "aves",
-   8.08,
-   0.3,
+   7.6,
+   0.26,
    1.0
   ],
   [
    "vivas.",
-   8.38,
-   0.44,
+   7.86,
+   0.4,
    1.0
   ],
   [
    "Mide",
-   9.3,
+   8.72,
    0.14,
    1.0
   ],
   [
    "unos",
-   9.44,
-   0.26,
+   8.86,
+   0.22,
    1.0
   ],
   [
    "15",
-   9.7,
+   9.08,
    0.36,
-   1.0
+   0.99
   ],
   [
    "centímetros",
-   10.06,
-   0.66,
-   1.0
+   9.44,
+   0.62,
+   0.99
   ],
   [
    "y",
-   10.72,
-   0.34,
+   10.06,
+   0.26,
    1.0
   ],
   [
    "pesa",
-   11.06,
-   0.32,
+   10.32,
+   0.26,
    1.0
   ],
   [
    "alrededor",
-   11.38,
+   10.58,
    0.4,
    1.0
   ],
   [
    "de",
-   11.78,
-   0.26,
+   10.98,
+   0.24,
    1.0
   ],
   [
    "kilo",
-   12.04,
+   11.22,
    0.28,
-   0.93
+   0.86
   ],
   [
    "y",
-   12.32,
-   0.16,
+   11.5,
+   0.14,
    1.0
   ],
   [
    "medio.",
-   12.48,
+   11.64,
    0.24,
    1.0
   ],
   [
    "Un",
-   13.24,
-   0.26,
-   1.0
-  ],
-  [
-   "huevo",
-   13.5,
-   0.26,
-   1.0
-  ],
-  [
-   "de",
-   13.76,
-   0.1,
-   1.0
-  ],
-  [
-   "gallina",
-   13.86,
-   0.36,
-   1.0
-  ],
-  [
-   "grande",
-   14.22,
+   12.22,
    0.4,
    1.0
   ],
   [
+   "huevo",
+   12.62,
+   0.24,
+   1.0
+  ],
+  [
+   "de",
+   12.86,
+   0.08,
+   1.0
+  ],
+  [
+   "gallina",
+   12.94,
+   0.32,
+   1.0
+  ],
+  [
+   "grande",
+   13.26,
+   0.34,
+   1.0
+  ],
+  [
    "pesa",
-   14.62,
-   0.38,
+   13.6,
+   0.36,
    1.0
   ],
   [
    "unos",
-   15.0,
-   0.22,
+   13.96,
+   0.18,
    1.0
   ],
   [
    "57",
-   15.22,
-   0.62,
+   14.14,
+   0.64,
    1.0
   ],
   [
    "gramos.",
-   15.84,
-   0.76,
+   14.78,
+   0.58,
    1.0
   ],
   [
    "Vamos",
-   17.1,
-   0.24,
-   0.99
+   15.82,
+   0.26,
+   0.92
   ],
   [
    "a",
-   17.34,
-   0.16,
+   16.08,
+   0.12,
    1.0
   ],
   [
    "la",
-   17.5,
+   16.2,
    0.08,
    1.0
   ],
   [
    "balanza.",
-   17.58,
-   0.4,
+   16.28,
+   0.38,
    1.0
   ],
   [
    "Uno,",
-   18.52,
-   0.32,
-   0.67
+   17.24,
+   0.28,
+   0.36
   ],
   [
    "nada.",
-   19.5,
-   0.34,
+   18.06,
+   0.46,
    1.0
   ],
   [
    "Cinco,",
-   20.4,
-   0.6,
+   18.98,
+   0.48,
    1.0
   ],
   [
    "nada.",
-   21.54,
-   0.4,
+   19.88,
+   0.36,
    1.0
   ],
   [
    "Diez,",
-   22.56,
-   0.58,
+   20.74,
+   0.48,
    1.0
   ],
   [
    "sigue",
-   23.5,
-   0.4,
-   0.99
+   21.54,
+   0.38,
+   1.0
   ],
   [
    "sin",
-   23.9,
-   0.24,
-   1.0
-  ],
-  [
-   "moverse.",
-   24.14,
-   0.42,
-   1.0
-  ],
-  [
-   "Veinte,",
-   25.16,
-   0.4,
-   1.0
-  ],
-  [
-   "ya",
-   25.96,
-   0.24,
-   0.93
-  ],
-  [
-   "casi.",
-   26.2,
-   0.4,
-   1.0
-  ],
-  [
-   "Y",
-   26.84,
-   0.32,
-   0.99
-  ],
-  [
-   "con",
-   27.16,
+   21.92,
    0.2,
    1.0
   ],
   [
-   "veinticuatro,",
-   27.36,
-   0.7,
-   0.96
+   "moverse.",
+   22.12,
+   0.36,
+   1.0
   ],
   [
-   "¡equilibrio!",
-   28.54,
-   0.68,
-   0.9
+   "Veinte,",
+   23.0,
+   0.48,
+   1.0
+  ],
+  [
+   "ya",
+   23.82,
+   0.28,
+   0.99
+  ],
+  [
+   "casi.",
+   24.1,
+   0.5,
+   1.0
+  ],
+  [
+   "Y",
+   24.84,
+   0.3,
+   0.99
+  ],
+  [
+   "con",
+   25.14,
+   0.18,
+   1.0
+  ],
+  [
+   "veinticuatro,",
+   25.32,
+   0.58,
+   0.97
+  ],
+  [
+   "equilibrio.",
+   26.34,
+   0.7,
+   0.7
   ],
   [
    "Un",
-   29.66,
-   0.32,
-   0.96
+   27.45,
+   0.27,
+   0.59
   ],
   [
    "huevo",
-   29.98,
-   0.32,
+   27.72,
+   0.28,
    1.0
   ],
   [
    "de",
-   30.3,
+   28.0,
    0.1,
    1.0
   ],
   [
    "avestruz",
-   30.4,
-   0.5,
+   28.1,
+   0.46,
    1.0
   ],
   [
    "vale",
-   30.9,
+   28.56,
+   0.22,
+   0.99
+  ],
+  [
+   "como",
+   28.78,
    0.24,
    1.0
   ],
   [
-   "como",
-   31.14,
-   0.26,
-   1.0
-  ],
-  [
    "24",
-   31.4,
-   0.56,
+   29.02,
+   0.58,
    0.97
   ],
   [
    "de",
-   31.96,
-   0.4,
-   1.0
+   29.6,
+   0.38,
+   0.98
   ],
   [
    "gallina.",
-   32.36,
-   0.5,
+   29.98,
+   0.42,
    1.0
   ],
   [
    "Y",
-   33.04,
-   0.36,
-   1.0
+   30.54,
+   0.3,
+   0.99
   ],
   [
    "si",
-   33.4,
+   30.84,
    0.1,
    1.0
   ],
   [
    "lo",
-   33.5,
-   0.14,
+   30.94,
+   0.12,
    1.0
   ],
   [
    "quieres",
-   33.64,
-   0.28,
+   31.06,
+   0.26,
    1.0
   ],
   [
-   "coser",
-   33.92,
-   0.34,
-   0.94
+   "cocer",
+   31.32,
+   0.32,
+   1.0
   ],
   [
    "duro,",
-   34.26,
+   31.64,
    0.32,
    1.0
   ],
   [
    "prepárate.",
-   34.74,
-   0.6,
+   32.1,
+   0.62,
    1.0
   ],
   [
    "Tarda",
-   35.74,
+   32.96,
    0.36,
    1.0
   ],
   [
    "alrededor",
-   36.1,
-   0.4,
+   33.32,
+   0.36,
    1.0
   ],
   [
    "de",
-   36.5,
-   0.32,
+   33.68,
+   0.28,
    1.0
   ],
   [
    "hora",
-   36.82,
-   0.32,
-   1.0
+   33.96,
+   0.22,
+   0.99
   ],
   [
    "y",
-   37.14,
+   34.18,
    0.14,
    1.0
   ],
   [
    "media.",
-   37.28,
-   0.3,
+   34.32,
+   0.26,
    1.0
   ],
   [
    "¿Qué",
-   37.9,
-   0.46,
+   35.1,
+   0.18,
    1.0
   ],
   [
    "huevo",
-   38.36,
+   35.28,
    0.26,
    1.0
   ],
   [
    "comparo",
-   38.62,
-   0.44,
-   1.0
+   35.54,
+   0.42,
+   0.99
   ],
   [
    "ahora?",
-   39.06,
-   0.28,
+   35.96,
+   0.24,
    1.0
   ],
   [
    "Te",
-   39.62,
+   36.42,
    0.28,
    0.99
   ],
   [
    "leo",
-   39.9,
-   0.24,
+   36.7,
+   0.22,
    0.99
   ],
   [
    "en",
-   40.14,
+   36.92,
    0.06,
    1.0
   ],
   [
    "comentarios.",
-   40.2,
-   0.48,
+   36.98,
+   0.44,
    1.0
   ]
  ]

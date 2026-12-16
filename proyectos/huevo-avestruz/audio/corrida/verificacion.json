@@ -4,9 +4,9 @@
  "modelo": "eleven_v4",
  "n_motivos": 2,
  "motivos": [
-  "texto: «cuantos huevos de gallina tendrias que echar en la balanza para igualar un solo huevo de avestruz es el huevo mas grande de todas las aves vivas mide unos quince centimetros y pesa alrededor de kilo y medio un huevo de gallina grande pesa unos cincuenta y siete gramos vamos a la balanza uno nada cinco nada diez sigue sin moverse veinte ya casi y con veinticuatro equilibrio un huevo de avestruz vale como veinticuatro de gallina y si lo quieres coser duro preparate tarda alrededor de hora y media que huevo comparo ahora te leo en comentarios» ≠ «cuantos huevos de gallina tendrias que echar en la balanza para igualar un solo huevo de avestruz es el huevo mas grande de todas las aves vivas mide unos quince centimetros y pesa alrededor de kilo y medio un huevo de gallina grande pesa unos cincuenta y siete gramos vamos a la balanza uno nada cinco nada diez sigue sin moverse veinte ya casi y con veinticuatro equilibrio un huevo de avestruz vale como veinticuatro de gallina y si lo quieres cocer duro preparate tarda alrededor de hora y media que huevo comparo ahora te leo en comentarios»",
-  "LITERAL: «Diez,» dura 0.54 s (0.54 s con voz)"
+  "palabras < 0.5: [('Uno,', 0.419), ('24', 0.486)]",
+  "LITERAL: «Uno,» prob 0.42; «un» prob 0.22"
  ],
- "literal": "¿Cuántos huevos de gallina tendrías que echar en la balanza para igualar un solo huevo de avestruz? Es el huevo más grande de todas las aves vivas. Mide unos 15 centímetros y pesa alrededor de kilo y medio. Un huevo de gallina grande pesa unos 57 gramos. Vamos a la balanza. Uno, nada. Cinco, nada. Diez, sigue sin moverse. Veinte, ya casi. Y con 24, equilibrio. Un huevo de avestruz vale como 24 de gallina. Y si lo quieres coser duro, prepárate. Tarda alrededor de hora y media. ¿Qué huevo comparo ahora? Te leo en comentarios.",
- "p_es": 0.9991
+ "literal": "¿Cuántos huevos de gallina tendrías que echar en la balanza para igualar un solo huevo de avestruz? Es el huevo más grande de todas las aves vivas. Mide unos 15 centímetros y pesa alrededor de kilo y medio. Un huevo de gallina grande pesa unos 57 gramos. Vamos a la balanza. Uno, nada. Cinco, nada. Diez, sigue sin moverse. Veinte, ya casi. Y con veinticuatro, equilibrio. un huevo de avestruz vale como 24 de gallina y si lo quieres cocer duro prepárate tarda alrededor de hora y media que huevo comparo ahora te leo en comentarios",
+ "p_es": 0.9992
 }
