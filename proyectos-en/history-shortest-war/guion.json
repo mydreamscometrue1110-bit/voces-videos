@@ -1,0 +1,406 @@
+{
+ "titulo": "The Shortest War in History",
+ "tema": "editorial",
+ "formato": "vertical",
+ "tope_caracteres": 600,
+ "pausa_s": 0.2,
+ "musica": {
+  "generar": true,
+  "bajo_voz_db": 17
+ },
+ "lineas": [
+  {
+   "texto": "This war lasted 38 minutes.",
+   "tts": "This war lasted thirty-eight minutes.",
+   "key": "war",
+   "escena": {
+    "type": "stat",
+    "value": 38,
+    "suffix": " min",
+    "label": "the whole war",
+    "ring": true,
+    "surface": "dark",
+    "transition": "cut",
+    "vscale": 1.0
+   },
+   "who": "D"
+  },
+  {
+   "texto": "The shortest war in history.",
+   "tts": "The shortest war in history.",
+   "key": "shortest",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      -5,
+      -38
+     ],
+     [
+      62,
+      30
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.3,
+    "from": [
+     [
+      -60,
+      -50
+     ],
+     [
+      90,
+      70
+     ]
+    ],
+    "surface": "blue",
+    "transition": "zoom",
+    "points": [
+     {
+      "name": "Zanzibar",
+      "lon": 39.3,
+      "lat": -6.1,
+      "pos": "r",
+      "size": 30,
+      "at": 0.6
+     }
+    ]
+   },
+   "who": "D"
+  },
+  {
+   "texto": "Zanzibar, August 1896.",
+   "tts": "Zanzibar, August eighteen ninety-six.",
+   "key": "Zanzibar",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      37.6,
+      -8.2
+     ],
+     [
+      41.0,
+      -4.0
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      -5,
+      -38
+     ],
+     [
+      62,
+      30
+     ]
+    ],
+    "surface": "dark",
+    "transition": "cut",
+    "points": [
+     {
+      "name": "Zanzibar",
+      "label": "Zanzibar",
+      "lon": 39.19,
+      "lat": -6.16,
+      "pos": "r",
+      "size": 30,
+      "at": 0.3
+     }
+    ]
+   },
+   "who": "D"
+  },
+  {
+   "texto": "The sultan dies…",
+   "tts": "The sultan dies…",
+   "key": "dies",
+   "escena": {
+    "type": "date",
+    "year": 1896,
+    "from": 1860,
+    "travel": 0.6,
+    "chip": "August 25",
+    "surface": "clay",
+    "transition": "whip"
+   },
+   "who": "D"
+  },
+  {
+   "texto": "and a rival, Khalid, seizes the palace.",
+   "tts": "and a rival, Khalid, seizes the palace.",
+   "key": "palace",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      38.3,
+      -7.4
+     ],
+     [
+      40.3,
+      -4.9
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      37.6,
+      -8.2
+     ],
+     [
+      41.0,
+      -4.0
+     ]
+    ],
+    "surface": "dark",
+    "transition": "zoom",
+    "points": [
+     {
+      "name": "Palace",
+      "label": "Sultan's Palace",
+      "lon": 39.189,
+      "lat": -6.161,
+      "pos": "r",
+      "size": 30,
+      "at": 0.4
+     }
+    ]
+   },
+   "who": "D"
+  },
+  {
+   "texto": "Britain warns him: leave by 9 a.m.",
+   "tts": "Britain warns him: leave by nine a.m.",
+   "key": "9 a.m.",
+   "escena": {
+    "type": "stat",
+    "value": 9,
+    "suffix": ":00 a.m.",
+    "label": "deadline",
+    "ring": true,
+    "surface": "light",
+    "transition": "mask",
+    "vscale": 1.0
+   },
+   "who": "D",
+   "cap": true
+  },
+  {
+   "texto": "He refuses.",
+   "tts": "He refuses.",
+   "key": "refuses",
+   "who": "D"
+  },
+  {
+   "texto": "At 9:02 the warships open fire.",
+   "tts": "At nine-oh-two, the warships open fire.",
+   "key": "fire",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      38.3,
+      -7.4
+     ],
+     [
+      40.3,
+      -4.9
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.8,
+    "from": [
+     [
+      38.3,
+      -7.4
+     ],
+     [
+      40.3,
+      -4.9
+     ]
+    ],
+    "surface": "clay",
+    "transition": "whip",
+    "lights": [
+     [
+      39.189,
+      -6.161
+     ],
+     [
+      39.187,
+      -6.158
+     ],
+     [
+      39.191,
+      -6.163
+     ],
+     [
+      39.186,
+      -6.163
+     ],
+     [
+      39.19,
+      -6.157
+     ]
+    ],
+    "points": [
+     {
+      "name": "Palace",
+      "label": "Sultan's Palace",
+      "lon": 39.189,
+      "lat": -6.161,
+      "pos": "r",
+      "size": 30,
+      "at": 0.2
+     }
+    ]
+   },
+   "who": "D"
+  },
+  {
+   "texto": "His royal yacht sinks.",
+   "tts": "His royal yacht sinks.",
+   "key": "sinks",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      38.3,
+      -7.4
+     ],
+     [
+      40.3,
+      -4.9
+     ]
+    ],
+    "bounds": [
+     [
+      38.3,
+      -7.4
+     ],
+     [
+      40.3,
+      -4.9
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.6,
+    "surface": "dark",
+    "transition": "swipe",
+    "points": [
+     {
+      "name": "Glasgow",
+      "label": "Royal yacht · sunk",
+      "lon": 39.17,
+      "lat": -6.15,
+      "pos": "l",
+      "size": 30,
+      "at": 0.3
+     }
+    ]
+   },
+   "who": "D"
+  },
+  {
+   "texto": "At 9:40 it's over.",
+   "tts": "At nine-forty, it's over.",
+   "key": "over",
+   "escena": {
+    "type": "stat",
+    "value": 38,
+    "suffix": " min",
+    "label": "09:02 → 09:40",
+    "ring": true,
+    "surface": "light",
+    "transition": "card",
+    "vscale": 1.0
+   },
+   "who": "D"
+  },
+  {
+   "texto": "Zanzibar: about 500 dead or wounded.",
+   "tts": "Zanzibar: about five hundred dead or wounded.",
+   "key": "500",
+   "escena": {
+    "type": "stat",
+    "value": 500,
+    "prefix": "≈ ",
+    "label": "dead or wounded",
+    "ring": true,
+    "surface": "dark",
+    "transition": "zoom",
+    "vscale": 0.9
+   },
+   "who": "D"
+  },
+  {
+   "texto": "Britain: one sailor hurt.",
+   "tts": "Britain: one sailor hurt.",
+   "key": "one",
+   "who": "D",
+   "escena": {
+    "type": "stat",
+    "value": 1,
+    "label": "sailor wounded",
+    "ring": true,
+    "surface": "blue",
+    "transition": "mask",
+    "vscale": 1.0
+   }
+  },
+  {
+   "texto": "Could a war ever be shorter?",
+   "tts": "Could a war ever be shorter?",
+   "key": "shorter",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      37.6,
+      -8.2
+     ],
+     [
+      41.0,
+      -4.0
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      39.13,
+      -6.22
+     ],
+     [
+      39.25,
+      -6.1
+     ]
+    ],
+    "surface": "dark",
+    "transition": "whip",
+    "points": [
+     {
+      "name": "Zanzibar",
+      "label": "Zanzibar · 1896",
+      "lon": 39.19,
+      "lat": -6.16,
+      "pos": "r",
+      "size": 30,
+      "at": 0.2
+     }
+    ]
+   },
+   "who": "D"
+  }
+ ],
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Anglo-Zanzibar_War (27 Aug 1896, 09:02-09:40, ~500 Zanzibari casualties, 1 British sailor wounded, ultimatum 9:00)",
+  "https://en.wikipedia.org/wiki/HHS_Glasgow (royal yacht sunk)",
+  "https://www.historytoday.com/archive/months-past/anglo-zanzibar-war",
+  "https://www.thecollector.com/anglo-zanzibar-war/"
+ ],
+ "qa_aceptadas": {}
+}
