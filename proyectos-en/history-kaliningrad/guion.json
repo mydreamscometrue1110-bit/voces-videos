@@ -1,0 +1,428 @@
+{
+ "tema": "editorial",
+ "formato": "vertical",
+ "musica": {
+  "generar": true,
+  "bajo_voz_db": 17
+ },
+ "tope_caracteres": 480,
+ "pausa_s": 0.2,
+ "titulo": "This Piece of Russia Isn't Connected to Russia",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Kaliningrad",
+  "https://en.wikipedia.org/wiki/Kaliningrad_Oblast",
+  "https://www.thecollector.com/how-kaliningrad-part-russia/",
+  "https://lex.dk/Kaliningrad"
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "Look at this map. Something's wrong.",
+   "tts": "Look at this map. Something's wrong.",
+   "key": "wrong",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -10,
+      35
+     ],
+     [
+      60,
+      70
+     ]
+    ],
+    "bounds": [
+     [
+      5,
+      40
+     ],
+     [
+      45,
+      64
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "highlight": [
+     "Russia"
+    ],
+    "surface": "dark",
+    "transition": "cut"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "This little piece is Russia.",
+   "tts": "This little piece is Russia.",
+   "key": "Russia",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      5,
+      40
+     ],
+     [
+      45,
+      64
+     ]
+    ],
+    "bounds": [
+     [
+      17,
+      52.5
+     ],
+     [
+      25.5,
+      57
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "highlight": [
+     "Russia"
+    ],
+    "points": [
+     {
+      "name": "K",
+      "label": "Kaliningrad",
+      "lon": 20.51,
+      "lat": 54.71,
+      "pos": "r",
+      "size": 30,
+      "at": 0.5
+     }
+    ],
+    "surface": "blue",
+    "transition": "zoom"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "But it doesn't touch Russia at all.",
+   "tts": "But it doesn't touch Russia at all.",
+   "key": "at all",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      17,
+      52.5
+     ],
+     [
+      25.5,
+      57
+     ]
+    ],
+    "bounds": [
+     [
+      15,
+      50
+     ],
+     [
+      40,
+      60
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "highlight": [
+     "Russia"
+    ],
+    "points": [
+     {
+      "name": "K",
+      "label": "Kaliningrad",
+      "lon": 20.51,
+      "lat": 54.71,
+      "pos": "r",
+      "size": 30
+     },
+     {
+      "name": "M",
+      "label": "Moscow",
+      "lon": 37.62,
+      "lat": 55.75,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "light",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "It's squeezed between Poland and Lithuania.",
+   "tts": "It's squeezed between Poland and Lithuania.",
+   "key": "squeezed",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      15,
+      50
+     ],
+     [
+      40,
+      60
+     ]
+    ],
+    "bounds": [
+     [
+      17,
+      52.5
+     ],
+     [
+      25.5,
+      57
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.9,
+    "highlight": [
+     "Poland",
+     "Lithuania"
+    ],
+    "points": [
+     {
+      "name": "K",
+      "label": "Kaliningrad",
+      "lon": 20.51,
+      "lat": 54.71,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "clay",
+    "transition": "mask"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "It's Kaliningrad. And it used to be German.",
+   "tts": "It's Kaliningrad. And it used to be German.",
+   "key": "German",
+   "escena": {
+    "type": "date",
+    "year": 1724,
+    "from": 1650,
+    "travel": 0.5,
+    "chip": "Kant born in Königsberg",
+    "surface": "dark",
+    "transition": "card"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Its name was Königsberg.",
+   "tts": "Its name was Königsberg.",
+   "key": "Königsberg"
+  },
+  {
+   "who": "D",
+   "texto": "In 1945, the Soviets took it.",
+   "tts": "In 1945, the Soviets took it.",
+   "key": "Soviets",
+   "escena": {
+    "type": "date",
+    "year": 1945,
+    "from": 1900,
+    "travel": 0.5,
+    "chip": "April 9",
+    "surface": "clay",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "A year later, they renamed it.",
+   "tts": "A year later, they renamed it.",
+   "key": "renamed",
+   "escena": {
+    "type": "date",
+    "year": 1946,
+    "from": 1945,
+    "travel": 0.35,
+    "chip": "Königsberg → Kaliningrad",
+    "surface": "blue",
+    "transition": "swipe"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Back then, it was all one Soviet Union.",
+   "tts": "Back then, it was all one Soviet Union.",
+   "key": "Soviet Union",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      17,
+      52.5
+     ],
+     [
+      25.5,
+      57
+     ]
+    ],
+    "bounds": [
+     [
+      15,
+      40
+     ],
+     [
+      60,
+      65
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "highlight": [
+     "Russia",
+     "Lithuania",
+     "Latvia",
+     "Estonia",
+     "Belarus",
+     "Ukraine"
+    ],
+    "points": [
+     {
+      "name": "K",
+      "label": "Kaliningrad",
+      "lon": 20.51,
+      "lat": 54.71,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "dark",
+    "transition": "zoom"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Then, in 1991, it split apart…",
+   "tts": "Then, in nineteen ninety-one, it split apart…",
+   "key": "split",
+   "escena": {
+    "type": "date",
+    "year": 1991,
+    "from": 1946,
+    "travel": 0.5,
+    "chip": "USSR collapses",
+    "surface": "light",
+    "transition": "mask"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "and Kaliningrad was left stranded.",
+   "tts": "and Kaliningrad was left stranded.",
+   "key": "stranded",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      15,
+      40
+     ],
+     [
+      60,
+      65
+     ]
+    ],
+    "bounds": [
+     [
+      17,
+      52.5
+     ],
+     [
+      25.5,
+      57
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "highlight": [
+     "Russia"
+    ],
+    "points": [
+     {
+      "name": "K",
+      "label": "Kaliningrad · cut off",
+      "lon": 20.51,
+      "lat": 54.71,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "clay",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Now almost a million people live there.",
+   "tts": "Now almost a million people live there.",
+   "key": "million",
+   "escena": {
+    "type": "stat",
+    "value": 1000000,
+    "prefix": "≈ ",
+    "label": "people",
+    "ring": false,
+    "surface": "blue",
+    "transition": "card",
+    "vscale": 0.75
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Would you live on an island without water?",
+   "tts": "Would you live on an island without water?",
+   "key": "island",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      17,
+      52.5
+     ],
+     [
+      25.5,
+      57
+     ]
+    ],
+    "bounds": [
+     [
+      5,
+      40
+     ],
+     [
+      45,
+      64
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "highlight": [
+     "Russia"
+    ],
+    "points": [
+     {
+      "name": "K",
+      "label": "Kaliningrad",
+      "lon": 20.51,
+      "lat": 54.71,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "dark",
+    "transition": "zoom"
+   }
+  }
+ ]
+}

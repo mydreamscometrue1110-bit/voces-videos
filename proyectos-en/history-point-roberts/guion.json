@@ -1,0 +1,389 @@
+{
+ "tema": "editorial",
+ "formato": "vertical",
+ "musica": {
+  "generar": true,
+  "bajo_voz_db": 17
+ },
+ "tope_caracteres": 480,
+ "pausa_s": 0.2,
+ "titulo": "To Drive Home, They Have to Cross Another Country",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Point_Roberts,_Washington",
+  "https://www.historylink.org/file/9158",
+  "https://citypopulation.de/en/usa/places/washington/whatcom/5355015__point_roberts"
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "Imagine driving through another country just to get home.",
+   "tts": "Imagine driving through another country just to get home.",
+   "key": "another country",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -130,
+      40
+     ],
+     [
+      -110,
+      55
+     ]
+    ],
+    "bounds": [
+     [
+      -125.2,
+      47.3
+     ],
+     [
+      -121.3,
+      50.4
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.3,
+    "highlight": [
+     "Canada"
+    ],
+    "points": [
+     {
+      "name": "PR",
+      "label": "Point Roberts · USA",
+      "lon": -123.05,
+      "lat": 48.98,
+      "pos": "r",
+      "size": 30,
+      "at": 0.7
+     }
+    ],
+    "surface": "dark",
+    "transition": "cut"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Welcome to Point Roberts.",
+   "tts": "Welcome to Point Roberts.",
+   "key": "Point Roberts",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -125.2,
+      47.3
+     ],
+     [
+      -121.3,
+      50.4
+     ]
+    ],
+    "bounds": [
+     [
+      -125.2,
+      47.3
+     ],
+     [
+      -121.3,
+      50.4
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.5,
+    "highlight": [
+     "United States of America"
+    ],
+    "points": [
+     {
+      "name": "PR",
+      "label": "Point Roberts · USA",
+      "lon": -123.05,
+      "lat": 48.98,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "light",
+    "transition": "zoom"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "It's part of the United States…",
+   "tts": "It's part of the United States…",
+   "key": "United States"
+  },
+  {
+   "who": "D",
+   "texto": "but it's stuck on the tip of Canada.",
+   "tts": "but it's stuck on the tip of Canada.",
+   "key": "Canada",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -125.2,
+      47.3
+     ],
+     [
+      -121.3,
+      50.4
+     ]
+    ],
+    "bounds": [
+     [
+      -125.2,
+      47.3
+     ],
+     [
+      -121.3,
+      50.4
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.5,
+    "highlight": [
+     "Canada"
+    ],
+    "points": [
+     {
+      "name": "PR",
+      "label": "Point Roberts · USA",
+      "lon": -123.05,
+      "lat": 48.98,
+      "pos": "r",
+      "size": 30
+     },
+     {
+      "name": "V",
+      "label": "Vancouver",
+      "lon": -123.12,
+      "lat": 49.28,
+      "pos": "l",
+      "size": 26
+     }
+    ],
+    "surface": "clay",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Why? In 1846, America and Britain drew a straight border.",
+   "tts": "Why? In 1846, America and Britain drew a straight border.",
+   "key": "straight border",
+   "escena": {
+    "type": "date",
+    "year": 1846,
+    "from": 1800,
+    "travel": 0.5,
+    "chip": "Oregon Treaty",
+    "surface": "blue",
+    "transition": "mask"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "The 49th parallel.",
+   "tts": "The 49th parallel.",
+   "key": "49th parallel",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -130,
+      40
+     ],
+     [
+      -110,
+      55
+     ]
+    ],
+    "bounds": [
+     [
+      -125.2,
+      47.3
+     ],
+     [
+      -121.3,
+      50.4
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.8,
+    "labels": [
+     {
+      "text": "49° N",
+      "lon": -122.6,
+      "lat": 49.07
+     }
+    ],
+    "points": [
+     {
+      "name": "PR",
+      "label": "Point Roberts · USA",
+      "lon": -123.05,
+      "lat": 48.98,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "dark",
+    "transition": "swipe"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Nobody noticed it cut off a tiny tip.",
+   "tts": "Nobody noticed it cut off a tiny tip.",
+   "key": "tiny tip"
+  },
+  {
+   "who": "D",
+   "texto": "To reach the rest of the USA by car…",
+   "tts": "To reach the rest of the USA by car…",
+   "key": "by car",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -125.2,
+      47.3
+     ],
+     [
+      -121.3,
+      50.4
+     ]
+    ],
+    "bounds": [
+     [
+      -125.2,
+      47.3
+     ],
+     [
+      -121.3,
+      50.4
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.5,
+    "points": [
+     {
+      "name": "PR",
+      "label": "Point Roberts · USA",
+      "lon": -123.05,
+      "lat": 48.98,
+      "pos": "l",
+      "size": 30
+     },
+     {
+      "name": "B",
+      "label": "Blaine · USA",
+      "lon": -122.75,
+      "lat": 49.0,
+      "pos": "r",
+      "size": 26
+     }
+    ],
+    "routes": [
+     {
+      "from": "PR",
+      "to": "B"
+     }
+    ],
+    "surface": "light",
+    "transition": "card"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "you drive 25 miles through Canada.",
+   "tts": "you drive twenty-five miles through Canada.",
+   "cap": false,
+   "escena": {
+    "type": "stat",
+    "value": 25,
+    "suffix": " mi",
+    "label": "through Canada",
+    "ring": true,
+    "surface": "clay",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "And cross the border twice.",
+   "tts": "And cross the border twice.",
+   "key": "twice",
+   "escena": {
+    "type": "stat",
+    "value": 2,
+    "label": "border checks",
+    "ring": true,
+    "surface": "dark",
+    "transition": "mask"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "About 1,200 people live there.",
+   "tts": "About twelve hundred people live there.",
+   "cap": false,
+   "escena": {
+    "type": "stat",
+    "value": 1200,
+    "prefix": "≈ ",
+    "label": "people",
+    "ring": true,
+    "surface": "blue",
+    "transition": "zoom"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Would you live here?",
+   "tts": "Would you live here?",
+   "key": "here",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -125.2,
+      47.3
+     ],
+     [
+      -121.3,
+      50.4
+     ]
+    ],
+    "bounds": [
+     [
+      -125.2,
+      47.3
+     ],
+     [
+      -121.3,
+      50.4
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.5,
+    "highlight": [
+     "United States of America"
+    ],
+    "points": [
+     {
+      "name": "PR",
+      "label": "Point Roberts · USA",
+      "lon": -123.05,
+      "lat": 48.98,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "dark",
+    "transition": "whip"
+   }
+  }
+ ]
+}
