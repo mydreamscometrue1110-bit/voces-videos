@@ -1,0 +1,348 @@
+{
+ "tema": "editorial",
+ "formato": "vertical",
+ "musica": {
+  "generar": true,
+  "bajo_voz_db": 17
+ },
+ "tope_caracteres": 480,
+ "pausa_s": 0.2,
+ "titulo": "This Island Changes Country Every 6 Months",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Pheasant_Island",
+  "https://en.wikipedia.org/wiki/Treaty_of_the_Pyrenees",
+  "https://www.euronews.com/2024/07/30/spanish-or-french-pheasant-island-is-about-to-swap-nationalities-again",
+  "https://www.connexionfrance.com/magazine/the-tiny-basque-island-that-is-both-french-and-spanish/125386"
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "This island changes country every six months.",
+   "tts": "This island changes country every six months.",
+   "key": "six months",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -12,
+      35
+     ],
+     [
+      20,
+      60
+     ]
+    ],
+    "bounds": [
+     [
+      -3.2,
+      42.2
+     ],
+     [
+      -0.4,
+      44.4
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.4,
+    "points": [
+     {
+      "name": "Isl",
+      "label": "Pheasant Island",
+      "lon": -1.766,
+      "lat": 43.343,
+      "pos": "r",
+      "size": 30,
+      "at": 0.7
+     }
+    ],
+    "surface": "dark",
+    "transition": "cut"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "February to July, it's Spanish.",
+   "tts": "February to July, it's Spanish.",
+   "key": "Spanish",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -3.2,
+      42.2
+     ],
+     [
+      -0.4,
+      44.4
+     ]
+    ],
+    "bounds": [
+     [
+      -3.2,
+      42.2
+     ],
+     [
+      -0.4,
+      44.4
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.5,
+    "highlight": [
+     "Spain"
+    ],
+    "points": [
+     {
+      "name": "Isl",
+      "label": "🇪🇸 Spain · Feb–Jul",
+      "lon": -1.766,
+      "lat": 43.343,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "clay",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "August to January, it's French.",
+   "tts": "August to January, it's French.",
+   "key": "French",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -3.2,
+      42.2
+     ],
+     [
+      -0.4,
+      44.4
+     ]
+    ],
+    "bounds": [
+     [
+      -3.2,
+      42.2
+     ],
+     [
+      -0.4,
+      44.4
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.5,
+    "highlight": [
+     "France"
+    ],
+    "points": [
+     {
+      "name": "Isl",
+      "label": "🇫🇷 France · Aug–Jan",
+      "lon": -1.766,
+      "lat": 43.343,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "blue",
+    "transition": "mask"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "It's called Pheasant Island.",
+   "tts": "It's called Pheasant Island.",
+   "key": "Pheasant Island",
+   "escena": {
+    "type": "stat",
+    "value": 6820,
+    "suffix": " m²",
+    "label": "the whole island",
+    "ring": true,
+    "surface": "light",
+    "transition": "zoom",
+    "vscale": 0.85
+   }
+  },
+  {
+   "who": "D",
+   "texto": "About the size of a football field.",
+   "tts": "About the size of a football field.",
+   "key": "football field"
+  },
+  {
+   "who": "D",
+   "texto": "In 1659, Spain and France signed peace right here…",
+   "tts": "In sixteen fifty-nine, Spain and France signed peace right here…",
+   "key": "peace",
+   "escena": {
+    "type": "date",
+    "year": 1659,
+    "from": 1750,
+    "travel": 0.5,
+    "chip": "Treaty of the Pyrenees",
+    "surface": "clay",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "and agreed to share the island.",
+   "tts": "and agreed to share the island.",
+   "key": "share",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -3.2,
+      42.2
+     ],
+     [
+      -0.4,
+      44.4
+     ]
+    ],
+    "bounds": [
+     [
+      -3.2,
+      42.2
+     ],
+     [
+      -0.4,
+      44.4
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.5,
+    "highlight": [
+     "Spain",
+     "France"
+    ],
+    "points": [
+     {
+      "name": "Isl",
+      "label": "Pheasant Island",
+      "lon": -1.766,
+      "lat": 43.343,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "dark",
+    "transition": "swipe"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "A year later, two kings met here to seal a royal wedding.",
+   "tts": "A year later, two kings met here to seal a royal wedding.",
+   "key": "royal wedding",
+   "escena": {
+    "type": "date",
+    "year": 1660,
+    "from": 1659,
+    "travel": 0.4,
+    "chip": "Louis XIV × Maria Theresa",
+    "surface": "blue",
+    "transition": "card"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Today, nobody lives there.",
+   "tts": "Today, nobody lives there.",
+   "key": "nobody",
+   "escena": {
+    "type": "stat",
+    "value": 0,
+    "label": "residents",
+    "ring": true,
+    "surface": "light",
+    "transition": "mask"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "And you usually can't visit.",
+   "tts": "And you usually can't visit.",
+   "key": "can't visit",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -3.2,
+      42.2
+     ],
+     [
+      -0.4,
+      44.4
+     ]
+    ],
+    "bounds": [
+     [
+      -3.2,
+      42.2
+     ],
+     [
+      -0.4,
+      44.4
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.5,
+    "points": [
+     {
+      "name": "Isl",
+      "label": "Closed to visitors",
+      "lon": -1.766,
+      "lat": 43.343,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "clay",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "So whose island is it right now?",
+   "tts": "So whose island is it right now?",
+   "key": "right now",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -3.2,
+      42.2
+     ],
+     [
+      -0.4,
+      44.4
+     ]
+    ],
+    "bounds": [
+     [
+      -12,
+      35
+     ],
+     [
+      20,
+      60
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "highlight": [
+     "Spain",
+     "France"
+    ],
+    "surface": "dark",
+    "transition": "zoom"
+   }
+  }
+ ]
+}

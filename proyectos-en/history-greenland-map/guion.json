@@ -1,0 +1,480 @@
+{
+ "tema": "editorial",
+ "formato": "vertical",
+ "musica": {
+  "generar": true,
+  "bajo_voz_db": 17
+ },
+ "tope_caracteres": 480,
+ "pausa_s": 0.2,
+ "titulo": "Greenland Is NOT as Big as Africa",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Mercator_projection",
+  "https://en.wikipedia.org/wiki/Greenland",
+  "https://en.wikipedia.org/wiki/Africa",
+  "https://www.thetruesize.com"
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "On most maps, Greenland looks as big as Africa.",
+   "tts": "On most maps, Greenland looks as big as Africa.",
+   "key": "Africa",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -170,
+      -60
+     ],
+     [
+      180,
+      85
+     ]
+    ],
+    "bounds": [
+     [
+      -75,
+      -40
+     ],
+     [
+      60,
+      82
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "highlight": [
+     "Greenland",
+     "Algeria",
+     "Angola",
+     "Benin",
+     "Botswana",
+     "Burkina Faso",
+     "Burundi",
+     "Cameroon",
+     "Central African Rep.",
+     "Chad",
+     "Congo",
+     "Dem. Rep. Congo",
+     "Côte d'Ivoire",
+     "Djibouti",
+     "Egypt",
+     "Eq. Guinea",
+     "Eritrea",
+     "eSwatini",
+     "Ethiopia",
+     "Gabon",
+     "Gambia",
+     "Ghana",
+     "Guinea",
+     "Guinea-Bissau",
+     "Kenya",
+     "Lesotho",
+     "Liberia",
+     "Libya",
+     "Madagascar",
+     "Malawi",
+     "Mali",
+     "Mauritania",
+     "Morocco",
+     "Mozambique",
+     "Namibia",
+     "Niger",
+     "Nigeria",
+     "Rwanda",
+     "Senegal",
+     "Sierra Leone",
+     "Somalia",
+     "Somaliland",
+     "South Africa",
+     "S. Sudan",
+     "Sudan",
+     "Tanzania",
+     "Togo",
+     "Tunisia",
+     "Uganda",
+     "W. Sahara",
+     "Zambia",
+     "Zimbabwe"
+    ],
+    "surface": "dark",
+    "transition": "cut"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "It's not even close.",
+   "tts": "It's not even close.",
+   "key": "not even close",
+   "escena": {
+    "type": "stat",
+    "value": 14,
+    "suffix": "×",
+    "label": "Africa is bigger",
+    "ring": true,
+    "surface": "blue",
+    "transition": "zoom"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Africa is fourteen times bigger.",
+   "tts": "Africa is fourteen times bigger.",
+   "key": "fourteen"
+  },
+  {
+   "who": "D",
+   "texto": "So why does this map lie?",
+   "tts": "So why does this map lie?",
+   "key": "lie",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -75,
+      -40
+     ],
+     [
+      60,
+      82
+     ]
+    ],
+    "bounds": [
+     [
+      -75,
+      -40
+     ],
+     [
+      60,
+      82
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.5,
+    "highlight": [
+     "Greenland"
+    ],
+    "surface": "blue",
+    "transition": "mask"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "In 1569, Gerardus Mercator drew it for sailors.",
+   "tts": "In fifteen sixty-nine, Gerardus Mercator drew it for sailors.",
+   "key": "sailors",
+   "escena": {
+    "type": "date",
+    "year": 1569,
+    "from": 1700,
+    "travel": 0.5,
+    "chip": "Mercator projection",
+    "surface": "clay",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "A straight line on it is a steady compass course.",
+   "tts": "A straight line on it is a steady compass course.",
+   "key": "compass",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -75,
+      -40
+     ],
+     [
+      60,
+      82
+     ]
+    ],
+    "bounds": [
+     [
+      -80,
+      0
+     ],
+     [
+      20,
+      60
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.8,
+    "points": [
+     {
+      "name": "A",
+      "label": "Lisbon",
+      "lon": -9.14,
+      "lat": 38.72,
+      "pos": "r"
+     },
+     {
+      "name": "B",
+      "label": "Caribbean",
+      "lon": -64,
+      "lat": 18,
+      "pos": "l"
+     }
+    ],
+    "routes": [
+     {
+      "from": "A",
+      "to": "B"
+     }
+    ],
+    "surface": "light",
+    "transition": "swipe"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "But near the poles, it stretches everything.",
+   "tts": "But near the poles, it stretches everything.",
+   "key": "stretches",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -80,
+      0
+     ],
+     [
+      20,
+      60
+     ]
+    ],
+    "bounds": [
+     [
+      -75,
+      57
+     ],
+     [
+      -10,
+      84
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "highlight": [
+     "Greenland"
+    ],
+    "surface": "dark",
+    "transition": "zoom"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Greenland, Canada and Russia look gigantic.",
+   "tts": "Greenland, Canada and Russia look gigantic.",
+   "key": "gigantic",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -75,
+      57
+     ],
+     [
+      -10,
+      84
+     ]
+    ],
+    "bounds": [
+     [
+      -170,
+      40
+     ],
+     [
+      180,
+      85
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "highlight": [
+     "Greenland",
+     "Canada",
+     "Russia"
+    ],
+    "surface": "clay",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Meanwhile, Africa could swallow the USA, China and India… with room to spare.",
+   "tts": "Meanwhile, Africa could swallow the USA, China and India… with room to spare.",
+   "key": "room to spare",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -75,
+      -40
+     ],
+     [
+      60,
+      82
+     ]
+    ],
+    "bounds": [
+     [
+      -25,
+      -38
+     ],
+     [
+      55,
+      38
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "highlight": [
+     "Algeria",
+     "Angola",
+     "Benin",
+     "Botswana",
+     "Burkina Faso",
+     "Burundi",
+     "Cameroon",
+     "Central African Rep.",
+     "Chad",
+     "Congo",
+     "Dem. Rep. Congo",
+     "Côte d'Ivoire",
+     "Djibouti",
+     "Egypt",
+     "Eq. Guinea",
+     "Eritrea",
+     "eSwatini",
+     "Ethiopia",
+     "Gabon",
+     "Gambia",
+     "Ghana",
+     "Guinea",
+     "Guinea-Bissau",
+     "Kenya",
+     "Lesotho",
+     "Liberia",
+     "Libya",
+     "Madagascar",
+     "Malawi",
+     "Mali",
+     "Mauritania",
+     "Morocco",
+     "Mozambique",
+     "Namibia",
+     "Niger",
+     "Nigeria",
+     "Rwanda",
+     "Senegal",
+     "Sierra Leone",
+     "Somalia",
+     "Somaliland",
+     "South Africa",
+     "S. Sudan",
+     "Sudan",
+     "Tanzania",
+     "Togo",
+     "Tunisia",
+     "Uganda",
+     "W. Sahara",
+     "Zambia",
+     "Zimbabwe"
+    ],
+    "surface": "light",
+    "transition": "card"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Still trust your map?",
+   "tts": "Still trust your map?",
+   "key": "trust",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -25,
+      -38
+     ],
+     [
+      55,
+      38
+     ]
+    ],
+    "bounds": [
+     [
+      -75,
+      -40
+     ],
+     [
+      60,
+      82
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "highlight": [
+     "Greenland",
+     "Algeria",
+     "Angola",
+     "Benin",
+     "Botswana",
+     "Burkina Faso",
+     "Burundi",
+     "Cameroon",
+     "Central African Rep.",
+     "Chad",
+     "Congo",
+     "Dem. Rep. Congo",
+     "Côte d'Ivoire",
+     "Djibouti",
+     "Egypt",
+     "Eq. Guinea",
+     "Eritrea",
+     "eSwatini",
+     "Ethiopia",
+     "Gabon",
+     "Gambia",
+     "Ghana",
+     "Guinea",
+     "Guinea-Bissau",
+     "Kenya",
+     "Lesotho",
+     "Liberia",
+     "Libya",
+     "Madagascar",
+     "Malawi",
+     "Mali",
+     "Mauritania",
+     "Morocco",
+     "Mozambique",
+     "Namibia",
+     "Niger",
+     "Nigeria",
+     "Rwanda",
+     "Senegal",
+     "Sierra Leone",
+     "Somalia",
+     "Somaliland",
+     "South Africa",
+     "S. Sudan",
+     "Sudan",
+     "Tanzania",
+     "Togo",
+     "Tunisia",
+     "Uganda",
+     "W. Sahara",
+     "Zambia",
+     "Zimbabwe"
+    ],
+    "surface": "dark",
+    "transition": "zoom"
+   }
+  }
+ ]
+}
