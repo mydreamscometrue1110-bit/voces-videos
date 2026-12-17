@@ -1,0 +1,315 @@
+{
+ "titulo": "Australia Lost a War Against Birds",
+ "tema": "editorial",
+ "formato": "vertical",
+ "musica": {
+  "generar": true,
+  "bajo_voz_db": 17
+ },
+ "tope_caracteres": 470,
+ "pausa_s": 0.2,
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Emu_War",
+  "https://www.nationalgeographic.com/history/article/australian-emu-war-history",
+  "https://www.historyhit.com/the-great-emu-war/",
+  "https://www.scientificamerican.com/blog/running-ponies/the-great-emu-war-in-which-some-large-flightless-birds-unwittingly-foiled-the-australian-army/"
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "Australia once declared war… on birds.",
+   "tts": "Australia once declared war… on birds.",
+   "key": "birds",
+   "escena": {
+    "type": "date",
+    "year": 1932,
+    "from": 1880,
+    "travel": 0.5,
+    "chip": "War on emus",
+    "surface": "dark",
+    "transition": "cut"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "And the birds won.",
+   "tts": "And the birds won.",
+   "key": "won",
+   "escena": {
+    "type": "stat",
+    "value": 20000,
+    "label": "emus · the enemy",
+    "ring": true,
+    "surface": "blue",
+    "transition": "zoom",
+    "vscale": 0.9
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Twenty thousand emus were wrecking wheat farms in Western Australia.",
+   "tts": "Twenty thousand emus were wrecking wheat farms in Western Australia.",
+   "key": "wheat",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      108,
+      -46
+     ],
+     [
+      158,
+      -8
+     ]
+    ],
+    "bounds": [
+     [
+      114.5,
+      -34
+     ],
+     [
+      123.5,
+      -27
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.3,
+    "highlight": [
+     "Australia"
+    ],
+    "surface": "clay",
+    "transition": "whip",
+    "points": [
+     {
+      "name": "Campion",
+      "label": "Campion · wheat farms",
+      "lon": 118.6,
+      "lat": -30.6,
+      "pos": "r",
+      "size": 30,
+      "at": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "So the army sent machine guns.",
+   "tts": "So the army sent machine guns.",
+   "key": "machine guns",
+   "escena": {
+    "type": "stat",
+    "value": 2,
+    "label": "Lewis machine guns",
+    "ring": true,
+    "surface": "light",
+    "transition": "mask"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "And ten thousand bullets.",
+   "tts": "And ten thousand bullets.",
+   "cap": false,
+   "escena": {
+    "type": "stat",
+    "value": 10000,
+    "label": "bullets",
+    "ring": true,
+    "surface": "dark",
+    "transition": "card",
+    "vscale": 0.9
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Day one: the gun jammed after twelve kills.",
+   "tts": "Day one: the gun jammed after twelve kills.",
+   "key": "jammed",
+   "escena": {
+    "type": "stat",
+    "value": 12,
+    "label": "kills · then it jammed",
+    "ring": true,
+    "surface": "clay",
+    "transition": "swipe"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "The emus split up and ran.",
+   "tts": "The emus split up and ran.",
+   "key": "ran",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      114.5,
+      -34
+     ],
+     [
+      123.5,
+      -27
+     ]
+    ],
+    "bounds": [
+     [
+      114.5,
+      -34
+     ],
+     [
+      123.5,
+      -27
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.6,
+    "surface": "blue",
+    "transition": "whip",
+    "points": [
+     {
+      "name": "Campion",
+      "label": "Campion · wheat farms",
+      "lon": 118.6,
+      "lat": -30.6,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "lights": [
+     [
+      117.6,
+      -29.8
+     ],
+     [
+      119.8,
+      -31.4
+     ],
+     [
+      118.1,
+      -32.2
+     ],
+     [
+      120.4,
+      -29.6
+     ],
+     [
+      116.9,
+      -30.9
+     ],
+     [
+      119.2,
+      -28.9
+     ]
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "After a month, the army claimed 986 dead birds.",
+   "tts": "After a month, the army claimed nine hundred eighty-six dead birds.",
+   "key": "986",
+   "escena": {
+    "type": "stat",
+    "value": 986,
+    "label": "emus · army's own count",
+    "ring": true,
+    "surface": "light",
+    "transition": "zoom"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "That's ten bullets per bird.",
+   "tts": "That's ten bullets per bird.",
+   "cap": false,
+   "escena": {
+    "type": "stat",
+    "value": 10,
+    "label": "bullets per bird",
+    "ring": true,
+    "surface": "dark",
+    "transition": "mask"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "The army gave up.",
+   "tts": "The army gave up.",
+   "key": "gave up",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      114.5,
+      -34
+     ],
+     [
+      123.5,
+      -27
+     ]
+    ],
+    "bounds": [
+     [
+      112,
+      -36
+     ],
+     [
+      130,
+      -14
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "surface": "clay",
+    "transition": "swipe",
+    "points": [
+     {
+      "name": "Campion",
+      "label": "Emus · still here",
+      "lon": 118.6,
+      "lat": -30.6,
+      "pos": "r",
+      "size": 30
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Who really won?",
+   "tts": "Who really won?",
+   "key": "won",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      112,
+      -36
+     ],
+     [
+      130,
+      -14
+     ]
+    ],
+    "bounds": [
+     [
+      108,
+      -46
+     ],
+     [
+      158,
+      -8
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "highlight": [
+     "Australia"
+    ],
+    "surface": "dark",
+    "transition": "whip"
+   }
+  }
+ ]
+}

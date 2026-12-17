@@ -1,0 +1,703 @@
+{
+ "titulo": "Russia Sold Alaska for 2 Cents an Acre",
+ "tema": "editorial",
+ "formato": "vertical",
+ "musica": {
+  "generar": true,
+  "bajo_voz_db": 17
+ },
+ "tope_caracteres": 470,
+ "pausa_s": 0.2,
+ "fuentes": [
+  "https://history.state.gov/milestones/1866-1898/alaska-purchase",
+  "https://archives.gov/milestone-documents/check-for-the-purchase-of-alaska",
+  "https://www.loc.gov/item/today-in-history/march-30/",
+  "https://www.history.com/articles/why-the-purchase-of-alaska-was-far-from-folly"
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "Russia sold all of this… for two cents an acre.",
+   "tts": "Russia sold all of this… for two cents an acre.",
+   "key": "two cents",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      20,
+      30
+     ],
+     [
+      180,
+      80
+     ]
+    ],
+    "bounds": [
+     [
+      -170,
+      50
+     ],
+     [
+      -128,
+      73
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.4,
+    "areas": [
+     {
+      "coords": [
+       [
+        -141,
+        69.6
+       ],
+       [
+        -141,
+        60.3
+       ],
+       [
+        -137,
+        59
+       ],
+       [
+        -135,
+        59.5
+       ],
+       [
+        -130,
+        55.9
+       ],
+       [
+        -132,
+        54.7
+       ],
+       [
+        -135,
+        57
+       ],
+       [
+        -140,
+        59.7
+       ],
+       [
+        -146,
+        60.5
+       ],
+       [
+        -152,
+        58.9
+       ],
+       [
+        -157,
+        56.5
+       ],
+       [
+        -163,
+        54.6
+       ],
+       [
+        -162,
+        58.3
+       ],
+       [
+        -166,
+        60.4
+       ],
+       [
+        -165,
+        62.6
+       ],
+       [
+        -163,
+        63.1
+       ],
+       [
+        -166,
+        64.6
+       ],
+       [
+        -168,
+        65.6
+       ],
+       [
+        -164,
+        67
+       ],
+       [
+        -166,
+        68.9
+       ],
+       [
+        -162,
+        70.2
+       ],
+       [
+        -156.5,
+        71.3
+       ],
+       [
+        -150,
+        70.4
+       ],
+       [
+        -145,
+        70.1
+       ]
+      ],
+      "at": 0.0,
+      "label": "Alaska"
+     }
+    ],
+    "surface": "dark",
+    "transition": "cut"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "In 1867, America paid 7.2 million dollars.",
+   "tts": "In eighteen sixty-seven, America paid seven point two million dollars.",
+   "cap": false,
+   "escena": {
+    "type": "date",
+    "year": 1867,
+    "from": 1920,
+    "travel": 0.5,
+    "chip": "March 30",
+    "surface": "clay",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "For land twice the size of Texas.",
+   "tts": "For land twice the size of Texas.",
+   "key": "Texas",
+   "escena": {
+    "type": "stat",
+    "value": 2,
+    "suffix": "×",
+    "label": "the size of Texas",
+    "ring": true,
+    "surface": "blue",
+    "transition": "zoom"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "People laughed.",
+   "tts": "People laughed.",
+   "key": "laughed",
+   "escena": {
+    "type": "stat",
+    "value": 2,
+    "suffix": "¢",
+    "label": "per acre",
+    "ring": true,
+    "surface": "light",
+    "transition": "mask"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "They called it Seward's Icebox.",
+   "tts": "They called it Seward's Icebox.",
+   "key": "Icebox",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -170,
+      50
+     ],
+     [
+      -128,
+      73
+     ]
+    ],
+    "bounds": [
+     [
+      -170,
+      50
+     ],
+     [
+      -128,
+      73
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.6,
+    "areas": [
+     {
+      "coords": [
+       [
+        -141,
+        69.6
+       ],
+       [
+        -141,
+        60.3
+       ],
+       [
+        -137,
+        59
+       ],
+       [
+        -135,
+        59.5
+       ],
+       [
+        -130,
+        55.9
+       ],
+       [
+        -132,
+        54.7
+       ],
+       [
+        -135,
+        57
+       ],
+       [
+        -140,
+        59.7
+       ],
+       [
+        -146,
+        60.5
+       ],
+       [
+        -152,
+        58.9
+       ],
+       [
+        -157,
+        56.5
+       ],
+       [
+        -163,
+        54.6
+       ],
+       [
+        -162,
+        58.3
+       ],
+       [
+        -166,
+        60.4
+       ],
+       [
+        -165,
+        62.6
+       ],
+       [
+        -163,
+        63.1
+       ],
+       [
+        -166,
+        64.6
+       ],
+       [
+        -168,
+        65.6
+       ],
+       [
+        -164,
+        67
+       ],
+       [
+        -166,
+        68.9
+       ],
+       [
+        -162,
+        70.2
+       ],
+       [
+        -156.5,
+        71.3
+       ],
+       [
+        -150,
+        70.4
+       ],
+       [
+        -145,
+        70.1
+       ]
+      ],
+      "at": 0.2,
+      "label": "Seward's Icebox"
+     }
+    ],
+    "surface": "blue",
+    "transition": "card"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "So why did Russia sell?",
+   "tts": "So why did Russia sell?",
+   "key": "why",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -170,
+      50
+     ],
+     [
+      -128,
+      73
+     ]
+    ],
+    "bounds": [
+     [
+      25,
+      35
+     ],
+     [
+      180,
+      78
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.1,
+    "highlight": [
+     "Russia"
+    ],
+    "surface": "dark",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "It was broke after the Crimean War…",
+   "tts": "It was broke after the Crimean War…",
+   "key": "broke",
+   "escena": {
+    "type": "date",
+    "year": 1856,
+    "from": 1830,
+    "travel": 0.5,
+    "chip": "Crimean War ends",
+    "surface": "clay",
+    "transition": "swipe"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "and feared Britain would just take Alaska.",
+   "tts": "and feared Britain would just take Alaska.",
+   "key": "Britain",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      25,
+      35
+     ],
+     [
+      180,
+      78
+     ]
+    ],
+    "bounds": [
+     [
+      -175,
+      45
+     ],
+     [
+      -95,
+      75
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.1,
+    "highlight": [
+     "Canada"
+    ],
+    "areas": [
+     {
+      "coords": [
+       [
+        -141,
+        69.6
+       ],
+       [
+        -141,
+        60.3
+       ],
+       [
+        -137,
+        59
+       ],
+       [
+        -135,
+        59.5
+       ],
+       [
+        -130,
+        55.9
+       ],
+       [
+        -132,
+        54.7
+       ],
+       [
+        -135,
+        57
+       ],
+       [
+        -140,
+        59.7
+       ],
+       [
+        -146,
+        60.5
+       ],
+       [
+        -152,
+        58.9
+       ],
+       [
+        -157,
+        56.5
+       ],
+       [
+        -163,
+        54.6
+       ],
+       [
+        -162,
+        58.3
+       ],
+       [
+        -166,
+        60.4
+       ],
+       [
+        -165,
+        62.6
+       ],
+       [
+        -163,
+        63.1
+       ],
+       [
+        -166,
+        64.6
+       ],
+       [
+        -168,
+        65.6
+       ],
+       [
+        -164,
+        67
+       ],
+       [
+        -166,
+        68.9
+       ],
+       [
+        -162,
+        70.2
+       ],
+       [
+        -156.5,
+        71.3
+       ],
+       [
+        -150,
+        70.4
+       ],
+       [
+        -145,
+        70.1
+       ]
+      ],
+      "at": 0.2,
+      "label": "Alaska"
+     }
+    ],
+    "labels": [
+     {
+      "text": "British Canada",
+      "lon": -112,
+      "lat": 58
+     }
+    ],
+    "surface": "light",
+    "transition": "zoom"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Then came gold.",
+   "tts": "Then came gold.",
+   "key": "gold",
+   "escena": {
+    "type": "date",
+    "year": 1896,
+    "from": 1867,
+    "travel": 0.5,
+    "chip": "Gold rush",
+    "surface": "clay",
+    "transition": "mask"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Then oil.",
+   "tts": "Then oil.",
+   "key": "oil",
+   "escena": {
+    "type": "date",
+    "year": 1968,
+    "from": 1896,
+    "travel": 0.45,
+    "chip": "Prudhoe Bay oil",
+    "surface": "dark",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Russia's worst deal ever?",
+   "tts": "Russia's worst deal ever?",
+   "key": "worst",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -175,
+      45
+     ],
+     [
+      -95,
+      75
+     ]
+    ],
+    "bounds": [
+     [
+      -170,
+      50
+     ],
+     [
+      -128,
+      73
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "areas": [
+     {
+      "coords": [
+       [
+        -141,
+        69.6
+       ],
+       [
+        -141,
+        60.3
+       ],
+       [
+        -137,
+        59
+       ],
+       [
+        -135,
+        59.5
+       ],
+       [
+        -130,
+        55.9
+       ],
+       [
+        -132,
+        54.7
+       ],
+       [
+        -135,
+        57
+       ],
+       [
+        -140,
+        59.7
+       ],
+       [
+        -146,
+        60.5
+       ],
+       [
+        -152,
+        58.9
+       ],
+       [
+        -157,
+        56.5
+       ],
+       [
+        -163,
+        54.6
+       ],
+       [
+        -162,
+        58.3
+       ],
+       [
+        -166,
+        60.4
+       ],
+       [
+        -165,
+        62.6
+       ],
+       [
+        -163,
+        63.1
+       ],
+       [
+        -166,
+        64.6
+       ],
+       [
+        -168,
+        65.6
+       ],
+       [
+        -164,
+        67
+       ],
+       [
+        -166,
+        68.9
+       ],
+       [
+        -162,
+        70.2
+       ],
+       [
+        -156.5,
+        71.3
+       ],
+       [
+        -150,
+        70.4
+       ],
+       [
+        -145,
+        70.1
+       ]
+      ],
+      "at": 0.2,
+      "label": "Alaska"
+     }
+    ],
+    "surface": "blue",
+    "transition": "card"
+   }
+  }
+ ]
+}
