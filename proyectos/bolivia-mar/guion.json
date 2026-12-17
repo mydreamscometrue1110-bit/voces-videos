@@ -1,0 +1,45 @@
+{
+ "titulo": "¿Por qué Bolivia no tiene mar?",
+ "escena": "mapa_bolivia",
+ "tope_caracteres": 1700,
+ "previous_text": "Te cuento una historia increíble.",
+ "pausa_max_s": 0.3,
+ "textos_desde": 75,
+ "lineas": [
+  {
+   "who": "C",
+   "texto": "¿Por qué Bolivia no tiene mar? Porque lo tenía… y lo perdió en una guerra.",
+   "tts": "[serious] ¿Por qué Bolivia no tiene mar? Porque lo tenía… y lo perdió en una guerra."
+  },
+  {
+   "who": "C",
+   "texto": "En 1879 su costa era esta: unos cuatrocientos kilómetros en el Pacífico, con el puerto de Antofagasta.",
+   "tts": "En 1879 su costa era esta: unos cuatrocientos kilómetros en el Pacífico, con el puerto de Antofagasta."
+  },
+  {
+   "who": "C",
+   "texto": "Ese año estalló la Guerra del Pacífico: Chile contra Bolivia y Perú. ¿El motivo? El salitre, el oro blanco de la época.",
+   "tts": "[excited] Ese año estalló la Guerra del Pacífico: Chile contra Bolivia y Perú. ¿El motivo? El salitre, el oro blanco de la época."
+  },
+  {
+   "who": "C",
+   "texto": "Chile ganó… y se quedó con toda la costa boliviana.",
+   "tts": "Chile ganó… y se quedó con toda la costa boliviana."
+  },
+  {
+   "who": "C",
+   "texto": "En 1904 un tratado lo hizo oficial. En 2018 Bolivia lo llevó a La Haya… y perdió.",
+   "tts": "En 1904 un tratado lo hizo oficial. En 2018 Bolivia lo llevó a La Haya… y perdió."
+  },
+  {
+   "who": "C",
+   "texto": "Aun así, cada 23 de marzo celebra el Día del Mar. ¿Debería recuperarlo? Te leo.",
+   "tts": "Aun así, cada 23 de marzo celebra el Día del Mar. ¿Debería recuperarlo? Te leo."
+  }
+ ],
+ "textos": [],
+ "eventos": {},
+ "sfx": [],
+ "tarjetas": [],
+ "checklist": []
+}

@@ -1,0 +1,12 @@
+{
+ "ok": false,
+ "tts": "[serious] ¿Por qué Bolivia no tiene mar? Porque lo tenía… y lo perdió en una guerra. En 1879 su costa era esta: unos cuatrocientos kilómetros en el Pacífico, con el puerto de Antofagasta. [excited] Ese año estalló la Guerra del Pacífico: Chile contra Bolivia y Perú. ¿El motivo? El salitre, el oro blanco de la época. Chile ganó… y se quedó con toda la costa boliviana. En 1904 un tratado lo hizo oficial. En 2018 Bolivia lo llevó a La Haya… y perdió. Aun así, cada 23 de marzo celebra el Día del Mar. ¿Debería recuperarlo? Te leo.",
+ "modelo": "eleven_v4",
+ "n_motivos": 2,
+ "motivos": [
+  "texto: «por que bolivia no tiene mar porque lo tenia y lo perdio en una guerra en mil ochocientos setenta y nueve su costa era esta unos cuatrocientos kilometros en el pacifico con el puerto de antofagasta ese ano estallo la guerra del pacifico chile contra bolivia y peru el motivo el salitre el oro blanco de la epoca chile gano y se quedo con toda la costa boliviana en mil novecientos cuatro un tratado lo hizo oficial en dos mil dieciocho bolivia lo llevo a la haya y perdio aun asi cada veintitres de marzo celebra el dia del mar deberias recuperarlo te leo» ≠ «por que bolivia no tiene mar porque lo tenia y lo perdio en una guerra en mil ochocientos setenta y nueve su costa era esta unos cuatrocientos kilometros en el pacifico con el puerto de antofagasta ese ano estallo la guerra del pacifico chile contra bolivia y peru el motivo el salitre el oro blanco de la epoca chile gano y se quedo con toda la costa boliviana en mil novecientos cuatro un tratado lo hizo oficial en dos mil dieciocho bolivia lo llevo a la haya y perdio aun asi cada veintitres de marzo celebra el dia del mar deberia recuperarlo te leo»",
+  "LITERAL: «1879,» dura 1.22 s (0.99 s con voz)"
+ ],
+ "literal": "¿Por qué Bolivia no tiene mar? Porque lo tenía, y lo perdió en una guerra. En 1879, su costa era esta, unos 400 kilómetros en el Pacífico, con el puerto de Antofagasta. ¡Ese año estalló la Guerra del Pacífico! Chile contra Bolivia y Perú. ¿El motivo? El salitre, el oro blanco de la época. Chile ganó, y se quedó con toda la costa boliviana. En 1904, un tratado lo hizo oficial. En 2018, Bolivia lo llevó a La Haya y perdió. Aún así, cada 23 de marzo celebra el Día del Mar. ¿Deberías recuperarlo? Te leo.",
+ "p_es": 0.9991
+}

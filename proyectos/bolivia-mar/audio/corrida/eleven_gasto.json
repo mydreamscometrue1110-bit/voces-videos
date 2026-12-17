@@ -1,0 +1,16 @@
+{
+ "total": 0,
+ "llamadas": [],
+ "total_es": 531,
+ "llamadas_es": [
+  {
+   "linea": 1,
+   "who": "C",
+   "texto": "[serious] ¿Por qué Bolivia no tiene mar? Porque lo tenía… y lo perdió en una guerra. En 1879 su costa era esta: unos cuatrocientos kilómetros en el Pacífico, con el puerto de Antofagasta. [excited] Ese año estalló la Guerra del Pacífico: Chile contra Bolivia y Perú. ¿El motivo? El salitre, el oro blanco de la época. Chile ganó… y se quedó con toda la costa boliviana. En 1904 un tratado lo hizo oficial. En 2018 Bolivia lo llevó a La Haya… y perdió. Aun así, cada 23 de marzo celebra el Día del Mar. ¿Debería recuperarlo? Te leo.",
+   "caracteres": 531,
+   "modelo": "eleven_v4",
+   "seed": 1124703331,
+   "fecha": "2026-12-17 16:30"
+  }
+ ]
+}
