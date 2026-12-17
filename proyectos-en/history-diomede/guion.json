@@ -1,0 +1,462 @@
+{
+ "titulo": "You Can See Tomorrow From This Island",
+ "tema": "editorial",
+ "formato": "vertical",
+ "musica": {
+  "generar": true,
+  "bajo_voz_db": 17
+ },
+ "tope_caracteres": 470,
+ "pausa_s": 0.2,
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Diomede_Islands",
+  "https://en.wikipedia.org/wiki/Little_Diomede_Island",
+  "https://geographyrealm.com/separated-by-2-4-miles-and-21-hours",
+  "https://arcticportal.org/ap-library/news/3234-the-diomede-islands-tomorrow-yesterday-isle"
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "From this island, you can see tomorrow.",
+   "tts": "From this island, you can see tomorrow.",
+   "key": "tomorrow",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -200,
+      40
+     ],
+     [
+      -130,
+      80
+     ]
+    ],
+    "bounds": [
+     [
+      -175,
+      62.8
+     ],
+     [
+      -162.5,
+      68.8
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.5,
+    "points": [
+     {
+      "name": "Little",
+      "label": "USA · Little Diomede",
+      "lon": -168.93,
+      "lat": 65.75,
+      "pos": "b",
+      "size": 30,
+      "at": 0.6
+     }
+    ],
+    "surface": "dark",
+    "transition": "cut"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Literally.",
+   "tts": "Literally.",
+   "key": "Literally",
+   "escena": {
+    "type": "stat",
+    "value": 21,
+    "suffix": " h",
+    "label": "into the future",
+    "ring": true,
+    "surface": "blue",
+    "transition": "zoom"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "This is Little Diomede. It belongs to the USA.",
+   "tts": "This is Little Diomede. It belongs to the U.S.A.",
+   "key": "USA",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -175,
+      62.8
+     ],
+     [
+      -162.5,
+      68.8
+     ]
+    ],
+    "bounds": [
+     [
+      -175,
+      62.8
+     ],
+     [
+      -162.5,
+      68.8
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.6,
+    "highlight": [
+     "United States of America"
+    ],
+    "points": [
+     {
+      "name": "Little",
+      "label": "USA · Little Diomede",
+      "lon": -168.93,
+      "lat": 65.75,
+      "pos": "b",
+      "size": 30
+     }
+    ],
+    "surface": "light",
+    "transition": "mask"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "And that's Big Diomede. It belongs to Russia.",
+   "tts": "And that's Big Diomede. It belongs to Russia.",
+   "key": "Russia",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -175,
+      62.8
+     ],
+     [
+      -162.5,
+      68.8
+     ]
+    ],
+    "bounds": [
+     [
+      -175,
+      62.8
+     ],
+     [
+      -162.5,
+      68.8
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.6,
+    "highlight": [
+     "Russia"
+    ],
+    "points": [
+     {
+      "name": "Little",
+      "label": "USA · Little Diomede",
+      "lon": -168.93,
+      "lat": 65.75,
+      "pos": "b",
+      "size": 30
+     },
+     {
+      "name": "Big",
+      "label": "Russia · Big Diomede",
+      "lon": -169.06,
+      "lat": 65.78,
+      "pos": "t",
+      "size": 30
+     }
+    ],
+    "surface": "clay",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "They're just 2.4 miles apart.",
+   "tts": "They're just two point four miles apart.",
+   "cap": false,
+   "escena": {
+    "type": "stat",
+    "value": 2.4,
+    "decimals": 1,
+    "suffix": " mi",
+    "label": "between them",
+    "ring": true,
+    "surface": "dark",
+    "transition": "card"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "But the date line runs between them…",
+   "tts": "But the date line runs between them…",
+   "key": "date line",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -175,
+      62.8
+     ],
+     [
+      -162.5,
+      68.8
+     ]
+    ],
+    "bounds": [
+     [
+      -177,
+      61
+     ],
+     [
+      -160,
+      69.5
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "points": [
+     {
+      "name": "Little",
+      "label": "USA · Little Diomede",
+      "lon": -168.93,
+      "lat": 65.75,
+      "pos": "b",
+      "size": 30
+     },
+     {
+      "name": "Big",
+      "label": "Russia · Big Diomede",
+      "lon": -169.06,
+      "lat": 65.78,
+      "pos": "t",
+      "size": 30
+     }
+    ],
+    "labels": [
+     {
+      "text": "International Date Line",
+      "lon": -169.0,
+      "lat": 67.6
+     }
+    ],
+    "surface": "blue",
+    "transition": "swipe"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "so Russia's island is 21 hours ahead.",
+   "tts": "so Russia's island is twenty-one hours ahead.",
+   "key": "21 hours",
+   "escena": {
+    "type": "stat",
+    "value": 21,
+    "suffix": " h",
+    "label": "ahead",
+    "ring": true,
+    "surface": "light",
+    "transition": "zoom"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Locals call them Tomorrow Island…",
+   "tts": "Locals call them Tomorrow Island…",
+   "key": "Tomorrow",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -177,
+      61
+     ],
+     [
+      -160,
+      69.5
+     ]
+    ],
+    "bounds": [
+     [
+      -175,
+      62.8
+     ],
+     [
+      -162.5,
+      68.8
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.9,
+    "points": [
+     {
+      "name": "Big",
+      "label": "Tomorrow Island",
+      "lon": -169.06,
+      "lat": 65.78,
+      "pos": "t",
+      "size": 30
+     }
+    ],
+    "surface": "dark",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "and Yesterday Island.",
+   "tts": "and Yesterday Island.",
+   "key": "Yesterday",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -175,
+      62.8
+     ],
+     [
+      -162.5,
+      68.8
+     ]
+    ],
+    "bounds": [
+     [
+      -175,
+      62.8
+     ],
+     [
+      -162.5,
+      68.8
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.5,
+    "points": [
+     {
+      "name": "Little",
+      "label": "Yesterday Island",
+      "lon": -168.93,
+      "lat": 65.75,
+      "pos": "b",
+      "size": 30
+     }
+    ],
+    "surface": "clay",
+    "transition": "mask"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Only about 80 people live on Yesterday.",
+   "tts": "Only about eighty people live on Yesterday.",
+   "cap": false,
+   "escena": {
+    "type": "stat",
+    "value": 80,
+    "prefix": "≈ ",
+    "label": "people",
+    "ring": true,
+    "surface": "blue",
+    "transition": "card"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Tomorrow? Only soldiers.",
+   "tts": "Tomorrow? Only soldiers.",
+   "key": "soldiers",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -175,
+      62.8
+     ],
+     [
+      -162.5,
+      68.8
+     ]
+    ],
+    "bounds": [
+     [
+      -175,
+      62.8
+     ],
+     [
+      -162.5,
+      68.8
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.5,
+    "points": [
+     {
+      "name": "Big",
+      "label": "Military only",
+      "lon": -169.06,
+      "lat": 65.78,
+      "pos": "t",
+      "size": 30
+     }
+    ],
+    "surface": "dark",
+    "transition": "swipe"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Would you visit tomorrow?",
+   "tts": "Would you visit tomorrow?",
+   "key": "tomorrow",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -175,
+      62.8
+     ],
+     [
+      -162.5,
+      68.8
+     ]
+    ],
+    "bounds": [
+     [
+      -177,
+      61
+     ],
+     [
+      -160,
+      69.5
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "points": [
+     {
+      "name": "Little",
+      "label": "USA · Little Diomede",
+      "lon": -168.93,
+      "lat": 65.75,
+      "pos": "b",
+      "size": 30
+     },
+     {
+      "name": "Big",
+      "label": "Russia · Big Diomede",
+      "lon": -169.06,
+      "lat": 65.78,
+      "pos": "t",
+      "size": 30
+     }
+    ],
+    "surface": "light",
+    "transition": "whip"
+   }
+  }
+ ]
+}
