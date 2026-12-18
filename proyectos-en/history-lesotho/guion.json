@@ -1,0 +1,246 @@
+{
+ "tema": "editorial",
+ "formato": "vertical",
+ "musica": {
+  "generar": true,
+  "bajo_voz_db": 17
+ },
+ "sonido": "pro",
+ "tope_caracteres": 480,
+ "pausa_s": 0.2,
+ "titulo": "The Country Trapped Inside Another",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Lesotho",
+  "https://en.wikipedia.org/wiki/Enclave_and_exclave"
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "This country is completely trapped inside another one.",
+   "tts": "This country is completely trapped inside another one.",
+   "key": "trapped",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -170,
+      -50
+     ],
+     [
+      180,
+      78
+     ]
+    ],
+    "bounds": [
+     [
+      15,
+      -36
+     ],
+     [
+      34,
+      -21
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.4,
+    "highlight": [
+     "Lesotho"
+    ],
+    "surface": "dark",
+    "transition": "cut"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "It's Lesotho, and every border it has is with South Africa.",
+   "tts": "It's Lesotho, and every border it has is with South Africa.",
+   "key": "South Africa",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      15,
+      -36
+     ],
+     [
+      34,
+      -21
+     ]
+    ],
+    "bounds": [
+     [
+      15,
+      -36
+     ],
+     [
+      34,
+      -21
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.5,
+    "highlight": [
+     "South Africa"
+    ],
+    "points": [
+     {
+      "name": "L",
+      "label": "Lesotho",
+      "lon": 28.2,
+      "lat": -29.6,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "clay",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Only three countries on Earth are surrounded by just one other country.",
+   "tts": "Only three countries on Earth are surrounded by just one other country.",
+   "key": "three",
+   "escena": {
+    "type": "stat",
+    "value": 3,
+    "label": "fully enclosed countries",
+    "ring": true,
+    "surface": "blue",
+    "transition": "zoom"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "The other two are tiny: the Vatican and San Marino.",
+   "tts": "The other two are tiny: the Vatican and San Marino.",
+   "key": "tiny",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      15,
+      -36
+     ],
+     [
+      34,
+      -21
+     ]
+    ],
+    "bounds": [
+     [
+      6,
+      40
+     ],
+     [
+      16,
+      46
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "highlight": [
+     "Italy"
+    ],
+    "points": [
+     {
+      "name": "V",
+      "label": "Vatican",
+      "lon": 12.45,
+      "lat": 41.9,
+      "pos": "l",
+      "size": 30
+     },
+     {
+      "name": "SM",
+      "label": "San Marino",
+      "lon": 12.45,
+      "lat": 43.94,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "light",
+    "transition": "mask"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Yet Lesotho is about the size of Belgium.",
+   "tts": "Yet Lesotho is about the size of Belgium.",
+   "key": "Belgium",
+   "escena": {
+    "type": "stat",
+    "value": 30355,
+    "suffix": " km²",
+    "label": "Lesotho",
+    "ring": true,
+    "surface": "dark",
+    "transition": "swipe"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "And it's high. Its lowest point is 1,400 meters above sea level,",
+   "tts": "And it's high. Its lowest point is 1,400 meters above sea level,",
+   "key": "lowest point",
+   "escena": {
+    "type": "stat",
+    "value": 1400,
+    "suffix": " m",
+    "label": "lowest point",
+    "ring": true,
+    "surface": "clay",
+    "transition": "card"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "the highest low point of any country in the world.",
+   "tts": "the highest low point of any country in the world.",
+   "key": "highest",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      6,
+      40
+     ],
+     [
+      16,
+      46
+     ]
+    ],
+    "bounds": [
+     [
+      26.5,
+      -31
+     ],
+     [
+      30,
+      -28.3
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "highlight": [
+     "Lesotho"
+    ],
+    "surface": "blue",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "That's why they call it the Kingdom in the Sky.",
+   "tts": "That's why they call it the Kingdom in the Sky.",
+   "key": "Kingdom in the Sky"
+  },
+  {
+   "who": "D",
+   "texto": "Would you live there?",
+   "tts": "Would you live there?",
+   "key": "live there"
+  }
+ ]
+}

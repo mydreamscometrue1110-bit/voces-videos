@@ -1,0 +1,272 @@
+{
+ "tema": "editorial",
+ "formato": "vertical",
+ "musica": {
+  "generar": true,
+  "bajo_voz_db": 17
+ },
+ "sonido": "pro",
+ "tope_caracteres": 480,
+ "pausa_s": 0.2,
+ "titulo": "The Day That Never Happened",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Time_in_Samoa",
+  "https://en.wikipedia.org/wiki/International_Date_Line",
+  "https://www.bbc.com/news/world-asia-16351377"
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "In 2011, an entire country skipped a day.",
+   "tts": "In 2011, an entire country skipped a day.",
+   "key": "skipped a day",
+   "escena": {
+    "type": "date",
+    "year": 2011,
+    "from": 1980,
+    "travel": 0.5,
+    "chip": "Friday, Dec 30 · deleted",
+    "surface": "dark",
+    "transition": "cut"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "In Samoa, December 30th never happened.",
+   "tts": "In Samoa, December 30th never happened.",
+   "key": "never happened",
+   "escena": {
+    "type": "stat",
+    "value": 30,
+    "label": "December · never happened",
+    "ring": true,
+    "surface": "clay",
+    "transition": "zoom"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "People went to bed on Thursday and woke up on Saturday.",
+   "tts": "People went to bed on Thursday and woke up on Saturday.",
+   "key": "Saturday",
+   "escena": {
+    "type": "stat",
+    "value": 0,
+    "label": "hours of Friday, Dec 30",
+    "ring": true,
+    "surface": "blue",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Why? The International Date Line.",
+   "tts": "Why? The International Date Line.",
+   "key": "Date Line",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -180,
+      -30
+     ],
+     [
+      -150,
+      0
+     ]
+    ],
+    "bounds": [
+     [
+      -173.2,
+      -14.7
+     ],
+     [
+      -171,
+      -13.2
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.8,
+    "points": [
+     {
+      "name": "S",
+      "label": "Samoa",
+      "lon": -172.1,
+      "lat": -13.8,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "light",
+    "transition": "mask",
+    "highlight": [
+     "Samoa"
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Samoa was on the American side of it,",
+   "tts": "Samoa was on the American side of it,",
+   "key": "American side",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -173.2,
+      -14.7
+     ],
+     [
+      -171,
+      -13.2
+     ]
+    ],
+    "bounds": [
+     [
+      -173.2,
+      -14.7
+     ],
+     [
+      -171,
+      -13.2
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.4,
+    "points": [
+     {
+      "name": "S",
+      "label": "Samoa · USA side",
+      "lon": -172.1,
+      "lat": -13.8,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "dark",
+    "transition": "swipe",
+    "highlight": [
+     "Samoa"
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "but most of its trade was with Australia and New Zealand.",
+   "tts": "but most of its trade was with Australia and New Zealand.",
+   "key": "Australia",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -173.2,
+      -14.7
+     ],
+     [
+      -171,
+      -13.2
+     ]
+    ],
+    "bounds": [
+     [
+      110,
+      -48
+     ],
+     [
+      179,
+      -8
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.9,
+    "highlight": [
+     "Australia",
+     "New Zealand"
+    ],
+    "surface": "blue",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Their weekends didn't even line up.",
+   "tts": "Their weekends didn't even line up.",
+   "key": "weekends",
+   "escena": {
+    "type": "stat",
+    "value": 2,
+    "label": "working days lost a week",
+    "ring": true,
+    "surface": "clay",
+    "transition": "card"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "So Samoa jumped to the other side, overnight.",
+   "tts": "So Samoa jumped to the other side, overnight.",
+   "key": "jumped",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      110,
+      -48
+     ],
+     [
+      179,
+      -8
+     ]
+    ],
+    "bounds": [
+     [
+      -173.2,
+      -14.7
+     ],
+     [
+      -171,
+      -13.2
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.9,
+    "points": [
+     {
+      "name": "S",
+      "label": "Samoa · new side",
+      "lon": -172.1,
+      "lat": -13.8,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "dark",
+    "transition": "zoom",
+    "highlight": [
+     "Samoa"
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "And in 1892, it had done the opposite: it lived July 4th twice.",
+   "tts": "And in 1892, it had done the opposite: it lived July 4th twice.",
+   "key": "twice",
+   "escena": {
+    "type": "date",
+    "year": 1892,
+    "from": 2011,
+    "travel": 0.5,
+    "chip": "Two July 4ths",
+    "surface": "light",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Would you give up a day?",
+   "tts": "Would you give up a day?",
+   "key": "give up"
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "tema": "editorial",
+ "formato": "vertical",
+ "musica": {
+  "generar": true,
+  "bajo_voz_db": 17
+ },
+ "sonido": "pro",
+ "tope_caracteres": 480,
+ "pausa_s": 0.2,
+ "titulo": "February 30th Was Real",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/February_30",
+  "https://en.wikipedia.org/wiki/Swedish_calendar"
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "In 1712, Sweden had a February 30th.",
+   "tts": "In 1712, Sweden had a February 30th.",
+   "key": "February 30th",
+   "escena": {
+    "type": "stat",
+    "value": 30,
+    "label": "February 1712",
+    "ring": true,
+    "surface": "dark",
+    "transition": "cut"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "It's real. And it was a mess.",
+   "tts": "It's real. And it was a mess.",
+   "key": "mess",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -170,
+      -50
+     ],
+     [
+      180,
+      78
+     ]
+    ],
+    "bounds": [
+     [
+      4,
+      54
+     ],
+     [
+      32,
+      70
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "highlight": [
+     "Sweden"
+    ],
+    "surface": "clay",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "In 1700, Sweden wanted to switch to the new calendar,",
+   "tts": "In 1700, Sweden wanted to switch to the new calendar,",
+   "key": "new calendar",
+   "escena": {
+    "type": "date",
+    "year": 1700,
+    "from": 1650,
+    "travel": 0.5,
+    "chip": "Plan: skip leap days",
+    "surface": "light",
+    "transition": "mask"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "slowly, by skipping leap days for forty years.",
+   "tts": "slowly, by skipping leap days for forty years.",
+   "key": "forty years",
+   "escena": {
+    "type": "stat",
+    "value": 40,
+    "label": "years of skipping",
+    "ring": true,
+    "surface": "blue",
+    "transition": "zoom"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "They skipped the first one. Then, with a war going on, they forgot the next two.",
+   "tts": "They skipped the first one. Then, with a war going on, they forgot the next two.",
+   "key": "forgot",
+   "escena": {
+    "type": "date",
+    "year": 1708,
+    "from": 1700,
+    "travel": 0.5,
+    "chip": "Leap days not skipped",
+    "surface": "dark",
+    "transition": "swipe"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Now Sweden matched no calendar on Earth.",
+   "tts": "Now Sweden matched no calendar on Earth.",
+   "key": "no calendar",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      4,
+      54
+     ],
+     [
+      32,
+      70
+     ]
+    ],
+    "bounds": [
+     [
+      4,
+      54
+     ],
+     [
+      32,
+      70
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.5,
+    "highlight": [
+     "Sweden"
+    ],
+    "surface": "blue",
+    "transition": "card"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "So in 1712, they gave up, and added an extra day to go back.",
+   "tts": "So in 1712, they gave up, and added an extra day to go back.",
+   "key": "extra day",
+   "escena": {
+    "type": "date",
+    "year": 1712,
+    "from": 1708,
+    "travel": 0.5,
+    "chip": "February 30",
+    "surface": "clay",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "They finally switched properly in 1753.",
+   "tts": "They finally switched properly in 1753.",
+   "key": "1753",
+   "escena": {
+    "type": "date",
+    "year": 1753,
+    "from": 1712,
+    "travel": 0.5,
+    "chip": "Gregorian calendar",
+    "surface": "light",
+    "transition": "zoom"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "What would you do with an extra day?",
+   "tts": "What would you do with an extra day?",
+   "key": "extra day"
+  }
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "tema": "editorial",
+ "formato": "vertical",
+ "musica": {
+  "generar": true,
+  "bajo_voz_db": 17
+ },
+ "sonido": "pro",
+ "tope_caracteres": 480,
+ "pausa_s": 0.2,
+ "titulo": "Most Time Zones on Earth",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Time_in_France",
+  "https://en.wikipedia.org/wiki/Overseas_France"
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "Which country has the most time zones? It's not Russia.",
+   "tts": "Which country has the most time zones? It's not Russia.",
+   "key": "not Russia",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -20,
+      30
+     ],
+     [
+      60,
+      65
+     ]
+    ],
+    "bounds": [
+     [
+      -170,
+      -50
+     ],
+     [
+      180,
+      78
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.4,
+    "highlight": [
+     "Russia"
+    ],
+    "surface": "dark",
+    "transition": "cut"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "It's not the USA either.",
+   "tts": "It's not the USA either.",
+   "key": "USA",
+   "escena": {
+    "type": "stat",
+    "value": 11,
+    "label": "Russia · USA",
+    "ring": true,
+    "surface": "blue",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "It's France.",
+   "tts": "It's France.",
+   "key": "France",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -170,
+      -50
+     ],
+     [
+      180,
+      78
+     ]
+    ],
+    "bounds": [
+     [
+      -12,
+      36
+     ],
+     [
+      20,
+      55
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.8,
+    "highlight": [
+     "France"
+    ],
+    "surface": "clay",
+    "transition": "zoom"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "France still holds islands and territories all over the planet.",
+   "tts": "France still holds islands and territories all over the planet.",
+   "key": "all over",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -12,
+      36
+     ],
+     [
+      20,
+      55
+     ]
+    ],
+    "bounds": [
+     [
+      -170,
+      -50
+     ],
+     [
+      180,
+      78
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "highlight": [
+     "France"
+    ],
+    "points": [
+     {
+      "name": "PF",
+      "label": "Polynesia",
+      "lon": -149.5,
+      "lat": -17.6,
+      "pos": "b",
+      "size": 30
+     },
+     {
+      "name": "GP",
+      "label": "Caribbean",
+      "lon": -61.5,
+      "lat": 16.2,
+      "pos": "t",
+      "size": 30
+     },
+     {
+      "name": "GF",
+      "label": "Guiana",
+      "lon": -53,
+      "lat": 4,
+      "pos": "b",
+      "size": 30
+     },
+     {
+      "name": "RE",
+      "label": "Réunion",
+      "lon": 55.5,
+      "lat": -21.1,
+      "pos": "l",
+      "size": 30
+     },
+     {
+      "name": "NC",
+      "label": "New Caledonia",
+      "lon": 165.6,
+      "lat": -21.3,
+      "pos": "b",
+      "size": 30
+     },
+     {
+      "name": "SP",
+      "label": "St-Pierre",
+      "lon": -56.2,
+      "lat": 46.8,
+      "pos": "t",
+      "size": 30
+     },
+     {
+      "name": "FR",
+      "label": "Paris",
+      "lon": 2.35,
+      "lat": 48.85,
+      "pos": "t",
+      "size": 30
+     }
+    ],
+    "surface": "dark",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "From the Caribbean, to the Indian Ocean, to the Pacific.",
+   "tts": "From the Caribbean, to the Indian Ocean, to the Pacific.",
+   "key": "Pacific"
+  },
+  {
+   "who": "D",
+   "texto": "Add them up, and France has twelve time zones.",
+   "tts": "Add them up, and France has twelve time zones.",
+   "key": "twelve",
+   "escena": {
+    "type": "stat",
+    "value": 12,
+    "label": "time zones",
+    "ring": true,
+    "surface": "light",
+    "transition": "mask"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Thirteen, if you count its part of Antarctica.",
+   "tts": "Thirteen, if you count its part of Antarctica.",
+   "key": "Thirteen",
+   "escena": {
+    "type": "stat",
+    "value": 13,
+    "label": "with Antarctica",
+    "ring": true,
+    "surface": "dark",
+    "transition": "card"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "So when it's lunchtime in Paris, it's almost bedtime in New Caledonia.",
+   "tts": "So when it's lunchtime in Paris, it's almost bedtime in New Caledonia.",
+   "key": "bedtime",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -170,
+      -50
+     ],
+     [
+      180,
+      78
+     ]
+    ],
+    "bounds": [
+     [
+      150,
+      -30
+     ],
+     [
+      175,
+      -10
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "points": [
+     {
+      "name": "NC",
+      "label": "New Caledonia · 10 p.m.",
+      "lon": 165.6,
+      "lat": -21.3,
+      "pos": "b",
+      "size": 30
+     }
+    ],
+    "surface": "blue",
+    "transition": "swipe"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Did you guess France?",
+   "tts": "Did you guess France?",
+   "key": "guess"
+  }
+ ]
+}
