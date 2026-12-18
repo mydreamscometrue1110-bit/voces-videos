@@ -1,0 +1,183 @@
+{
+ "tema": "editorial",
+ "formato": "vertical",
+ "musica": {
+  "generar": true,
+  "bajo_voz_db": 17
+ },
+ "sonido": "pro",
+ "tope_caracteres": 480,
+ "pausa_s": 0.2,
+ "titulo": "Everest Is Not the Highest",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Chimborazo",
+  "https://www.npr.org/sections/thetwo-way/2016/04/07/473362479/"
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "Everest isn't the closest point to space.",
+   "tts": "Everest isn't the closest point to space.",
+   "key": "isn't",
+   "escena": {
+    "type": "stat",
+    "value": 8849,
+    "suffix": " m",
+    "label": "Mount Everest",
+    "ring": true,
+    "surface": "dark",
+    "transition": "cut"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "That title goes to a volcano in Ecuador: Chimborazo.",
+   "tts": "That title goes to a volcano in Ecuador: Chimborazo.",
+   "key": "Chimborazo",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -170,
+      -50
+     ],
+     [
+      180,
+      78
+     ]
+    ],
+    "bounds": [
+     [
+      -82,
+      -5
+     ],
+     [
+      -75,
+      2
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "highlight": [
+     "Ecuador"
+    ],
+    "points": [
+     {
+      "name": "C",
+      "label": "Chimborazo",
+      "lon": -78.82,
+      "lat": -1.47,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "clay",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Earth bulges at the equator.",
+   "tts": "Earth bulges at the equator.",
+   "key": "bulges",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -82,
+      -5
+     ],
+     [
+      -75,
+      2
+     ]
+    ],
+    "bounds": [
+     [
+      -170,
+      -50
+     ],
+     [
+      180,
+      78
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.8,
+    "highlight": [
+     "Ecuador"
+    ],
+    "surface": "blue",
+    "transition": "mask"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "So its peak is about two kilometers farther from Earth's center than Everest's.",
+   "tts": "So its peak is about two kilometers farther from Earth's center than Everest's.",
+   "key": "two kilometers",
+   "escena": {
+    "type": "stat",
+    "value": 2,
+    "prefix": "+ ",
+    "suffix": " km",
+    "label": "farther from the core",
+    "ring": true,
+    "surface": "light",
+    "transition": "zoom"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Everest is the tallest above sea level. Chimborazo reaches closest to the stars.",
+   "tts": "Everest is the tallest above sea level. Chimborazo reaches closest to the stars.",
+   "key": "closest to the stars",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -170,
+      -50
+     ],
+     [
+      180,
+      78
+     ]
+    ],
+    "bounds": [
+     [
+      -82,
+      -5
+     ],
+     [
+      -75,
+      2
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.8,
+    "highlight": [
+     "Ecuador"
+    ],
+    "points": [
+     {
+      "name": "C",
+      "label": "Chimborazo",
+      "lon": -78.82,
+      "lat": -1.47,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "dark",
+    "transition": "swipe"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Which one would you climb?",
+   "tts": "Which one would you climb?",
+   "key": "climb"
+  }
+ ]
+}

@@ -1,0 +1,203 @@
+{
+ "tema": "editorial",
+ "formato": "vertical",
+ "musica": {
+  "generar": true,
+  "bajo_voz_db": 17
+ },
+ "sonido": "pro",
+ "tope_caracteres": 480,
+ "pausa_s": 0.2,
+ "titulo": "Alaska Is the Most Eastern State",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Extreme_points_of_the_United_States",
+  "https://en.wikipedia.org/wiki/Semisopochnoi_Island"
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "The most western state in America is also the most eastern.",
+   "tts": "The most western state in America is also the most eastern.",
+   "key": "most eastern",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -170,
+      -50
+     ],
+     [
+      180,
+      78
+     ]
+    ],
+    "bounds": [
+     [
+      -180,
+      50
+     ],
+     [
+      -128,
+      72
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.3,
+    "highlight": [
+     "United States of America"
+    ],
+    "surface": "dark",
+    "transition": "cut"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "It's Alaska.",
+   "tts": "It's Alaska.",
+   "key": "Alaska",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -180,
+      50
+     ],
+     [
+      -128,
+      72
+     ]
+    ],
+    "bounds": [
+     [
+      -180,
+      50
+     ],
+     [
+      -128,
+      72
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.5,
+    "highlight": [
+     "United States of America"
+    ],
+    "points": [
+     {
+      "name": "A",
+      "label": "Alaska",
+      "lon": -150,
+      "lat": 64,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "blue",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Its Aleutian Islands stretch so far west,",
+   "tts": "Its Aleutian Islands stretch so far west,",
+   "key": "far west",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -180,
+      50
+     ],
+     [
+      -128,
+      72
+     ]
+    ],
+    "bounds": [
+     [
+      -180,
+      48
+     ],
+     [
+      -150,
+      60
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.8,
+    "highlight": [
+     "United States of America"
+    ],
+    "surface": "light",
+    "transition": "mask",
+    "points": [
+     {
+      "name": "X",
+      "label": "Crosses 180° →  East",
+      "lon": -179.6,
+      "lat": 51.9,
+      "pos": "r",
+      "size": 30
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "they cross the 180th meridian into the Eastern Hemisphere.",
+   "tts": "they cross the 180th meridian into the Eastern Hemisphere.",
+   "key": "180th meridian",
+   "escena": {
+    "type": "stat",
+    "value": 180,
+    "suffix": "°",
+    "label": "meridian crossed",
+    "ring": true,
+    "surface": "dark",
+    "transition": "zoom"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "So Alaska holds the farthest west and the farthest east points of the United States.",
+   "tts": "So Alaska holds the farthest west and the farthest east points of the United States.",
+   "key": "farthest east",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -180,
+      48
+     ],
+     [
+      -150,
+      60
+     ]
+    ],
+    "bounds": [
+     [
+      -180,
+      50
+     ],
+     [
+      -128,
+      72
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.6,
+    "highlight": [
+     "United States of America"
+    ],
+    "surface": "clay",
+    "transition": "swipe"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Did you know that?",
+   "tts": "Did you know that?",
+   "key": "know that"
+  }
+ ]
+}

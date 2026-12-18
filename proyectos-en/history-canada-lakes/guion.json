@@ -1,0 +1,199 @@
+{
+ "tema": "editorial",
+ "formato": "vertical",
+ "musica": {
+  "generar": true,
+  "bajo_voz_db": 17
+ },
+ "sonido": "pro",
+ "tope_caracteres": 480,
+ "pausa_s": 0.2,
+ "titulo": "Canada Has the Most Lakes",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/List_of_lakes_of_Canada",
+  "https://www.thecanadianencyclopedia.ca/en/article/lake"
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "One country has more lakes than the rest of the world combined.",
+   "tts": "One country has more lakes than the rest of the world combined.",
+   "key": "rest of the world",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -170,
+      -50
+     ],
+     [
+      180,
+      78
+     ]
+    ],
+    "bounds": [
+     [
+      -141,
+      41
+     ],
+     [
+      -52,
+      72
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.3,
+    "highlight": [
+     "Canada"
+    ],
+    "surface": "dark",
+    "transition": "cut"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "It's Canada.",
+   "tts": "It's Canada.",
+   "key": "Canada",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -141,
+      41
+     ],
+     [
+      -52,
+      72
+     ]
+    ],
+    "bounds": [
+     [
+      -141,
+      41
+     ],
+     [
+      -52,
+      72
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.5,
+    "highlight": [
+     "Canada"
+    ],
+    "surface": "blue",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "It has over 800,000 lakes.",
+   "tts": "It has over 800,000 lakes.",
+   "key": "800,000",
+   "escena": {
+    "type": "stat",
+    "value": 800000,
+    "prefix": "> ",
+    "label": "lakes in Canada",
+    "ring": true,
+    "surface": "dark",
+    "transition": "zoom"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "That's more than half of all the lakes on Earth.",
+   "tts": "That's more than half of all the lakes on Earth.",
+   "key": "more than half",
+   "escena": {
+    "type": "stat",
+    "value": 60,
+    "suffix": " %",
+    "prefix": "≈ ",
+    "label": "of the world's lakes",
+    "ring": true,
+    "surface": "clay",
+    "transition": "mask"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Why? Ice. Giant glaciers scraped the land and left millions of holes.",
+   "tts": "Why? Ice. Giant glaciers scraped the land and left millions of holes.",
+   "key": "glaciers",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -141,
+      41
+     ],
+     [
+      -52,
+      72
+     ]
+    ],
+    "bounds": [
+     [
+      -141,
+      41
+     ],
+     [
+      -52,
+      72
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.5,
+    "highlight": [
+     "Canada"
+    ],
+    "surface": "light",
+    "transition": "swipe"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "When the ice melted, they filled with water.",
+   "tts": "When the ice melted, they filled with water.",
+   "key": "filled with water"
+  },
+  {
+   "who": "D",
+   "texto": "Could you count them all?",
+   "tts": "Could you count them all?",
+   "key": "count them",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -141,
+      41
+     ],
+     [
+      -52,
+      72
+     ]
+    ],
+    "bounds": [
+     [
+      -170,
+      -50
+     ],
+     [
+      180,
+      78
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "highlight": [
+     "Canada"
+    ],
+    "surface": "blue",
+    "transition": "whip"
+   }
+  }
+ ]
+}
