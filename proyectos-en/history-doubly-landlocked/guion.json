@@ -1,0 +1,277 @@
+{
+ "tema": "editorial",
+ "formato": "vertical",
+ "musica": {
+  "generar": true,
+  "bajo_voz_db": 17
+ },
+ "sonido": "pro",
+ "tope_caracteres": 480,
+ "pausa_s": 0.2,
+ "titulo": "The Two Most Trapped Countries",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Landlocked_country#Doubly_landlocked",
+  "https://en.wikipedia.org/wiki/Liechtenstein",
+  "https://en.wikipedia.org/wiki/Uzbekistan"
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "Only two countries on Earth are this trapped.",
+   "tts": "Only two countries on Earth are this trapped.",
+   "key": "trapped",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -170,
+      -50
+     ],
+     [
+      180,
+      78
+     ]
+    ],
+    "bounds": [
+     [
+      -15,
+      25
+     ],
+     [
+      90,
+      60
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.4,
+    "highlight": [
+     "Liechtenstein",
+     "Uzbekistan"
+    ],
+    "surface": "dark",
+    "transition": "cut"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "To reach the ocean, you have to cross at least two other countries.",
+   "tts": "To reach the ocean, you have to cross at least two other countries.",
+   "key": "two other countries",
+   "escena": {
+    "type": "stat",
+    "value": 2,
+    "label": "borders before the sea",
+    "ring": true,
+    "surface": "blue",
+    "transition": "zoom"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Can you guess them?",
+   "tts": "Can you guess them?",
+   "key": "guess"
+  },
+  {
+   "who": "D",
+   "texto": "Number one: Liechtenstein, between Switzerland and Austria.",
+   "tts": "Number one: Liechtenstein, between Switzerland and Austria.",
+   "key": "Liechtenstein",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -15,
+      25
+     ],
+     [
+      90,
+      60
+     ]
+    ],
+    "bounds": [
+     [
+      5.5,
+      45.8
+     ],
+     [
+      16.5,
+      48.6
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "highlight": [
+     "Liechtenstein"
+    ],
+    "points": [
+     {
+      "name": "LI",
+      "label": "Liechtenstein",
+      "lon": 9.55,
+      "lat": 47.14,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "labels": [
+     {
+      "text": "SWITZERLAND",
+      "lon": 8.2,
+      "lat": 46.8
+     },
+     {
+      "text": "AUSTRIA",
+      "lon": 14,
+      "lat": 47.6
+     }
+    ],
+    "surface": "light",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "It's smaller than Washington, D.C.",
+   "tts": "It's smaller than Washington, D.C.",
+   "key": "smaller",
+   "escena": {
+    "type": "stat",
+    "value": 160,
+    "suffix": " km²",
+    "label": "all of Liechtenstein",
+    "ring": true,
+    "surface": "clay",
+    "transition": "mask"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Number two: Uzbekistan, in Central Asia.",
+   "tts": "Number two: Uzbekistan, in Central Asia.",
+   "key": "Uzbekistan",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      5.5,
+      45.8
+     ],
+     [
+      16.5,
+      48.6
+     ]
+    ],
+    "bounds": [
+     [
+      44,
+      30
+     ],
+     [
+      82,
+      50
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "highlight": [
+     "Uzbekistan"
+    ],
+    "surface": "dark",
+    "transition": "swipe"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Every one of its five neighbors is landlocked too.",
+   "tts": "Every one of its five neighbors is landlocked too.",
+   "key": "five neighbors",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      44,
+      30
+     ],
+     [
+      82,
+      50
+     ]
+    ],
+    "bounds": [
+     [
+      44,
+      30
+     ],
+     [
+      82,
+      50
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.5,
+    "highlight": [
+     "Uzbekistan",
+     "Kazakhstan",
+     "Kyrgyzstan",
+     "Tajikistan",
+     "Afghanistan",
+     "Turkmenistan"
+    ],
+    "surface": "blue",
+    "transition": "card"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "So from anywhere in Uzbekistan, the open ocean is two borders away.",
+   "tts": "So from anywhere in Uzbekistan, the open ocean is two borders away.",
+   "key": "two borders",
+   "escena": {
+    "type": "stat",
+    "value": 2,
+    "label": "borders to the ocean",
+    "ring": true,
+    "surface": "dark",
+    "transition": "zoom"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Did you guess both?",
+   "tts": "Did you guess both?",
+   "key": "both",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      44,
+      30
+     ],
+     [
+      82,
+      50
+     ]
+    ],
+    "bounds": [
+     [
+      -15,
+      25
+     ],
+     [
+      90,
+      60
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "highlight": [
+     "Liechtenstein",
+     "Uzbekistan"
+    ],
+    "surface": "clay",
+    "transition": "whip"
+   }
+  }
+ ]
+}

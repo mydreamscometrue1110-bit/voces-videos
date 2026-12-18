@@ -1,0 +1,275 @@
+{
+ "tema": "editorial",
+ "formato": "vertical",
+ "musica": {
+  "generar": true,
+  "bajo_voz_db": 17
+ },
+ "sonido": "pro",
+ "tope_caracteres": 480,
+ "pausa_s": 0.2,
+ "titulo": "The Whisky War",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Whisky_War",
+  "https://www.cbc.ca/news/politics/canada-denmark-reach-hans-island-deal-after-50-year-dispute-1.6487325",
+  "https://www.nationalgeographic.com/history/article/how-hans-island-sparked-whisky-war-between-canada-denmark"
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "For 50 years, two countries fought over this rock… with alcohol.",
+   "tts": "For 50 years, two countries fought over this rock… with alcohol.",
+   "key": "alcohol",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -170,
+      -50
+     ],
+     [
+      180,
+      78
+     ]
+    ],
+    "bounds": [
+     [
+      -80,
+      76
+     ],
+     [
+      -52,
+      83
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.4,
+    "points": [
+     {
+      "name": "H",
+      "label": "Hans Island",
+      "lon": -66.46,
+      "lat": 80.83,
+      "pos": "r",
+      "size": 30,
+      "at": 0.8
+     }
+    ],
+    "surface": "dark",
+    "transition": "cut"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "It's Hans Island, between Canada and Greenland.",
+   "tts": "It's Hans Island, between Canada and Greenland.",
+   "key": "Hans Island",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -80,
+      76
+     ],
+     [
+      -52,
+      83
+     ]
+    ],
+    "bounds": [
+     [
+      -80,
+      76
+     ],
+     [
+      -52,
+      83
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.5,
+    "highlight": [
+     "Canada",
+     "Greenland"
+    ],
+    "points": [
+     {
+      "name": "H",
+      "label": "Hans Island",
+      "lon": -66.46,
+      "lat": 80.83,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "light",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "And it's tiny: just 1.3 square kilometers.",
+   "tts": "And it's tiny: just 1.3 square kilometers.",
+   "key": "tiny",
+   "escena": {
+    "type": "stat",
+    "value": 1.3,
+    "decimals": 1,
+    "suffix": " km²",
+    "label": "the whole island",
+    "ring": true,
+    "surface": "blue",
+    "transition": "zoom"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "In 1984, Canadian soldiers left a flag and a bottle of whisky.",
+   "tts": "In 1984, Canadian soldiers left a flag and a bottle of whisky.",
+   "key": "whisky",
+   "escena": {
+    "type": "date",
+    "year": 1984,
+    "from": 1950,
+    "travel": 0.5,
+    "chip": "Canadian whisky",
+    "surface": "dark",
+    "transition": "mask"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Then Denmark swapped them for its own flag, schnapps, and a note:",
+   "tts": "Then Denmark swapped them for its own flag, schnapps, and a note:",
+   "key": "schnapps",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -80,
+      76
+     ],
+     [
+      -52,
+      83
+     ]
+    ],
+    "bounds": [
+     [
+      -80,
+      76
+     ],
+     [
+      -52,
+      83
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.5,
+    "highlight": [
+     "Greenland"
+    ],
+    "points": [
+     {
+      "name": "H",
+      "label": "Danish flag 🇩🇰",
+      "lon": -66.46,
+      "lat": 80.83,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "dark",
+    "transition": "swipe"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Welcome to the Danish island.",
+   "tts": "Welcome to the Danish island.",
+   "key": "Danish island"
+  },
+  {
+   "who": "D",
+   "texto": "This went on for decades.",
+   "tts": "This went on for decades.",
+   "key": "decades",
+   "escena": {
+    "type": "stat",
+    "value": 38,
+    "label": "years of swapping bottles",
+    "ring": true,
+    "surface": "clay",
+    "transition": "card"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "In 2022, they finally split the island in half.",
+   "tts": "In 2022, they finally split the island in half.",
+   "key": "in half",
+   "escena": {
+    "type": "date",
+    "year": 2022,
+    "from": 1984,
+    "travel": 0.5,
+    "chip": "Peace deal",
+    "surface": "light",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Now Canada and Denmark share a land border.",
+   "tts": "Now Canada and Denmark share a land border.",
+   "key": "land border",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -80,
+      76
+     ],
+     [
+      -52,
+      83
+     ]
+    ],
+    "bounds": [
+     [
+      -80,
+      76
+     ],
+     [
+      -52,
+      83
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.5,
+    "highlight": [
+     "Canada",
+     "Greenland"
+    ],
+    "points": [
+     {
+      "name": "H",
+      "label": "Canada | Denmark",
+      "lon": -66.46,
+      "lat": 80.83,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "dark",
+    "transition": "zoom"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "The friendliest war ever. Whisky or schnapps?",
+   "tts": "The friendliest war ever. Whisky or schnapps?",
+   "key": "friendliest"
+  }
+ ]
+}

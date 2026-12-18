@@ -1,0 +1,231 @@
+{
+ "tema": "editorial",
+ "formato": "vertical",
+ "musica": {
+  "generar": true,
+  "bajo_voz_db": 17
+ },
+ "sonido": "pro",
+ "tope_caracteres": 480,
+ "pausa_s": 0.2,
+ "titulo": "One Word Saved This Town",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Ll%C3%ADvia",
+  "https://www.cnn.com/travel/article/llivia-spain-france",
+  "https://www.xataka.com/magnet/hay-ciudad-que-se-quedo-espana-palabra-hoy-trozo-territorio-espanol-rodeado-francia"
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "One word in a treaty kept this town out of France.",
+   "tts": "One word in a treaty kept this town out of France.",
+   "key": "One word",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -12,
+      34
+     ],
+     [
+      20,
+      52
+     ]
+    ],
+    "bounds": [
+     [
+      -3.5,
+      40.5
+     ],
+     [
+      5,
+      44.5
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.4,
+    "highlight": [
+     "France"
+    ],
+    "points": [
+     {
+      "name": "L",
+      "label": "Llívia",
+      "lon": 1.98,
+      "lat": 42.46,
+      "pos": "r",
+      "size": 30,
+      "at": 0.8
+     }
+    ],
+    "surface": "dark",
+    "transition": "cut"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "It's Llívia: a Spanish town completely surrounded by France.",
+   "tts": "It's Llívia: a Spanish town completely surrounded by France.",
+   "key": "surrounded",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -3.5,
+      40.5
+     ],
+     [
+      5,
+      44.5
+     ]
+    ],
+    "bounds": [
+     [
+      -3.5,
+      40.5
+     ],
+     [
+      5,
+      44.5
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.5,
+    "highlight": [
+     "Spain",
+     "France"
+    ],
+    "points": [
+     {
+      "name": "L",
+      "label": "Llívia · Spain",
+      "lon": 1.98,
+      "lat": 42.46,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "light",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "In 1659, Spain handed France thirty-three villages in the Pyrenees.",
+   "tts": "In 1659, Spain handed France thirty-three villages in the Pyrenees.",
+   "key": "thirty-three villages",
+   "escena": {
+    "type": "date",
+    "year": 1659,
+    "from": 1600,
+    "travel": 0.5,
+    "chip": "Treaty of the Pyrenees",
+    "surface": "light",
+    "transition": "mask"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "But Llívia wasn't a village.",
+   "tts": "But Llívia wasn't a village.",
+   "key": "wasn't",
+   "escena": {
+    "type": "stat",
+    "value": 33,
+    "label": "villages given away",
+    "ring": true,
+    "surface": "dark",
+    "transition": "zoom"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "It was a town. So it stayed Spanish.",
+   "tts": "It was a town. So it stayed Spanish.",
+   "key": "town"
+  },
+  {
+   "who": "D",
+   "texto": "Today, about fifteen hundred people live there,",
+   "tts": "Today, about fifteen hundred people live there,",
+   "key": "fifteen hundred",
+   "escena": {
+    "type": "stat",
+    "value": 1500,
+    "prefix": "≈ ",
+    "label": "residents",
+    "ring": true,
+    "surface": "blue",
+    "transition": "swipe"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "cut off from Spain by a strip of France just 1.6 kilometers wide.",
+   "tts": "cut off from Spain by a strip of France just 1.6 kilometers wide.",
+   "key": "1.6 kilometers",
+   "escena": {
+    "type": "stat",
+    "value": 1.6,
+    "decimals": 1,
+    "suffix": " km",
+    "label": "of France in the way",
+    "ring": true,
+    "surface": "clay",
+    "transition": "card"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "All because of one word.",
+   "tts": "All because of one word.",
+   "key": "one word",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -3.5,
+      40.5
+     ],
+     [
+      5,
+      44.5
+     ]
+    ],
+    "bounds": [
+     [
+      -3.5,
+      40.5
+     ],
+     [
+      5,
+      44.5
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.5,
+    "highlight": [
+     "France"
+    ],
+    "points": [
+     {
+      "name": "L",
+      "label": "Llívia",
+      "lon": 1.98,
+      "lat": 42.46,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "dark",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "What's the strangest border you know?",
+   "tts": "What's the strangest border you know?",
+   "key": "strangest"
+  }
+ ]
+}

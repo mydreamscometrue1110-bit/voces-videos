@@ -1,0 +1,291 @@
+{
+ "tema": "editorial",
+ "formato": "vertical",
+ "musica": {
+  "generar": true,
+  "bajo_voz_db": 17
+ },
+ "sonido": "pro",
+ "tope_caracteres": 480,
+ "pausa_s": 0.2,
+ "titulo": "WW2 Never Ended Here",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Kuril_Islands_dispute",
+  "https://en.wikipedia.org/wiki/Soviet%E2%80%93Japanese_Joint_Declaration_of_1956",
+  "https://en.wikipedia.org/wiki/Invasion_of_the_Kuril_Islands"
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "World War Two ended 81 years ago. Japan and Russia still haven't signed peace.",
+   "tts": "World War Two ended 81 years ago. Japan and Russia still haven't signed peace.",
+   "key": "haven't signed",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -170,
+      -50
+     ],
+     [
+      180,
+      78
+     ]
+    ],
+    "bounds": [
+     [
+      120,
+      25
+     ],
+     [
+      170,
+      62
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.4,
+    "highlight": [
+     "Japan",
+     "Russia"
+    ],
+    "surface": "dark",
+    "transition": "cut"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "The reason is these four islands.",
+   "tts": "The reason is these four islands.",
+   "key": "four islands",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      120,
+      25
+     ],
+     [
+      170,
+      62
+     ]
+    ],
+    "bounds": [
+     [
+      138,
+      40
+     ],
+     [
+      152,
+      48.5
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "highlight": [
+     "Japan"
+    ],
+    "points": [
+     {
+      "name": "K",
+      "label": "4 disputed islands",
+      "lon": 147.0,
+      "lat": 44.4,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "light",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "In August 1945, in the last days of the war, Soviet troops took them.",
+   "tts": "In August 1945, in the last days of the war, Soviet troops took them.",
+   "key": "Soviet troops",
+   "escena": {
+    "type": "date",
+    "year": 1945,
+    "from": 1900,
+    "travel": 0.5,
+    "chip": "August 1945",
+    "surface": "clay",
+    "transition": "mask"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Japan calls them the Northern Territories.",
+   "tts": "Japan calls them the Northern Territories.",
+   "key": "Northern Territories",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      138,
+      40
+     ],
+     [
+      152,
+      48.5
+     ]
+    ],
+    "bounds": [
+     [
+      138,
+      40
+     ],
+     [
+      152,
+      48.5
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.5,
+    "highlight": [
+     "Japan"
+    ],
+    "points": [
+     {
+      "name": "I",
+      "label": "Northern Territories",
+      "lon": 147.9,
+      "lat": 45.0,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "dark",
+    "transition": "swipe"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Russia calls them the Southern Kurils.",
+   "tts": "Russia calls them the Southern Kurils.",
+   "key": "Southern Kurils",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      138,
+      40
+     ],
+     [
+      152,
+      48.5
+     ]
+    ],
+    "bounds": [
+     [
+      138,
+      40
+     ],
+     [
+      152,
+      48.5
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.5,
+    "highlight": [
+     "Russia"
+    ],
+    "points": [
+     {
+      "name": "I",
+      "label": "Southern Kurils",
+      "lon": 147.9,
+      "lat": 45.0,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "light",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "In 1956, the two countries ended the state of war,",
+   "tts": "In 1956, the two countries ended the state of war,",
+   "key": "ended",
+   "escena": {
+    "type": "date",
+    "year": 1956,
+    "from": 1945,
+    "travel": 0.5,
+    "chip": "Joint Declaration",
+    "surface": "light",
+    "transition": "card"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "but they never signed a peace treaty.",
+   "tts": "but they never signed a peace treaty.",
+   "key": "never",
+   "escena": {
+    "type": "stat",
+    "value": 0,
+    "label": "peace treaties signed",
+    "ring": true,
+    "surface": "dark",
+    "transition": "zoom"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Russia won't give the islands back. Japan won't sign without them.",
+   "tts": "Russia won't give the islands back. Japan won't sign without them.",
+   "key": "won't",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      138,
+      40
+     ],
+     [
+      152,
+      48.5
+     ]
+    ],
+    "bounds": [
+     [
+      138,
+      40
+     ],
+     [
+      152,
+      48.5
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.5,
+    "highlight": [
+     "Japan",
+     "Russia"
+    ],
+    "points": [
+     {
+      "name": "K",
+      "label": "4 disputed islands",
+      "lon": 147.0,
+      "lat": 44.4,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "clay",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Who should get them?",
+   "tts": "Who should get them?",
+   "key": "Who"
+  }
+ ]
+}
