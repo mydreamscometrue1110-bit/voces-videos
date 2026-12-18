@@ -1,0 +1,282 @@
+{
+ "tema": "editorial",
+ "formato": "vertical",
+ "musica": {
+  "generar": true,
+  "bajo_voz_db": 17
+ },
+ "sonido": "pro",
+ "tope_caracteres": 480,
+ "pausa_s": 0.2,
+ "titulo": "You Can Walk Across This Country in 20 Minutes",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Vatican_City",
+  "https://en.wikipedia.org/wiki/Lateran_Treaty",
+  "https://www.britannica.com/place/Vatican-City"
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "You can walk across this entire country in 20 minutes.",
+   "tts": "You can walk across this entire country in twenty minutes.",
+   "key": "20 minutes",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -12,
+      34
+     ],
+     [
+      30,
+      60
+     ]
+    ],
+    "bounds": [
+     [
+      9.5,
+      39.6
+     ],
+     [
+      15.5,
+      44.4
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.5,
+    "points": [
+     {
+      "name": "VA",
+      "label": "Vatican City",
+      "lon": 12.4534,
+      "lat": 41.9029,
+      "pos": "r",
+      "size": 30,
+      "at": 0.8
+     }
+    ],
+    "surface": "dark",
+    "transition": "cut",
+    "highlight": [
+     "Italy"
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "It's the Vatican. The smallest country in the world.",
+   "tts": "It's the Vatican. The smallest country in the world.",
+   "key": "smallest",
+   "escena": {
+    "type": "stat",
+    "value": 0.49,
+    "decimals": 2,
+    "suffix": " km²",
+    "label": "the whole country",
+    "ring": true,
+    "surface": "blue",
+    "transition": "zoom",
+    "prefix": "0"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "It sits inside the city of Rome.",
+   "tts": "It sits inside the city of Rome.",
+   "key": "Rome",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      9.5,
+      39.6
+     ],
+     [
+      15.5,
+      44.4
+     ]
+    ],
+    "bounds": [
+     [
+      6,
+      36
+     ],
+     [
+      19,
+      47.5
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "highlight": [
+     "Italy"
+    ],
+    "points": [
+     {
+      "name": "VA",
+      "label": "Vatican City",
+      "lon": 12.4534,
+      "lat": 41.9029,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "light",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Fewer than a thousand people live there.",
+   "tts": "Fewer than a thousand people live there.",
+   "key": "thousand",
+   "escena": {
+    "type": "stat",
+    "value": 1000,
+    "prefix": "< ",
+    "label": "residents",
+    "ring": true,
+    "surface": "clay",
+    "transition": "mask"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "But it has its own passports, stamps, and Swiss Guard.",
+   "tts": "But it has its own passports, stamps, and Swiss Guard.",
+   "key": "Swiss Guard"
+  },
+  {
+   "who": "D",
+   "texto": "Why does it exist?",
+   "tts": "Why does it exist?",
+   "key": "exist",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      6,
+      36
+     ],
+     [
+      19,
+      47.5
+     ]
+    ],
+    "bounds": [
+     [
+      6,
+      36
+     ],
+     [
+      19,
+      47.5
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.6,
+    "highlight": [
+     "Italy"
+    ],
+    "surface": "dark",
+    "transition": "swipe"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "For centuries, popes ruled a big chunk of Italy.",
+   "tts": "For centuries, popes ruled a big chunk of Italy.",
+   "key": "big chunk"
+  },
+  {
+   "who": "D",
+   "texto": "In 1870, Italy took it all.",
+   "tts": "In 1870, Italy took it all.",
+   "key": "took it all",
+   "escena": {
+    "type": "date",
+    "year": 1870,
+    "from": 1800,
+    "travel": 0.5,
+    "chip": "Rome falls to Italy",
+    "surface": "clay",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "For 59 years, the pope refused to leave the Vatican.",
+   "tts": "For fifty-nine years, the pope refused to leave the Vatican.",
+   "key": "refused",
+   "escena": {
+    "type": "stat",
+    "value": 59,
+    "label": "years in protest",
+    "ring": true,
+    "surface": "light",
+    "transition": "card"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "In 1929, a treaty made it a country.",
+   "tts": "In 1929, a treaty made it a country.",
+   "key": "country",
+   "escena": {
+    "type": "date",
+    "year": 1929,
+    "from": 1870,
+    "travel": 0.5,
+    "chip": "Lateran Treaty",
+    "surface": "blue",
+    "transition": "zoom"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Could you live in a country this small?",
+   "tts": "Could you live in a country this small?",
+   "key": "this small",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      6,
+      36
+     ],
+     [
+      19,
+      47.5
+     ]
+    ],
+    "bounds": [
+     [
+      9.5,
+      39.6
+     ],
+     [
+      15.5,
+      44.4
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "points": [
+     {
+      "name": "VA",
+      "label": "Vatican City",
+      "lon": 12.4534,
+      "lat": 41.9029,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "dark",
+    "transition": "whip",
+    "highlight": [
+     "Italy"
+    ]
+   }
+  }
+ ]
+}

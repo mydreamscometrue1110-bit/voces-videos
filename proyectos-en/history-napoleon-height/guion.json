@@ -1,0 +1,227 @@
+{
+ "tema": "editorial",
+ "formato": "vertical",
+ "musica": {
+  "generar": true,
+  "bajo_voz_db": 17
+ },
+ "sonido": "pro",
+ "tope_caracteres": 480,
+ "pausa_s": 0.2,
+ "titulo": "Napoleon Wasn't Short",
+ "fuentes": [
+  "https://www.history.com/articles/napoleon-complex-short",
+  "https://www.nationalgeographic.com/history/article/napoleon-complex-height-discrimination-men-history",
+  "https://publicdomainreview.org/essay/little-boney/"
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "Napoleon wasn't short. You've been lied to for 200 years.",
+   "tts": "Napoleon wasn't short. You've been lied to for two hundred years.",
+   "key": "lied",
+   "escena": {
+    "type": "stat",
+    "value": 169,
+    "suffix": " cm",
+    "label": "Napoleon's real height",
+    "ring": true,
+    "surface": "dark",
+    "transition": "cut"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "His height was recorded as five foot two.",
+   "tts": "His height was recorded as five foot two.",
+   "key": "five foot two",
+   "escena": {
+    "type": "stat",
+    "value": 157,
+    "suffix": " cm",
+    "label": "what people believe",
+    "ring": true,
+    "surface": "clay",
+    "transition": "zoom"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "But those were French inches.",
+   "tts": "But those were French inches.",
+   "key": "French inches",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -30,
+      20
+     ],
+     [
+      60,
+      70
+     ]
+    ],
+    "bounds": [
+     [
+      -12,
+      36
+     ],
+     [
+      20,
+      58
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "highlight": [
+     "France"
+    ],
+    "surface": "blue",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "A French inch was longer than an English one.",
+   "tts": "A French inch was longer than an English one.",
+   "key": "longer",
+   "escena": {
+    "type": "stat",
+    "value": 2.71,
+    "decimals": 2,
+    "suffix": " cm",
+    "label": "one French inch",
+    "ring": true,
+    "surface": "light",
+    "transition": "mask"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Convert it, and he's about five foot seven.",
+   "tts": "Convert it, and he's about five foot seven.",
+   "key": "five foot seven",
+   "escena": {
+    "type": "stat",
+    "value": 169,
+    "suffix": " cm",
+    "label": "≈ 5 ft 7 in",
+    "ring": true,
+    "surface": "dark",
+    "transition": "card"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Average, for a Frenchman of his time.",
+   "tts": "Average, for a Frenchman of his time.",
+   "key": "Average"
+  },
+  {
+   "who": "D",
+   "texto": "So who made him tiny?",
+   "tts": "So who made him tiny?",
+   "key": "tiny",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -12,
+      36
+     ],
+     [
+      20,
+      58
+     ]
+    ],
+    "bounds": [
+     [
+      -12,
+      36
+     ],
+     [
+      20,
+      58
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.6,
+    "highlight": [
+     "United Kingdom"
+    ],
+    "surface": "clay",
+    "transition": "swipe"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "British cartoonists.",
+   "tts": "British cartoonists.",
+   "key": "British"
+  },
+  {
+   "who": "D",
+   "texto": "In 1803, James Gillray drew him as Little Boney…",
+   "tts": "In eighteen-oh-three, James Gillray drew him as Little Boney…",
+   "key": "Little Boney",
+   "escena": {
+    "type": "date",
+    "year": 1803,
+    "from": 1780,
+    "travel": 0.5,
+    "chip": "“Little Boney”",
+    "surface": "blue",
+    "transition": "zoom"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "a tiny man throwing tantrums.",
+   "tts": "a tiny man throwing tantrums.",
+   "key": "tantrums"
+  },
+  {
+   "who": "D",
+   "texto": "The joke outlived the empire.",
+   "tts": "The joke outlived the empire.",
+   "key": "outlived",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -12,
+      36
+     ],
+     [
+      20,
+      58
+     ]
+    ],
+    "bounds": [
+     [
+      -30,
+      20
+     ],
+     [
+      60,
+      70
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "highlight": [
+     "France"
+    ],
+    "surface": "dark",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "What else did they lie about?",
+   "tts": "What else did they lie about?",
+   "key": "lie"
+  }
+ ]
+}

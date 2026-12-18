@@ -1,0 +1,538 @@
+{
+ "tema": "editorial",
+ "formato": "vertical",
+ "musica": {
+  "generar": true,
+  "bajo_voz_db": 17
+ },
+ "sonido": "pro",
+ "tope_caracteres": 480,
+ "pausa_s": 0.2,
+ "titulo": "Nobody Wants This Land",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Bir_Tawil",
+  "https://en.wikipedia.org/wiki/Halaib_Triangle",
+  "https://www.thecollector.com/bir-tawil-unclaimed-land/"
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "No country on Earth wants this land.",
+   "tts": "No country on Earth wants this land.",
+   "key": "wants",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -20,
+      -36
+     ],
+     [
+      55,
+      38
+     ]
+    ],
+    "bounds": [
+     [
+      31,
+      19.5
+     ],
+     [
+      37.5,
+      24.5
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.4,
+    "areas": [
+     {
+      "coords": [
+       [
+        33.18,
+        22.0
+       ],
+       [
+        34.08,
+        22.0
+       ],
+       [
+        34.15,
+        21.8
+       ],
+       [
+        33.9,
+        21.6
+       ],
+       [
+        33.55,
+        21.73
+       ],
+       [
+        33.18,
+        21.73
+       ]
+      ],
+      "at": 0.6,
+      "label": "Bir Tawil"
+     }
+    ],
+    "surface": "dark",
+    "transition": "cut"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "It's free. And it's bigger than New York City.",
+   "tts": "It's free. And it's bigger than New York City.",
+   "key": "free",
+   "escena": {
+    "type": "stat",
+    "value": 2060,
+    "suffix": " km²",
+    "label": "nobody's land",
+    "ring": true,
+    "surface": "blue",
+    "transition": "zoom",
+    "vscale": 0.85
+   }
+  },
+  {
+   "who": "D",
+   "texto": "It's called Bir Tawil, between Egypt and Sudan.",
+   "tts": "It's called Bir Tawil, between Egypt and Sudan.",
+   "key": "Bir Tawil",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      31,
+      19.5
+     ],
+     [
+      37.5,
+      24.5
+     ]
+    ],
+    "bounds": [
+     [
+      22,
+      8
+     ],
+     [
+      40,
+      32
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "highlight": [
+     "Egypt",
+     "Sudan"
+    ],
+    "points": [
+     {
+      "name": "BT",
+      "label": "Bir Tawil",
+      "lon": 33.6,
+      "lat": 21.85,
+      "pos": "l",
+      "size": 30
+     }
+    ],
+    "surface": "clay",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "In 1899, Britain drew a straight border.",
+   "tts": "In 1899, Britain drew a straight border.",
+   "key": "straight border",
+   "escena": {
+    "type": "date",
+    "year": 1899,
+    "from": 1850,
+    "travel": 0.5,
+    "chip": "22nd parallel",
+    "surface": "light",
+    "transition": "mask"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "In 1902, it drew a second one.",
+   "tts": "In 1902, it drew a second one.",
+   "key": "second",
+   "escena": {
+    "type": "date",
+    "year": 1902,
+    "from": 1899,
+    "travel": 0.35,
+    "chip": "Administrative line",
+    "surface": "dark",
+    "transition": "swipe"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Two lines. Two pieces of land.",
+   "tts": "Two lines. Two pieces of land.",
+   "key": "Two",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      22,
+      8
+     ],
+     [
+      40,
+      32
+     ]
+    ],
+    "bounds": [
+     [
+      31,
+      19.5
+     ],
+     [
+      37.5,
+      24.5
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "areas": [
+     {
+      "coords": [
+       [
+        33.18,
+        22.0
+       ],
+       [
+        34.08,
+        22.0
+       ],
+       [
+        34.15,
+        21.8
+       ],
+       [
+        33.9,
+        21.6
+       ],
+       [
+        33.55,
+        21.73
+       ],
+       [
+        33.18,
+        21.73
+       ]
+      ],
+      "at": 0.2,
+      "label": "Bir Tawil"
+     },
+     {
+      "coords": [
+       [
+        34.08,
+        22.0
+       ],
+       [
+        36.9,
+        22.0
+       ],
+       [
+        36.4,
+        22.6
+       ],
+       [
+        35.6,
+        23.1
+       ],
+       [
+        35.2,
+        23.15
+       ],
+       [
+        34.95,
+        22.6
+       ],
+       [
+        34.3,
+        22.2
+       ]
+      ],
+      "at": 0.5,
+      "label": "Halaib"
+     }
+    ],
+    "surface": "blue",
+    "transition": "zoom"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Next door is the Halaib Triangle: coast, towns, and water.",
+   "tts": "Next door is the Halaib Triangle: coast, towns, and water.",
+   "key": "Halaib",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      31,
+      19.5
+     ],
+     [
+      37.5,
+      24.5
+     ]
+    ],
+    "bounds": [
+     [
+      31,
+      19.5
+     ],
+     [
+      37.5,
+      24.5
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.5,
+    "areas": [
+     {
+      "coords": [
+       [
+        34.08,
+        22.0
+       ],
+       [
+        36.9,
+        22.0
+       ],
+       [
+        36.4,
+        22.6
+       ],
+       [
+        35.6,
+        23.1
+       ],
+       [
+        35.2,
+        23.15
+       ],
+       [
+        34.95,
+        22.6
+       ],
+       [
+        34.3,
+        22.2
+       ]
+      ],
+      "at": 0.1,
+      "label": "Halaib · on the Red Sea"
+     }
+    ],
+    "surface": "light",
+    "transition": "card"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Both countries want it.",
+   "tts": "Both countries want it.",
+   "key": "Both"
+  },
+  {
+   "who": "D",
+   "texto": "But claiming Bir Tawil means giving up Halaib.",
+   "tts": "But claiming Bir Tawil means giving up Halaib.",
+   "key": "giving up",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      31,
+      19.5
+     ],
+     [
+      37.5,
+      24.5
+     ]
+    ],
+    "bounds": [
+     [
+      31,
+      19.5
+     ],
+     [
+      37.5,
+      24.5
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.5,
+    "areas": [
+     {
+      "coords": [
+       [
+        33.18,
+        22.0
+       ],
+       [
+        34.08,
+        22.0
+       ],
+       [
+        34.15,
+        21.8
+       ],
+       [
+        33.9,
+        21.6
+       ],
+       [
+        33.55,
+        21.73
+       ],
+       [
+        33.18,
+        21.73
+       ]
+      ],
+      "at": 0.0,
+      "label": "Take this…"
+     },
+     {
+      "coords": [
+       [
+        34.08,
+        22.0
+       ],
+       [
+        36.9,
+        22.0
+       ],
+       [
+        36.4,
+        22.6
+       ],
+       [
+        35.6,
+        23.1
+       ],
+       [
+        35.2,
+        23.15
+       ],
+       [
+        34.95,
+        22.6
+       ],
+       [
+        34.3,
+        22.2
+       ]
+      ],
+      "at": 0.6,
+      "label": "…lose this"
+     }
+    ],
+    "surface": "clay",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "So nobody does.",
+   "tts": "So nobody does.",
+   "key": "nobody",
+   "escena": {
+    "type": "stat",
+    "value": 0,
+    "label": "countries claim it",
+    "ring": true,
+    "surface": "dark",
+    "transition": "mask"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Would you claim it?",
+   "tts": "Would you claim it?",
+   "key": "claim",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      31,
+      19.5
+     ],
+     [
+      37.5,
+      24.5
+     ]
+    ],
+    "bounds": [
+     [
+      -20,
+      -36
+     ],
+     [
+      55,
+      38
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "areas": [
+     {
+      "coords": [
+       [
+        33.18,
+        22.0
+       ],
+       [
+        34.08,
+        22.0
+       ],
+       [
+        34.15,
+        21.8
+       ],
+       [
+        33.9,
+        21.6
+       ],
+       [
+        33.55,
+        21.73
+       ],
+       [
+        33.18,
+        21.73
+       ]
+      ],
+      "at": 0.0
+     }
+    ],
+    "points": [
+     {
+      "name": "BT",
+      "label": "Bir Tawil",
+      "lon": 33.6,
+      "lat": 21.85,
+      "pos": "l",
+      "size": 30
+     }
+    ],
+    "surface": "blue",
+    "transition": "zoom"
+   }
+  }
+ ]
+}

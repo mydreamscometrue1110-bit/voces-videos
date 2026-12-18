@@ -1,0 +1,360 @@
+{
+ "tema": "editorial",
+ "formato": "vertical",
+ "musica": {
+  "generar": true,
+  "bajo_voz_db": 17
+ },
+ "sonido": "pro",
+ "tope_caracteres": 480,
+ "pausa_s": 0.2,
+ "titulo": "This Library Is in Two Countries",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Haskell_Free_Library_and_Opera_House",
+  "https://www.thecanadianencyclopedia.ca/en/article/haskell-opera-houseopera-haskell-emc",
+  "https://www.atlasobscura.com/places/haskell-free-library-and-opera-house",
+  "https://www.aljazeera.com/news/2022/12/26/inside-the-library-where-you-can-read-in-two-countries-at-once"
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "In this library, you can read a book in two countries at once.",
+   "tts": "In this library, you can read a book in two countries at once.",
+   "key": "two countries",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -130,
+      25
+     ],
+     [
+      -55,
+      60
+     ]
+    ],
+    "bounds": [
+     [
+      -75.5,
+      43.2
+     ],
+     [
+      -68.7,
+      46.8
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.4,
+    "points": [
+     {
+      "name": "HL",
+      "label": "Haskell Library",
+      "lon": -72.0974,
+      "lat": 45.0058,
+      "pos": "r",
+      "size": 30,
+      "at": 0.7
+     }
+    ],
+    "surface": "dark",
+    "transition": "cut",
+    "highlight": [
+     "Canada"
+    ],
+    "labels": [
+     {
+      "text": "CANADA",
+      "lon": -72.1,
+      "lat": 46.2
+     },
+     {
+      "text": "USA",
+      "lon": -72.1,
+      "lat": 44.0
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "A black line on the floor is the border.",
+   "tts": "A black line on the floor is the border.",
+   "key": "border",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -75.5,
+      43.2
+     ],
+     [
+      -68.7,
+      46.8
+     ]
+    ],
+    "bounds": [
+     [
+      -72.6,
+      44.6
+     ],
+     [
+      -71.6,
+      45.4
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.8,
+    "highlight": [
+     "Canada"
+    ],
+    "points": [
+     {
+      "name": "HL",
+      "label": "Haskell Library",
+      "lon": -72.0974,
+      "lat": 45.0058,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "labels": [
+     {
+      "text": "CANADA",
+      "lon": -72.1,
+      "lat": 45.2
+     },
+     {
+      "text": "USA",
+      "lon": -72.1,
+      "lat": 44.8
+     }
+    ],
+    "surface": "light",
+    "transition": "zoom"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "The front door is in Vermont, USA.",
+   "tts": "The front door is in Vermont, USA.",
+   "key": "Vermont",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -72.6,
+      44.6
+     ],
+     [
+      -71.6,
+      45.4
+     ]
+    ],
+    "bounds": [
+     [
+      -72.6,
+      44.6
+     ],
+     [
+      -71.6,
+      45.4
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.5,
+    "highlight": [
+     "United States of America"
+    ],
+    "points": [
+     {
+      "name": "HL",
+      "label": "Door · USA",
+      "lon": -72.0974,
+      "lat": 45.0058,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "blue",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "The books are in Quebec, Canada.",
+   "tts": "The books are in Quebec, Canada.",
+   "key": "Quebec",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -72.6,
+      44.6
+     ],
+     [
+      -71.6,
+      45.4
+     ]
+    ],
+    "bounds": [
+     [
+      -72.6,
+      44.6
+     ],
+     [
+      -71.6,
+      45.4
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.5,
+    "highlight": [
+     "Canada"
+    ],
+    "points": [
+     {
+      "name": "HL",
+      "label": "Books · Canada",
+      "lon": -72.0974,
+      "lat": 45.0058,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "clay",
+    "transition": "mask"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "It opened in 1904…",
+   "tts": "It opened in nineteen-oh-four…",
+   "cap": false,
+   "escena": {
+    "type": "date",
+    "year": 1904,
+    "from": 1850,
+    "travel": 0.5,
+    "chip": "Haskell Free Library",
+    "surface": "dark",
+    "transition": "card"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "built right on the line on purpose, so both towns could share it.",
+   "tts": "built right on the line on purpose, so both towns could share it.",
+   "key": "on purpose"
+  },
+  {
+   "who": "D",
+   "texto": "Upstairs there's an opera house.",
+   "tts": "Upstairs there's an opera house.",
+   "key": "opera house",
+   "escena": {
+    "type": "stat",
+    "value": 2,
+    "label": "countries, one theater",
+    "ring": true,
+    "surface": "light",
+    "transition": "swipe"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "The stage is in Canada. Half the seats are in the USA.",
+   "tts": "The stage is in Canada. Half the seats are in the USA.",
+   "key": "Half the seats"
+  },
+  {
+   "who": "D",
+   "texto": "So the audience watches a show in another country.",
+   "tts": "So the audience watches a show in another country.",
+   "key": "another country",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -72.6,
+      44.6
+     ],
+     [
+      -71.6,
+      45.4
+     ]
+    ],
+    "bounds": [
+     [
+      -80,
+      40
+     ],
+     [
+      -66,
+      50
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "highlight": [
+     "Canada",
+     "United States of America"
+    ],
+    "points": [
+     {
+      "name": "HL",
+      "label": "Haskell Library",
+      "lon": -72.0974,
+      "lat": 45.0058,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "blue",
+    "transition": "zoom"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Which side would you sit on?",
+   "tts": "Which side would you sit on?",
+   "key": "Which side",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -80,
+      40
+     ],
+     [
+      -66,
+      50
+     ]
+    ],
+    "bounds": [
+     [
+      -72.6,
+      44.6
+     ],
+     [
+      -71.6,
+      45.4
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "points": [
+     {
+      "name": "HL",
+      "label": "Haskell Library",
+      "lon": -72.0974,
+      "lat": 45.0058,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "dark",
+    "transition": "whip"
+   }
+  }
+ ]
+}
