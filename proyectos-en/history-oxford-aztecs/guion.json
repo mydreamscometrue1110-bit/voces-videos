@@ -1,0 +1,244 @@
+{
+ "tema": "editorial",
+ "formato": "vertical",
+ "musica": {
+  "generar": true,
+  "bajo_voz_db": 17
+ },
+ "sonido": "pro",
+ "tope_caracteres": 480,
+ "pausa_s": 0.2,
+ "titulo": "Oxford Is Older Than the Aztecs",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/University_of_Oxford",
+  "https://en.wikipedia.org/wiki/Tenochtitlan",
+  "https://www.ox.ac.uk/about/organisation/history"
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "Oxford University is older than the Aztec Empire.",
+   "tts": "Oxford University is older than the Aztec Empire.",
+   "key": "older",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -170,
+      -50
+     ],
+     [
+      180,
+      78
+     ]
+    ],
+    "bounds": [
+     [
+      -8,
+      49.5
+     ],
+     [
+      3,
+      56
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.3,
+    "highlight": [
+     "United Kingdom"
+    ],
+    "points": [
+     {
+      "name": "O",
+      "label": "Oxford",
+      "lon": -1.26,
+      "lat": 51.75,
+      "pos": "r",
+      "size": 30,
+      "at": 0.8
+     }
+    ],
+    "surface": "dark",
+    "transition": "cut"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Teaching at Oxford began around 1096.",
+   "tts": "Teaching at Oxford began around 1096.",
+   "key": "1096",
+   "escena": {
+    "type": "date",
+    "year": 1096,
+    "from": 1000,
+    "travel": 0.5,
+    "chip": "Oxford",
+    "surface": "light",
+    "transition": "zoom"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "The Aztecs founded their capital, Tenochtitlan, in 1325.",
+   "tts": "The Aztecs founded their capital, Tenochtitlan, in 1325.",
+   "key": "1325",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -170,
+      -50
+     ],
+     [
+      180,
+      78
+     ]
+    ],
+    "bounds": [
+     [
+      -106,
+      15
+     ],
+     [
+      -90,
+      24
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "highlight": [
+     "Mexico"
+    ],
+    "points": [
+     {
+      "name": "T",
+      "label": "Tenochtitlan",
+      "lon": -99.13,
+      "lat": 19.43,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "clay",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "That's more than two centuries later.",
+   "tts": "That's more than two centuries later.",
+   "key": "two centuries",
+   "escena": {
+    "type": "stat",
+    "value": 229,
+    "label": "years apart",
+    "ring": true,
+    "surface": "dark",
+    "transition": "mask"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "By then, Oxford students had been studying there for generations.",
+   "tts": "By then, Oxford students had been studying there for generations.",
+   "key": "generations",
+   "escena": {
+    "type": "date",
+    "year": 1325,
+    "from": 1096,
+    "travel": 0.6,
+    "chip": "Tenochtitlan founded",
+    "surface": "blue",
+    "transition": "swipe"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Today the Aztec Empire is gone.",
+   "tts": "Today the Aztec Empire is gone.",
+   "key": "gone",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -106,
+      15
+     ],
+     [
+      -90,
+      24
+     ]
+    ],
+    "bounds": [
+     [
+      -106,
+      15
+     ],
+     [
+      -90,
+      24
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.5,
+    "highlight": [
+     "Mexico"
+    ],
+    "surface": "dark",
+    "transition": "card"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "And Oxford is still teaching.",
+   "tts": "And Oxford is still teaching.",
+   "key": "still teaching",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -106,
+      15
+     ],
+     [
+      -90,
+      24
+     ]
+    ],
+    "bounds": [
+     [
+      -8,
+      49.5
+     ],
+     [
+      3,
+      56
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "highlight": [
+     "United Kingdom"
+    ],
+    "points": [
+     {
+      "name": "O",
+      "label": "Oxford",
+      "lon": -1.26,
+      "lat": 51.75,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "light",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "What's the oldest place you've ever visited?",
+   "tts": "What's the oldest place you've ever visited?",
+   "key": "oldest place"
+  }
+ ]
+}

@@ -1,0 +1,272 @@
+{
+ "tema": "editorial",
+ "formato": "vertical",
+ "musica": {
+  "generar": true,
+  "bajo_voz_db": 17
+ },
+ "sonido": "pro",
+ "tope_caracteres": 480,
+ "pausa_s": 0.2,
+ "titulo": "The Loneliest Place on Earth",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Pole_of_inaccessibility#Oceanic_pole_of_inaccessibility",
+  "https://oceanservice.noaa.gov/facts/nemo.html",
+  "https://en.wikipedia.org/wiki/Spacecraft_cemetery"
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "At this spot in the ocean, the closest humans are in space.",
+   "tts": "At this spot in the ocean, the closest humans are in space.",
+   "key": "in space",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -170,
+      -50
+     ],
+     [
+      180,
+      78
+     ]
+    ],
+    "bounds": [
+     [
+      -160,
+      -62
+     ],
+     [
+      -90,
+      -20
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.4,
+    "points": [
+     {
+      "name": "N",
+      "label": "Point Nemo",
+      "lon": -123.39,
+      "lat": -48.88,
+      "pos": "r",
+      "size": 30,
+      "at": 0.8
+     }
+    ],
+    "surface": "dark",
+    "transition": "cut",
+    "labels": [
+     {
+      "text": "PACIFIC OCEAN",
+      "lon": -112,
+      "lat": -38
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "It's called Point Nemo.",
+   "tts": "It's called Point Nemo.",
+   "key": "Point Nemo",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -160,
+      -62
+     ],
+     [
+      -90,
+      -20
+     ]
+    ],
+    "bounds": [
+     [
+      -160,
+      -62
+     ],
+     [
+      -90,
+      -20
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.5,
+    "points": [
+     {
+      "name": "N",
+      "label": "Point Nemo",
+      "lon": -123.39,
+      "lat": -48.88,
+      "pos": "r",
+      "size": 30
+     },
+     {
+      "name": "D",
+      "label": "Nearest land",
+      "lon": -124.79,
+      "lat": -24.68,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "blue",
+    "transition": "whip",
+    "labels": [
+     {
+      "text": "PACIFIC OCEAN",
+      "lon": -112,
+      "lat": -38
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "It's the farthest point from land on Earth.",
+   "tts": "It's the farthest point from land on Earth.",
+   "key": "farthest",
+   "escena": {
+    "type": "stat",
+    "value": 2688,
+    "suffix": " km",
+    "label": "to the nearest land",
+    "ring": true,
+    "surface": "dark",
+    "transition": "zoom"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "The nearest land is about 2,700 kilometers away.",
+   "tts": "The nearest land is about 2,700 kilometers away.",
+   "key": "2,700 kilometers"
+  },
+  {
+   "who": "D",
+   "texto": "But the space station flies just 400 kilometers overhead.",
+   "tts": "But the space station flies just 400 kilometers overhead.",
+   "key": "400 kilometers",
+   "escena": {
+    "type": "stat",
+    "value": 400,
+    "suffix": " km",
+    "label": "space station altitude",
+    "ring": true,
+    "surface": "clay",
+    "transition": "mask"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "It's so remote that space agencies crash old spacecraft here.",
+   "tts": "It's so remote that space agencies crash old spacecraft here.",
+   "key": "crash",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -160,
+      -62
+     ],
+     [
+      -90,
+      -20
+     ]
+    ],
+    "bounds": [
+     [
+      -160,
+      -62
+     ],
+     [
+      -90,
+      -20
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.5,
+    "points": [
+     {
+      "name": "N",
+      "label": "Spacecraft cemetery",
+      "lon": -123.39,
+      "lat": -48.88,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "dark",
+    "transition": "swipe",
+    "labels": [
+     {
+      "text": "PACIFIC OCEAN",
+      "lon": -112,
+      "lat": -38
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Hundreds of them lie on the seafloor.",
+   "tts": "Hundreds of them lie on the seafloor.",
+   "key": "Hundreds",
+   "escena": {
+    "type": "stat",
+    "value": 260,
+    "prefix": "> ",
+    "label": "spacecraft sunk here",
+    "ring": true,
+    "surface": "blue",
+    "transition": "card"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Would you sail there?",
+   "tts": "Would you sail there?",
+   "key": "sail there",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -160,
+      -62
+     ],
+     [
+      -90,
+      -20
+     ]
+    ],
+    "bounds": [
+     [
+      -170,
+      -50
+     ],
+     [
+      180,
+      78
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "points": [
+     {
+      "name": "N",
+      "label": "Point Nemo",
+      "lon": -123.39,
+      "lat": -48.88,
+      "pos": "r",
+      "size": 30
+     }
+    ],
+    "surface": "light",
+    "transition": "whip"
+   }
+  }
+ ]
+}

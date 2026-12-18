@@ -1,0 +1,242 @@
+{
+ "tema": "editorial",
+ "formato": "vertical",
+ "musica": {
+  "generar": true,
+  "bajo_voz_db": 17
+ },
+ "sonido": "pro",
+ "tope_caracteres": 480,
+ "pausa_s": 0.2,
+ "titulo": "Russia Is Bigger Than Pluto",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Russia",
+  "https://en.wikipedia.org/wiki/Pluto",
+  "https://solarsystem.nasa.gov/planets/dwarf-planets/pluto/by-the-numbers/"
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "Russia is bigger than Pluto.",
+   "tts": "Russia is bigger than Pluto.",
+   "key": "bigger than Pluto",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -170,
+      -50
+     ],
+     [
+      180,
+      78
+     ]
+    ],
+    "bounds": [
+     [
+      20,
+      40
+     ],
+     [
+      180,
+      78
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.3,
+    "highlight": [
+     "Russia"
+    ],
+    "surface": "dark",
+    "transition": "cut"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Not the whole planet. Its entire surface.",
+   "tts": "Not the whole planet. Its entire surface.",
+   "key": "entire surface",
+   "escena": {
+    "type": "stat",
+    "value": 16.7,
+    "decimals": 1,
+    "suffix": " M km²",
+    "label": "Pluto's whole surface",
+    "ring": true,
+    "surface": "blue",
+    "transition": "zoom"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Russia covers over 17 million square kilometers.",
+   "tts": "Russia covers over 17 million square kilometers.",
+   "key": "17 million",
+   "escena": {
+    "type": "stat",
+    "value": 17.1,
+    "decimals": 1,
+    "suffix": " M km²",
+    "label": "Russia",
+    "ring": true,
+    "surface": "clay",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "That's about one-ninth of all the land on Earth.",
+   "tts": "That's about one-ninth of all the land on Earth.",
+   "key": "one-ninth",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      20,
+      40
+     ],
+     [
+      180,
+      78
+     ]
+    ],
+    "bounds": [
+     [
+      -170,
+      -50
+     ],
+     [
+      180,
+      78
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.0,
+    "highlight": [
+     "Russia"
+    ],
+    "surface": "light",
+    "transition": "mask"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "It spans eleven time zones.",
+   "tts": "It spans eleven time zones.",
+   "key": "eleven",
+   "escena": {
+    "type": "stat",
+    "value": 11,
+    "label": "time zones",
+    "ring": true,
+    "surface": "dark",
+    "transition": "swipe"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "When people in Moscow go to bed, people in Kamchatka are starting work.",
+   "tts": "When people in Moscow go to bed, people in Kamchatka are starting work.",
+   "key": "Kamchatka",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      -170,
+      -50
+     ],
+     [
+      180,
+      78
+     ]
+    ],
+    "bounds": [
+     [
+      20,
+      40
+     ],
+     [
+      180,
+      78
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.8,
+    "highlight": [
+     "Russia"
+    ],
+    "points": [
+     {
+      "name": "M",
+      "label": "Moscow · 11 p.m.",
+      "lon": 37.6,
+      "lat": 55.75,
+      "pos": "b",
+      "size": 30
+     },
+     {
+      "name": "K",
+      "label": "Kamchatka · 8 a.m.",
+      "lon": 158.6,
+      "lat": 53.0,
+      "pos": "b",
+      "size": 30
+     }
+    ],
+    "surface": "blue",
+    "transition": "card"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "And Pluto? It's smaller than our Moon.",
+   "tts": "And Pluto? It's smaller than our Moon.",
+   "key": "smaller than our Moon",
+   "escena": {
+    "type": "stat",
+    "value": 2377,
+    "suffix": " km",
+    "label": "Pluto's diameter",
+    "ring": true,
+    "surface": "dark",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Did you know Russia was this big?",
+   "tts": "Did you know Russia was this big?",
+   "key": "this big",
+   "escena": {
+    "type": "map",
+    "from": [
+     [
+      20,
+      40
+     ],
+     [
+      180,
+      78
+     ]
+    ],
+    "bounds": [
+     [
+      20,
+      40
+     ],
+     [
+      180,
+      78
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 0.5,
+    "highlight": [
+     "Russia"
+    ],
+    "surface": "clay",
+    "transition": "zoom"
+   }
+  }
+ ]
+}
