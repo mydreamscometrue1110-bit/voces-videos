@@ -1,0 +1,422 @@
+{
+ "titulo": "Spies Threw a Dead Man Into the Sea",
+ "tema": "editorial",
+ "formato": "vertical",
+ "tope_caracteres": 820,
+ "pausa_s": 0.2,
+ "musica": {
+  "generar": true,
+  "bajo_voz_db": 17
+ },
+ "sonido": "pro",
+ "fuentes": [
+  "Ben Macintyre, Operation Mincemeat (2010)",
+  "Imperial War Museums: Operation Mincemeat",
+  "UK National Archives, file CAB 154/67"
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "In 1943, a British submarine surfaced off Spain… and pushed a dead man into the sea.",
+   "tts": "In nineteen forty-three, a British submarine surfaced off Spain… and pushed a dead man into the sea.",
+   "key": "dead",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      -11,
+      35
+     ],
+     [
+      5,
+      44.5
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.3,
+    "from": [
+     [
+      -12,
+      30
+     ],
+     [
+      30,
+      55
+     ]
+    ],
+    "surface": "blue",
+    "transition": "cut",
+    "points": [
+     {
+      "name": "Huelva",
+      "label": "Huelva",
+      "lon": -6.95,
+      "lat": 37.26,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "He wore an officer's uniform. A briefcase was chained to his body.",
+   "tts": "He wore an officer's uniform. A briefcase was chained to his body.",
+   "key": "briefcase",
+   "escena": {
+    "type": "date",
+    "year": 1943,
+    "from": 1939,
+    "travel": 0.6,
+    "chip": "April 30",
+    "surface": "dark",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "In his pockets: theatre tickets, unpaid bills, a photo of his fiancée.",
+   "tts": "In his pockets: theatre tickets, unpaid bills, a photo of his fiancée.",
+   "key": "fiancée",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      -8.2,
+      36.6
+     ],
+     [
+      -6.0,
+      37.9
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      -11,
+      35
+     ],
+     [
+      5,
+      44.5
+     ]
+    ],
+    "surface": "dark",
+    "transition": "zoom",
+    "points": [
+     {
+      "name": "Huelva",
+      "label": "Huelva",
+      "lon": -6.95,
+      "lat": 37.26,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "None of it was real. She didn't even exist.",
+   "tts": "None of it was real. She didn't even exist.",
+   "key": "real",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      -8.2,
+      36.6
+     ],
+     [
+      -6.0,
+      37.9
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      -8.2,
+      36.6
+     ],
+     [
+      -6.0,
+      37.9
+     ]
+    ],
+    "surface": "dark",
+    "transition": "cut",
+    "labels": [
+     {
+      "text": "\"MAJOR MARTIN\"",
+      "lon": -7.1,
+      "lat": 37.6
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "The tide carried him to a beach near Huelva.",
+   "tts": "The tide carried him to a beach near Huelva.",
+   "key": "Huelva",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      -11,
+      35
+     ],
+     [
+      5,
+      44.5
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      -8.2,
+      36.6
+     ],
+     [
+      -6.0,
+      37.9
+     ]
+    ],
+    "surface": "blue",
+    "transition": "zoom",
+    "points": [
+     {
+      "name": "Huelva",
+      "label": "Huelva",
+      "lon": -6.95,
+      "lat": 37.26,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Spain was neutral… but full of German spies.",
+   "tts": "Spain was neutral… but full of German spies.",
+   "key": "spies",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      -12,
+      30
+     ],
+     [
+      30,
+      55
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      -11,
+      35
+     ],
+     [
+      5,
+      44.5
+     ]
+    ],
+    "surface": "dark",
+    "transition": "zoom",
+    "points": [
+     {
+      "name": "Huelva",
+      "label": "Huelva",
+      "lon": -6.95,
+      "lat": 37.26,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     },
+     {
+      "name": "Berlin",
+      "label": "Berlin",
+      "lon": 13.4,
+      "lat": 52.5,
+      "pos": "r",
+      "size": 28,
+      "at": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "The letters in his briefcase reached Berlin.",
+   "tts": "The letters in his briefcase reached Berlin.",
+   "key": "Berlin",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      -12,
+      30
+     ],
+     [
+      30,
+      55
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      -12,
+      30
+     ],
+     [
+      30,
+      55
+     ]
+    ],
+    "surface": "dark",
+    "transition": "cut",
+    "points": [
+     {
+      "name": "Berlin",
+      "label": "Berlin",
+      "lon": 13.4,
+      "lat": 52.5,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "They said the Allies would invade Greece.",
+   "tts": "They said the Allies would invade Greece.",
+   "key": "Greece",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      -12,
+      30
+     ],
+     [
+      30,
+      55
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      -12,
+      30
+     ],
+     [
+      30,
+      55
+     ]
+    ],
+    "surface": "blue",
+    "transition": "cut",
+    "points": [
+     {
+      "name": "Greece",
+      "label": "Greece",
+      "lon": 22.0,
+      "lat": 39.0,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Hitler believed them. He sent troops to Greece.",
+   "tts": "Hitler believed them. He sent troops to Greece.",
+   "key": "troops",
+   "escena": {
+    "type": "date",
+    "year": 1943,
+    "from": 1943,
+    "travel": 0.6,
+    "chip": "May",
+    "surface": "dark",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "But that was the trick.",
+   "tts": "But that was the trick.",
+   "key": "trick",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      -12,
+      30
+     ],
+     [
+      30,
+      55
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      -12,
+      30
+     ],
+     [
+      30,
+      55
+     ]
+    ],
+    "surface": "dark",
+    "transition": "cut",
+    "points": [
+     {
+      "name": "Sicily",
+      "label": "Sicily",
+      "lon": 14.2,
+      "lat": 37.5,
+      "pos": "l",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "In July, the Allies landed in Sicily. A dead stranger had fooled Hitler.",
+   "tts": "In July, the Allies landed in Sicily. A dead stranger had fooled Hitler.",
+   "key": "fooled",
+   "escena": {
+    "type": "stat",
+    "value": 1943,
+    "suffix": "",
+    "label": "Operation Mincemeat",
+    "ring": true,
+    "surface": "dark",
+    "transition": "card",
+    "vscale": 1.0
+   }
+  }
+ ]
+}

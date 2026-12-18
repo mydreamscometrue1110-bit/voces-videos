@@ -1,0 +1,379 @@
+{
+ "titulo": "His Screen Said LAUNCH. He Did Nothing.",
+ "tema": "editorial",
+ "formato": "vertical",
+ "tope_caracteres": 820,
+ "pausa_s": 0.2,
+ "musica": {
+  "generar": true,
+  "bajo_voz_db": 17
+ },
+ "sonido": "pro",
+ "fuentes": [
+  "BBC: Stanislav Petrov, the man who may have saved the world (2013)",
+  "The New York Times obituary (Sept 2017)",
+  "Britannica: Stanislav Petrov"
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "In 1983, a Soviet officer watched his screen flash LAUNCH… and decided to do nothing.",
+   "tts": "In nineteen eighty-three, a Soviet officer watched his screen flash LAUNCH… and decided to do nothing.",
+   "key": "LAUNCH",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      35.5,
+      54
+     ],
+     [
+      39.5,
+      56.6
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.3,
+    "from": [
+     [
+      25,
+      48
+     ],
+     [
+      50,
+      62
+     ]
+    ],
+    "surface": "dark",
+    "transition": "cut",
+    "points": [
+     {
+      "name": "Serpukhov-15",
+      "label": "Serpukhov-15",
+      "lon": 37.4,
+      "lat": 54.95,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Three weeks earlier, the Soviets had shot down a passenger jet. Tension was extreme.",
+   "tts": "Three weeks earlier, the Soviets had shot down a passenger jet. Tension was extreme.",
+   "key": "jet",
+   "escena": {
+    "type": "date",
+    "year": 1983,
+    "from": 1980,
+    "travel": 0.6,
+    "chip": "Sept 1",
+    "surface": "dark",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Now the satellites said: one American missile is coming.",
+   "tts": "Now the satellites said: one American missile is coming.",
+   "key": "missile",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      -110,
+      20
+     ],
+     [
+      70,
+      68
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      35.5,
+      54
+     ],
+     [
+      39.5,
+      56.6
+     ]
+    ],
+    "surface": "dark",
+    "transition": "zoom",
+    "points": [
+     {
+      "name": "USA",
+      "label": "USA",
+      "lon": -98,
+      "lat": 39,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     },
+     {
+      "name": "Moscow",
+      "label": "Moscow",
+      "lon": 37.6,
+      "lat": 55.75,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Then a second. A third. Five in total.",
+   "tts": "Then a second. A third. Five in total.",
+   "key": "Five",
+   "escena": {
+    "type": "stat",
+    "value": 5,
+    "suffix": "",
+    "label": "missiles detected",
+    "ring": true,
+    "surface": "dark",
+    "transition": "card",
+    "vscale": 1.0
+   }
+  },
+  {
+   "who": "D",
+   "texto": "His orders: report it up the chain.",
+   "tts": "His orders: report it up the chain.",
+   "key": "report",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      25,
+      48
+     ],
+     [
+      50,
+      62
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      -110,
+      20
+     ],
+     [
+      70,
+      68
+     ]
+    ],
+    "surface": "dark",
+    "transition": "zoom",
+    "points": [
+     {
+      "name": "Moscow",
+      "label": "Moscow",
+      "lon": 37.6,
+      "lat": 55.75,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "That could mean a full nuclear strike back.",
+   "tts": "That could mean a full nuclear strike back.",
+   "key": "nuclear",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      -110,
+      20
+     ],
+     [
+      70,
+      68
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      25,
+      48
+     ],
+     [
+      50,
+      62
+     ]
+    ],
+    "surface": "blue",
+    "transition": "zoom",
+    "points": [
+     {
+      "name": "USA",
+      "label": "USA",
+      "lon": -98,
+      "lat": 39,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     },
+     {
+      "name": "Moscow",
+      "label": "Moscow",
+      "lon": 37.6,
+      "lat": 55.75,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "He had minutes to decide.",
+   "tts": "He had minutes to decide.",
+   "key": "minutes",
+   "escena": {
+    "type": "date",
+    "year": 1983,
+    "from": 1983,
+    "travel": 0.6,
+    "chip": "Sept 26",
+    "surface": "dark",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "He thought: if America attacks, why only five?",
+   "tts": "He thought: if America attacks, why only five?",
+   "key": "five",
+   "escena": {
+    "type": "stat",
+    "value": 5,
+    "suffix": "",
+    "label": "why only five?",
+    "ring": true,
+    "surface": "dark",
+    "transition": "zoom",
+    "vscale": 1.0
+   }
+  },
+  {
+   "who": "D",
+   "texto": "He called it a false alarm. Then he waited.",
+   "tts": "He called it a false alarm. Then he waited.",
+   "key": "waited",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      35.5,
+      54
+     ],
+     [
+      39.5,
+      56.6
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      -110,
+      20
+     ],
+     [
+      70,
+      68
+     ]
+    ],
+    "surface": "dark",
+    "transition": "zoom",
+    "points": [
+     {
+      "name": "Moscow",
+      "label": "Moscow",
+      "lon": 37.6,
+      "lat": 55.75,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Nothing hit. The satellites had seen sunlight bouncing off clouds.",
+   "tts": "Nothing hit. The satellites had seen sunlight bouncing off clouds.",
+   "key": "sunlight",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      -110,
+      20
+     ],
+     [
+      70,
+      68
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      -110,
+      20
+     ],
+     [
+      70,
+      68
+     ]
+    ],
+    "surface": "blue",
+    "transition": "cut",
+    "points": [
+     {
+      "name": "USA",
+      "label": "USA",
+      "lon": -98,
+      "lat": 39,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Stanislav Petrov guessed right. And the world never knew until 1998.",
+   "tts": "Stanislav Petrov guessed right. And the world never knew until nineteen ninety-eight.",
+   "key": "Petrov",
+   "escena": {
+    "type": "stat",
+    "value": 1998,
+    "suffix": "",
+    "label": "the world found out",
+    "ring": true,
+    "surface": "dark",
+    "transition": "card",
+    "vscale": 1.0
+   }
+  }
+ ]
+}

@@ -1,0 +1,313 @@
+{
+ "titulo": "The Army That Pumped Air Into Its Tanks",
+ "tema": "editorial",
+ "formato": "vertical",
+ "tope_caracteres": 820,
+ "pausa_s": 0.2,
+ "musica": {
+  "generar": true,
+  "bajo_voz_db": 17
+ },
+ "sonido": "pro",
+ "fuentes": [
+  "Smithsonian: The Ghost Army",
+  "US National WWII Museum: The Ghost Army",
+  "Ghost Army Legacy Project"
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "In 1944, American soldiers in France were pumping air into their own tanks.",
+   "tts": "In nineteen forty-four, American soldiers in France were pumping air into their own tanks.",
+   "key": "air",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      -5,
+      42
+     ],
+     [
+      9,
+      51.5
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.3,
+    "from": [
+     [
+      -12,
+      36
+     ],
+     [
+      22,
+      58
+     ]
+    ],
+    "surface": "blue",
+    "transition": "cut",
+    "points": [
+     {
+      "name": "France",
+      "label": "France",
+      "lon": 2.3,
+      "lat": 48.8,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Four men could lift one over their heads.",
+   "tts": "Four men could lift one over their heads.",
+   "key": "lift",
+   "escena": {
+    "type": "stat",
+    "value": 93,
+    "suffix": " lb",
+    "label": "one whole tank",
+    "ring": true,
+    "surface": "dark",
+    "transition": "zoom",
+    "vscale": 1.0
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Two French cyclists saw it… and couldn't believe their eyes.",
+   "tts": "Two French cyclists saw it… and couldn't believe their eyes.",
+   "key": "eyes",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      -5,
+      42
+     ],
+     [
+      9,
+      51.5
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      -5,
+      42
+     ],
+     [
+      9,
+      51.5
+     ]
+    ],
+    "surface": "dark",
+    "transition": "zoom",
+    "points": [
+     {
+      "name": "France",
+      "label": "France",
+      "lon": 2.3,
+      "lat": 48.8,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "At night, trucks blasted the sound of a whole army, heard for miles.",
+   "tts": "At night, trucks blasted the sound of a whole army, heard for miles.",
+   "key": "miles",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      3,
+      47.5
+     ],
+     [
+      9,
+      52
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      -5,
+      42
+     ],
+     [
+      9,
+      51.5
+     ]
+    ],
+    "surface": "dark",
+    "transition": "zoom",
+    "labels": [
+     {
+      "text": "\"TANKS MOVING\"",
+      "lon": 6,
+      "lat": 50.3
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Radio operators sent fake orders until dawn.",
+   "tts": "Radio operators sent fake orders until dawn.",
+   "key": "fake",
+   "escena": {
+    "type": "date",
+    "year": 1944,
+    "from": 1939,
+    "travel": 0.6,
+    "chip": "night",
+    "surface": "dark",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Just 1,100 men… pretending to be 30,000.",
+   "tts": "Just eleven hundred men… pretending to be thirty thousand.",
+   "key": "30,000",
+   "escena": {
+    "type": "stat",
+    "value": 1100,
+    "suffix": " men",
+    "label": "posing as 30,000",
+    "ring": true,
+    "surface": "dark",
+    "transition": "card",
+    "vscale": 1.0
+   }
+  },
+  {
+   "who": "D",
+   "texto": "And most of them weren't trained to fight.",
+   "tts": "And most of them weren't trained to fight.",
+   "key": "fight",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      -12,
+      36
+     ],
+     [
+      22,
+      58
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      3,
+      47.5
+     ],
+     [
+      9,
+      52
+     ]
+    ],
+    "surface": "blue",
+    "transition": "zoom",
+    "points": [
+     {
+      "name": "France",
+      "label": "France",
+      "lon": 2.3,
+      "lat": 48.8,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "They were painters, designers, a future fashion legend.",
+   "tts": "They were painters, designers, a future fashion legend.",
+   "key": "painters",
+   "escena": {
+    "type": "date",
+    "year": 1945,
+    "from": 1944,
+    "travel": 0.6,
+    "chip": "artists",
+    "surface": "dark",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Their real weapon wasn't the rubber.",
+   "tts": "Their real weapon wasn't the rubber.",
+   "key": "weapon",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      3,
+      47.5
+     ],
+     [
+      9,
+      52
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      -12,
+      36
+     ],
+     [
+      22,
+      58
+     ]
+    ],
+    "surface": "dark",
+    "transition": "zoom",
+    "points": [
+     {
+      "name": "Rhine",
+      "label": "Rhine",
+      "lon": 7.6,
+      "lat": 50.3,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "They were the Ghost Army. Their job: make the Germans aim at nothing.",
+   "tts": "They were the Ghost Army. Their job: make the Germans aim at nothing.",
+   "key": "Ghost",
+   "escena": {
+    "type": "stat",
+    "value": 1996,
+    "suffix": "",
+    "label": "kept secret until",
+    "ring": true,
+    "surface": "dark",
+    "transition": "card",
+    "vscale": 1.0
+   }
+  }
+ ]
+}

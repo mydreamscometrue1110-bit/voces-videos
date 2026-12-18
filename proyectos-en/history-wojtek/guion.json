@@ -1,0 +1,316 @@
+{
+ "titulo": "This Soldier Carried Shells Under Fire",
+ "tema": "editorial",
+ "formato": "vertical",
+ "tope_caracteres": 820,
+ "pausa_s": 0.2,
+ "musica": {
+  "generar": true,
+  "bajo_voz_db": 17
+ },
+ "sonido": "pro",
+ "fuentes": [
+  "Imperial War Museums: Wojtek the bear",
+  "Aileen Orr, Wojtek the Bear: Polish War Hero (2010)",
+  "BBC: Wojtek the bear statue, Edinburgh (2015)"
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "In 1944, at Monte Cassino, Polish gunners got their shells from a private who weighed almost 500 pounds.",
+   "tts": "In nineteen forty-four, at Monte Cassino, Polish gunners got their shells from a private who weighed almost five hundred pounds.",
+   "key": "private",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      12.6,
+      40.9
+     ],
+     [
+      15.0,
+      42.1
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.3,
+    "from": [
+     [
+      6,
+      36
+     ],
+     [
+      19.5,
+      47.5
+     ]
+    ],
+    "surface": "dark",
+    "transition": "cut",
+    "points": [
+     {
+      "name": "Cassino",
+      "label": "Monte Cassino",
+      "lon": 13.81,
+      "lat": 41.49,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "He joined the army in Iran, as an orphan.",
+   "tts": "He joined the army in Iran, as an orphan.",
+   "key": "orphan",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      -12,
+      25
+     ],
+     [
+      60,
+      60
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      12.6,
+      40.9
+     ],
+     [
+      15.0,
+      42.1
+     ]
+    ],
+    "surface": "blue",
+    "transition": "zoom",
+    "points": [
+     {
+      "name": "Iran",
+      "label": "Iran",
+      "lon": 51.4,
+      "lat": 35.7,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "He drank beer with the troops. He wrestled them for fun.",
+   "tts": "He drank beer with the troops. He wrestled them for fun.",
+   "key": "beer",
+   "escena": {
+    "type": "date",
+    "year": 1942,
+    "from": 1939,
+    "travel": 0.6,
+    "chip": "Iran",
+    "surface": "dark",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "But in 1944, his unit sailed for Italy, and he was banned from the ship.",
+   "tts": "But in nineteen forty-four, his unit sailed for Italy, and he was banned from the ship.",
+   "key": "banned",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      -12,
+      25
+     ],
+     [
+      60,
+      60
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      -12,
+      25
+     ],
+     [
+      60,
+      60
+     ]
+    ],
+    "surface": "dark",
+    "transition": "cut",
+    "points": [
+     {
+      "name": "Italy",
+      "label": "Italy",
+      "lon": 12.5,
+      "lat": 42.5,
+      "pos": "l",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "So the army gave him a rank and a serial number.",
+   "tts": "So the army gave him a rank and a serial number.",
+   "key": "rank",
+   "escena": {
+    "type": "date",
+    "year": 1944,
+    "from": 1942,
+    "travel": 0.6,
+    "chip": "enlisted",
+    "surface": "dark",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "At Cassino, under fire, he carried crates of artillery shells.",
+   "tts": "At Cassino, under fire, he carried crates of artillery shells.",
+   "key": "shells",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      12.6,
+      40.9
+     ],
+     [
+      15.0,
+      42.1
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      -12,
+      25
+     ],
+     [
+      60,
+      60
+     ]
+    ],
+    "surface": "dark",
+    "transition": "zoom",
+    "points": [
+     {
+      "name": "Cassino",
+      "label": "Monte Cassino",
+      "lon": 13.81,
+      "lat": 41.49,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "His unit made him their badge.",
+   "tts": "His unit made him their badge.",
+   "key": "badge",
+   "escena": {
+    "type": "stat",
+    "value": 22,
+    "suffix": "nd",
+    "label": "Artillery Supply Co.",
+    "ring": true,
+    "surface": "dark",
+    "transition": "card",
+    "vscale": 1.0
+   }
+  },
+  {
+   "who": "D",
+   "texto": "After the war, he moved to Scotland.",
+   "tts": "After the war, he moved to Scotland.",
+   "key": "Scotland",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      -12,
+      25
+     ],
+     [
+      60,
+      60
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      12.6,
+      40.9
+     ],
+     [
+      15.0,
+      42.1
+     ]
+    ],
+    "surface": "blue",
+    "transition": "zoom",
+    "points": [
+     {
+      "name": "Edinburgh",
+      "label": "Edinburgh",
+      "lon": -3.19,
+      "lat": 55.95,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "He spent the rest of his life in Edinburgh… in a zoo.",
+   "tts": "He spent the rest of his life in Edinburgh… in a zoo.",
+   "key": "zoo",
+   "escena": {
+    "type": "date",
+    "year": 1963,
+    "from": 1947,
+    "travel": 0.6,
+    "chip": "Edinburgh",
+    "surface": "dark",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Because Private Wojtek was a bear.",
+   "tts": "Because Private Wojtek was a bear.",
+   "key": "bear",
+   "escena": {
+    "type": "stat",
+    "value": 485,
+    "suffix": " lb",
+    "label": "Private Wojtek",
+    "ring": true,
+    "surface": "dark",
+    "transition": "card",
+    "vscale": 1.0
+   }
+  }
+ ]
+}
