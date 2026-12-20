@@ -1,6 +1,6 @@
 # Take your spot back: kit para TikTok
 
-- Vídeo: `take-your-spot.mp4` (1080×1920, 52 s, −14 LUFS, voz grave en inglés, sin música)
+- Vídeo: `take-your-spot.mp4` (1080×1920, 58 s, −14 LUFS, voz gritando en inglés (ElevenLabs «Liam», v3), sin música)
 - Miniatura: `cover.png` · Foto de perfil: `profile-bed.png`
 
 **Nombre visible:** WAKE UP CALL
