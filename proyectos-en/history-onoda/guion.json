@@ -1,0 +1,287 @@
+{
+ "titulo": "He Fought World War Two Until 1974",
+ "tema": "editorial",
+ "formato": "vertical",
+ "tope_caracteres": 820,
+ "pausa_s": 0.2,
+ "musica": {
+  "generar": true,
+  "bajo_voz_db": 17
+ },
+ "sonido": "pro",
+ "fuentes": [
+  "Britannica: Hiroo Onoda",
+  "The New York Times obituary (Jan 2014)",
+  "Hiroo Onoda, No Surrender: My Thirty-Year War (1974)"
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "This soldier kept fighting World War Two for 29 years.",
+   "tts": "This soldier kept fighting World War Two for twenty-nine years.",
+   "key": "fighting",
+   "escena": {
+    "type": "stat",
+    "value": 29,
+    "suffix": " yrs",
+    "label": "Hiroo Onoda",
+    "ring": true,
+    "surface": "dark",
+    "transition": "card",
+    "vscale": 1.0
+   }
+  },
+  {
+   "who": "D",
+   "texto": "In 1944, Japan sent Hiroo Onoda to a jungle island in the Philippines.",
+   "tts": "In nineteen forty-four, Japan sent Hiroo Onoda to a jungle island in the Philippines.",
+   "key": "island",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      119.9,
+      13.6
+     ],
+     [
+      120.4,
+      14.0
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      95,
+      -10
+     ],
+     [
+      150,
+      45
+     ]
+    ],
+    "surface": "blue",
+    "transition": "zoom",
+    "points": [
+     {
+      "name": "Lubang",
+      "label": "Lubang",
+      "lon": 120.12,
+      "lat": 13.85,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "His orders: never surrender. Never take your own life.",
+   "tts": "His orders: never surrender. Never take your own life.",
+   "key": "surrender",
+   "escena": {
+    "type": "date",
+    "year": 1944,
+    "from": 1941,
+    "travel": 0.6,
+    "chip": "orders",
+    "surface": "dark",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "In 1945, leaflets said the war was over. He thought they were enemy tricks.",
+   "tts": "In nineteen forty-five, leaflets said the war was over. He thought they were enemy tricks.",
+   "key": "leaflets",
+   "escena": {
+    "type": "date",
+    "year": 1945,
+    "from": 1944,
+    "travel": 0.6,
+    "chip": "Lubang",
+    "surface": "dark",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "He raided farms and killed islanders he believed were enemy soldiers.",
+   "tts": "He raided farms and killed islanders he believed were enemy soldiers.",
+   "key": "killed",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      119.9,
+      13.6
+     ],
+     [
+      120.4,
+      14.0
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      119.9,
+      13.6
+     ],
+     [
+      120.4,
+      14.0
+     ]
+    ],
+    "surface": "dark",
+    "transition": "cut",
+    "points": [
+     {
+      "name": "Lubang",
+      "label": "Lubang",
+      "lon": 120.12,
+      "lat": 13.85,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "One by one, his men gave up or died. By 1972, he was alone.",
+   "tts": "One by one, his men gave up or died. By nineteen seventy-two, he was alone.",
+   "key": "alone",
+   "escena": {
+    "type": "date",
+    "year": 1972,
+    "from": 1945,
+    "travel": 0.6,
+    "chip": "alone",
+    "surface": "dark",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "In 1974, a young Japanese traveler went looking for him… and found him.",
+   "tts": "In nineteen seventy-four, a young Japanese traveler went looking for him… and found him.",
+   "key": "found",
+   "escena": {
+    "type": "date",
+    "year": 1974,
+    "from": 1972,
+    "travel": 0.6,
+    "chip": "found",
+    "surface": "dark",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Onoda still refused. Only his commander could order him to stop.",
+   "tts": "Onoda still refused. Only his commander could order him to stop.",
+   "key": "commander",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      95,
+      -10
+     ],
+     [
+      150,
+      45
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      119.9,
+      13.6
+     ],
+     [
+      120.4,
+      14.0
+     ]
+    ],
+    "surface": "blue",
+    "transition": "zoom",
+    "points": [
+     {
+      "name": "Tokyo",
+      "label": "Tokyo",
+      "lon": 139.7,
+      "lat": 35.7,
+      "pos": "l",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "So Japan flew his old commander to the island. He read the order out loud.",
+   "tts": "So Japan flew his old commander to the island. He read the order out loud.",
+   "key": "order",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      119.9,
+      13.6
+     ],
+     [
+      120.4,
+      14.0
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      95,
+      -10
+     ],
+     [
+      150,
+      45
+     ]
+    ],
+    "surface": "dark",
+    "transition": "zoom",
+    "points": [
+     {
+      "name": "Lubang",
+      "label": "Lubang",
+      "lon": 120.12,
+      "lat": 13.85,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Hiroo Onoda handed over his rifle. His war had lasted 29 years.",
+   "tts": "Hiroo Onoda handed over his rifle. His war had lasted twenty-nine years.",
+   "key": "rifle",
+   "escena": {
+    "type": "stat",
+    "value": 29,
+    "suffix": " yrs",
+    "label": "Hiroo Onoda",
+    "ring": true,
+    "surface": "dark",
+    "transition": "card",
+    "vscale": 1.0
+   }
+  }
+ ]
+}

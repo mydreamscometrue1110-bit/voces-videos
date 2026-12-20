@@ -1,0 +1,304 @@
+{
+ "titulo": "A Wave of Syrup Killed 21 People",
+ "tema": "editorial",
+ "formato": "vertical",
+ "tope_caracteres": 820,
+ "pausa_s": 0.2,
+ "musica": {
+  "generar": true,
+  "bajo_voz_db": 17
+ },
+ "sonido": "pro",
+ "fuentes": [
+  "Britannica: Boston Molasses Disaster",
+  "Smithsonian Magazine: The Great Molasses Flood (2019)",
+  "Stephen Puleo, Dark Tide (2003)"
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "In 1919, a wave of syrup killed 21 people.",
+   "tts": "In nineteen nineteen, a wave of syrup killed twenty-one people.",
+   "key": "syrup",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      -71.075,
+      42.355
+     ],
+     [
+      -71.035,
+      42.375
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      -80,
+      37
+     ],
+     [
+      -65,
+      47
+     ]
+    ],
+    "surface": "dark",
+    "transition": "cut",
+    "points": [
+     {
+      "name": "North End",
+      "label": "North End",
+      "lon": -71.055,
+      "lat": 42.368,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "A giant tank in Boston held over two million gallons of molasses.",
+   "tts": "A giant tank in Boston held over two million gallons of molasses.",
+   "key": "tank",
+   "escena": {
+    "type": "stat",
+    "value": 2,
+    "suffix": "M+ gal",
+    "label": "Molasses tank",
+    "ring": true,
+    "surface": "dark",
+    "transition": "card",
+    "vscale": 1.0
+   }
+  },
+  {
+   "who": "D",
+   "texto": "On January 15th, the tank split open.",
+   "tts": "On January fifteenth, the tank split open.",
+   "key": "split",
+   "escena": {
+    "type": "date",
+    "year": 1919,
+    "from": 1915,
+    "travel": 0.6,
+    "chip": "Jan 15",
+    "surface": "dark",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "A brown wave up to 25 feet tall rushed into the streets.",
+   "tts": "A brown wave up to twenty-five feet tall rushed into the streets.",
+   "key": "wave",
+   "escena": {
+    "type": "stat",
+    "value": 25,
+    "suffix": " ft",
+    "label": "Wave height",
+    "ring": true,
+    "surface": "dark",
+    "transition": "card",
+    "vscale": 1.0
+   }
+  },
+  {
+   "who": "D",
+   "texto": "It moved at about 35 miles per hour.",
+   "tts": "It moved at about thirty-five miles per hour.",
+   "key": "35",
+   "escena": {
+    "type": "stat",
+    "value": 35,
+    "suffix": " mph",
+    "label": "Wave speed",
+    "ring": true,
+    "surface": "dark",
+    "transition": "card",
+    "vscale": 1.0
+   }
+  },
+  {
+   "who": "D",
+   "texto": "It flattened houses and bent the steel of an elevated railway.",
+   "tts": "It flattened houses and bent the steel of an elevated railway.",
+   "key": "railway",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      -71.075,
+      42.355
+     ],
+     [
+      -71.035,
+      42.375
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      -71.075,
+      42.355
+     ],
+     [
+      -71.035,
+      42.375
+     ]
+    ],
+    "surface": "dark",
+    "transition": "cut",
+    "points": [
+     {
+      "name": "North End",
+      "label": "North End",
+      "lon": -71.055,
+      "lat": 42.368,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Then, in the cold, the molasses turned thick, like glue.",
+   "tts": "Then, in the cold, the molasses turned thick, like glue.",
+   "key": "glue",
+   "escena": {
+    "type": "date",
+    "year": 1919,
+    "from": 1919,
+    "travel": 0.6,
+    "chip": "Boston",
+    "surface": "dark",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "People and horses were stuck. Rescuers could barely move.",
+   "tts": "People and horses were stuck. Rescuers could barely move.",
+   "key": "stuck",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      -71.075,
+      42.355
+     ],
+     [
+      -71.035,
+      42.375
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      -71.075,
+      42.355
+     ],
+     [
+      -71.035,
+      42.375
+     ]
+    ],
+    "surface": "blue",
+    "transition": "zoom",
+    "points": [
+     {
+      "name": "North End",
+      "label": "North End",
+      "lon": -71.055,
+      "lat": 42.368,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "21 people died. About 150 were hurt.",
+   "tts": "Twenty-one people died. About a hundred and fifty were hurt.",
+   "key": "died",
+   "escena": {
+    "type": "stat",
+    "value": 21,
+    "suffix": "",
+    "label": "Dead",
+    "ring": true,
+    "surface": "dark",
+    "transition": "card",
+    "vscale": 1.0
+   }
+  },
+  {
+   "who": "D",
+   "texto": "The company blamed anarchists. The court said the tank was badly built.",
+   "tts": "The company blamed anarchists. The court said the tank was badly built.",
+   "key": "court",
+   "escena": {
+    "type": "date",
+    "year": 1925,
+    "from": 1919,
+    "travel": 0.6,
+    "chip": "verdict",
+    "surface": "dark",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "For decades, locals said the North End smelled sweet on hot days.",
+   "tts": "For decades, locals said the North End smelled sweet on hot days.",
+   "key": "sweet",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      -71.075,
+      42.355
+     ],
+     [
+      -71.035,
+      42.375
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      -80,
+      37
+     ],
+     [
+      -65,
+      47
+     ]
+    ],
+    "surface": "dark",
+    "transition": "zoom",
+    "points": [
+     {
+      "name": "North End",
+      "label": "North End",
+      "lon": -71.055,
+      "lat": 42.368,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  }
+ ]
+}
