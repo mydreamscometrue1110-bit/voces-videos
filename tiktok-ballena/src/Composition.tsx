@@ -4,7 +4,7 @@ import { Avatar, Cover } from "./Extras";
 import { Alarma, ALARMA_DUR } from "./alarma/Alarma";
 import { AvatarSE, CoverSE } from "./alarma/Extras";
 import { Wake, WAKE_DUR } from "./wake/Wake";
-import { AvatarEN, CoverEN } from "./wake/Extras";
+import { AvatarEN, CoverEN, AvatarBed } from "./wake/Extras";
 import { MD, MD_DUR } from "./md/MD";
 
 export const MyComposition = () => (
@@ -13,6 +13,7 @@ export const MyComposition = () => (
     <Composition id="SueltaElMovil" component={Alarma} durationInFrames={ALARMA_DUR} fps={30} width={1080} height={1920} />
     <Composition id="TakeYourSpot" component={Wake} durationInFrames={WAKE_DUR} fps={30} width={1080} height={1920} />
     <Composition id="MissingDiscipline" component={MD} durationInFrames={MD_DUR} fps={30} width={1080} height={1920} />
+    <Composition id="AvatarBed" component={AvatarBed} durationInFrames={1} fps={30} width={1080} height={1080} />
     <Composition id="AvatarEN" component={AvatarEN} durationInFrames={1} fps={30} width={1080} height={1080} />
     <Composition id="CoverEN" component={CoverEN} durationInFrames={1} fps={30} width={1080} height={1920} />
     <Composition id="AvatarSE" component={AvatarSE} durationInFrames={1} fps={30} width={1080} height={1080} />
