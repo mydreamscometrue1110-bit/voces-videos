@@ -17,8 +17,8 @@
  "lineas": [
   {
    "who": "D",
-   "texto": "In 1983, a Soviet officer watched his screen flash LAUNCH… and decided to do nothing.",
-   "tts": "In nineteen eighty-three, a Soviet officer watched his screen flash LAUNCH… and decided to do nothing.",
+   "texto": "This Soviet officer's screen flashed LAUNCH. He did nothing.",
+   "tts": "This Soviet officer's screen flashed LAUNCH. He did nothing.",
    "key": "LAUNCH",
    "escena": {
     "type": "map",

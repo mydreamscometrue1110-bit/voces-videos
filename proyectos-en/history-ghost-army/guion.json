@@ -17,9 +17,9 @@
  "lineas": [
   {
    "who": "D",
-   "texto": "In 1944, American soldiers in France were pumping air into their own tanks.",
-   "tts": "In nineteen forty-four, American soldiers in France were pumping air into their own tanks.",
-   "key": "air",
+   "texto": "This army went to war with balloon tanks.",
+   "tts": "This army went to war with balloon tanks.",
+   "key": "balloon",
    "escena": {
     "type": "map",
     "bounds": [

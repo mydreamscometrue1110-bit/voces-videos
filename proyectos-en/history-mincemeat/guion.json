@@ -17,8 +17,8 @@
  "lineas": [
   {
    "who": "D",
-   "texto": "In 1943, a British submarine surfaced off Spain… and pushed a dead man into the sea.",
-   "tts": "In nineteen forty-three, a British submarine surfaced off Spain… and pushed a dead man into the sea.",
+   "texto": "In 1943, a dead man fooled Hitler.",
+   "tts": "In nineteen forty-three, a dead man fooled Hitler.",
    "key": "dead",
    "escena": {
     "type": "map",
@@ -61,8 +61,8 @@
   },
   {
    "who": "D",
-   "texto": "He wore an officer's uniform. A briefcase was chained to his body.",
-   "tts": "He wore an officer's uniform. A briefcase was chained to his body.",
+   "texto": "A submarine left him off Spain in an officer's uniform. A briefcase was chained to his body.",
+   "tts": "A submarine left him off Spain in an officer's uniform. A briefcase was chained to his body.",
    "key": "briefcase",
    "escena": {
     "type": "date",

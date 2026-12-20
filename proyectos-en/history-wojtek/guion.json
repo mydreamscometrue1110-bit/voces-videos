@@ -17,8 +17,8 @@
  "lineas": [
   {
    "who": "D",
-   "texto": "In 1944, at Monte Cassino, Polish gunners got their shells from a private who weighed almost 500 pounds.",
-   "tts": "In nineteen forty-four, at Monte Cassino, Polish gunners got their shells from a private who weighed almost five hundred pounds.",
+   "texto": "This Polish private weighed almost 500 pounds.",
+   "tts": "This Polish private weighed almost five hundred pounds.",
    "key": "private",
    "escena": {
     "type": "map",
