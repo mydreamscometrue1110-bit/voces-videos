@@ -1,0 +1,108 @@
+{
+ "titulo": "Si tu ciervo quisiera vivir en el mar",
+ "escena": "ciervo-ballena",
+ "tope_caracteres": 1900,
+ "previous_text": "",
+ "pausa_max_s": 0.3,
+ "textos_desde": 0,
+ "lineas": [
+  {
+   "who": "C",
+   "texto": "Si tu ciervo quisiera vivir en el mar, acabaría convertido en una ballena.",
+   "tts": "[excited] Si tu ciervo quisiera vivir en el mar, acabaría convertido en una ballena."
+  },
+  {
+   "who": "C",
+   "texto": "Primer problema: su nariz está en la punta del hocico, y para respirar tendría que sacar toda la cabeza del agua.",
+   "tts": "Primer problema: su nariz está en la punta del hocico, y para respirar tendría que sacar toda la cabeza del agua."
+  },
+  {
+   "who": "C",
+   "texto": "Es como bucear con el tubo pegado a la barbilla.",
+   "tts": "Es como bucear con el tubo pegado a la barbilla."
+  },
+  {
+   "who": "C",
+   "texto": "Así que la nariz se le va subiendo hasta lo alto de la cabeza. Ese es su espiráculo.",
+   "tts": "Así que la nariz se le va subiendo hasta lo alto de la cabeza. Ese es su espiráculo."
+  },
+  {
+   "who": "C",
+   "texto": "Pero sus patitas finas no sirven para nadar.",
+   "tts": "Pero sus patitas finas no sirven para nadar."
+  },
+  {
+   "who": "C",
+   "texto": "Así que las de delante se aplanan como remos. Por dentro todavía tienen los huesos de los dedos. Esas son sus aletas.",
+   "tts": "Así que las de delante se aplanan como remos. Por dentro todavía tienen los huesos de los dedos. Esas son sus aletas."
+  },
+  {
+   "who": "C",
+   "texto": "Pero las patas de atrás solo le frenan.",
+   "tts": "Pero las patas de atrás solo le frenan."
+  },
+  {
+   "who": "C",
+   "texto": "Así que se encogen hasta desaparecer. Algunas ballenas aún guardan dentro un huesecillo de la cadera.",
+   "tts": "Así que se encogen hasta desaparecer. Algunas ballenas aún guardan dentro un huesecillo de la cadera."
+  },
+  {
+   "who": "C",
+   "texto": "Ya parece medio pez. Pero sin patas, ¿cómo se empuja?",
+   "tts": "Ya parece medio pez. Pero sin patas, ¿cómo se empuja?"
+  },
+  {
+   "who": "C",
+   "texto": "Así que la cola se ensancha en dos palas, y la mueve arriba y abajo, como la espalda de un perro al galopar. Los peces la mueven de lado. Ese es su motor.",
+   "tts": "Así que la cola se ensancha en dos palas, y la mueve arriba y abajo, como la espalda de un perro al galopar. Los peces la mueven de lado. Ese es su motor."
+  },
+  {
+   "who": "C",
+   "texto": "Pero el agua fría le roba el calor, y el pelo mojado no abriga.",
+   "tts": "Pero el agua fría le roba el calor, y el pelo mojado no abriga."
+  },
+  {
+   "who": "C",
+   "texto": "Así que pierde casi todo el pelo y se forra de grasa. Esa es su manta.",
+   "tts": "Así que pierde casi todo el pelo y se forra de grasa. Esa es su manta."
+  },
+  {
+   "who": "C",
+   "texto": "Y si te digo que esto ya pasó.",
+   "tts": "Y si te digo que esto ya pasó."
+  },
+  {
+   "who": "C",
+   "texto": "Hace unos cincuenta millones de años vivía un animalito parecido a un ciervo, del tamaño de un mapache.",
+   "tts": "Hace unos cincuenta millones de años vivía un animalito parecido a un ciervo, del tamaño de un mapache."
+  },
+  {
+   "who": "C",
+   "texto": "Cuando lo perseguían, saltaba al agua para esconderse.",
+   "tts": "Cuando lo perseguían, saltaba al agua para esconderse."
+  },
+  {
+   "who": "C",
+   "texto": "Sus parientes pasaron cada vez más tiempo en el agua… hasta que ya no volvieron a salir.",
+   "tts": "Sus parientes pasaron cada vez más tiempo en el agua… hasta que ya no volvieron a salir."
+  },
+  {
+   "who": "C",
+   "texto": "Por eso la ballena no es un pez. Es pariente del hipopótamo y del ciervo, y volvió al mar.",
+   "tts": "Por eso la ballena no es un pez. Es pariente del hipopótamo y del ciervo, y volvió al mar."
+  },
+  {
+   "who": "C",
+   "texto": "Ahora sale a la superficie, sopla, y así, chorro a chorro, tu ciervo se ha convertido en una ballena.",
+   "tts": "Ahora sale a la superficie, sopla, y así, chorro a chorro, tu ciervo se ha convertido en una ballena."
+  }
+ ],
+ "eventos": {},
+ "textos": [],
+ "tarjetas": [],
+ "checklist": {
+  "items": [],
+  "fin": "18:$"
+ },
+ "sfx": []
+}

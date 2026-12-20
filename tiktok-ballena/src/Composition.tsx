@@ -1,0 +1,11 @@
+import { Composition } from "remotion";
+import { Ballena, DURATION } from "./Video";
+import { Avatar, Cover } from "./Extras";
+
+export const MyComposition = () => (
+  <>
+    <Composition id="Ballena" component={Ballena} durationInFrames={DURATION} fps={30} width={1080} height={1920} />
+    <Composition id="Avatar" component={Avatar} durationInFrames={1} fps={30} width={1080} height={1080} />
+    <Composition id="Cover" component={Cover} durationInFrames={1} fps={30} width={1080} height={1920} />
+  </>
+);
