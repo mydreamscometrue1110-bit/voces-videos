@@ -1,0 +1,244 @@
+{
+ "titulo": "He Brought a Bear to University",
+ "tema": "editorial",
+ "formato": "vertical",
+ "tope_caracteres": 400,
+ "pausa_s": 0.2,
+ "musica": {
+  "generar": true,
+  "bajo_voz_db": 17
+ },
+ "sonido": "pro",
+ "fuentes": [
+  "Trinity College Cambridge: Byron and the bear",
+  "Lord Byron, letter to Elizabeth Pigot, 26 October 1807",
+  "Fiona MacCarthy, Byron: Life and Legend (2002)"
+ ],
+ "notas_montaje": [
+  "Cuadro 0: el oso ya en pantalla con el texto 'HE BROUGHT A BEAR TO UNIVERSITY'. Sin intro.",
+  "El final ('...famous poets') enlaza con el principio ('A student...') para el bucle."
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "A student once brought a bear to university.",
+   "tts": "A student once brought a bear to university.",
+   "key": "bear",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      -0.2,
+      52.1
+     ],
+     [
+      0.3,
+      52.3
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      -8,
+      49.5
+     ],
+     [
+      3,
+      59
+     ]
+    ],
+    "surface": "dark",
+    "transition": "cut",
+    "points": [
+     {
+      "name": "Cambridge",
+      "label": "Cambridge",
+      "lon": 0.117,
+      "lat": 52.207,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Cambridge, 1807. The college told him: no dogs allowed.",
+   "tts": "Cambridge, eighteen-oh-seven. The college told him: no dogs allowed.",
+   "key": "dogs",
+   "escena": {
+    "type": "date",
+    "year": 1807,
+    "from": 1805,
+    "travel": 0.6,
+    "chip": "Trinity",
+    "surface": "dark",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "But the rules said nothing about bears.",
+   "tts": "But the rules said nothing about bears.",
+   "key": "bears",
+   "escena": {
+    "type": "date",
+    "year": 1807,
+    "from": 1807,
+    "travel": 0.6,
+    "chip": "rules",
+    "surface": "dark",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "So he got one, and kept it at college.",
+   "tts": "So he got one, and kept it at college.",
+   "key": "college",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      -0.2,
+      52.1
+     ],
+     [
+      0.3,
+      52.3
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      -0.2,
+      52.1
+     ],
+     [
+      0.3,
+      52.3
+     ]
+    ],
+    "surface": "blue",
+    "transition": "zoom",
+    "points": [
+     {
+      "name": "Trinity College",
+      "label": "Trinity College",
+      "lon": 0.117,
+      "lat": 52.207,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "He joked it should sit for a fellowship.",
+   "tts": "He joked it should sit for a fellowship.",
+   "key": "fellowship",
+   "escena": {
+    "type": "date",
+    "year": 1807,
+    "from": 1807,
+    "travel": 0.6,
+    "chip": "fellowship",
+    "surface": "dark",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "No one could find a rule to stop him.",
+   "tts": "No one could find a rule to stop him.",
+   "key": "rule",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      -0.2,
+      52.1
+     ],
+     [
+      0.3,
+      52.3
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      -0.2,
+      52.1
+     ],
+     [
+      0.3,
+      52.3
+     ]
+    ],
+    "surface": "dark",
+    "transition": "cut",
+    "points": [
+     {
+      "name": "Cambridge",
+      "label": "Cambridge",
+      "lon": 0.117,
+      "lat": 52.207,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "The student was Lord Byron. One of England's most famous poets.",
+   "tts": "The student was Lord Byron. One of England's most famous poets.",
+   "key": "Byron",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      -0.2,
+      52.1
+     ],
+     [
+      0.3,
+      52.3
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      -8,
+      49.5
+     ],
+     [
+      3,
+      59
+     ]
+    ],
+    "surface": "dark",
+    "transition": "cut",
+    "points": [
+     {
+      "name": "Cambridge",
+      "label": "Cambridge",
+      "lon": 0.117,
+      "lat": 52.207,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  }
+ ]
+}

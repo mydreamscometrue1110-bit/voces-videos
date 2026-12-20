@@ -1,0 +1,232 @@
+{
+ "titulo": "A Pope Put a Corpse on Trial",
+ "tema": "editorial",
+ "formato": "vertical",
+ "tope_caracteres": 480,
+ "pausa_s": 0.2,
+ "musica": {
+  "generar": true,
+  "bajo_voz_db": 17
+ },
+ "sonido": "pro",
+ "fuentes": [
+  "Britannica: Cadaver Synod",
+  "Liutprand of Cremona, Antapodosis (10th century)",
+  "Catholic Encyclopedia: Pope Stephen VI"
+ ],
+ "notas_montaje": [
+  "Cuadro 0: lo más fuerte ya en pantalla (el cadáver con ropa de papa en el trono), con el texto 'A POPE PUT A CORPSE ON TRIAL'. Sin logo ni intro.",
+  "Texto en pantalla = misma promesa que la primera frase hablada (funciona sin sonido).",
+  "Último plano = primer plano, para que el bucle enlace."
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "A pope once put a corpse on trial.",
+   "tts": "A pope once put a corpse on trial.",
+   "key": "corpse",
+   "escena": {
+    "type": "date",
+    "year": 897,
+    "from": 896,
+    "travel": 0.6,
+    "chip": "Rome",
+    "surface": "dark",
+    "transition": "cut"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "In 897, Pope Stephen VI dug up a dead pope, Formosus.",
+   "tts": "In eight ninety-seven, Pope Stephen the Sixth dug up a dead pope, Formosus.",
+   "key": "dug",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      12.3,
+      41.8
+     ],
+     [
+      12.7,
+      42.0
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      -10,
+      35
+     ],
+     [
+      30,
+      58
+     ]
+    ],
+    "surface": "blue",
+    "transition": "zoom",
+    "points": [
+     {
+      "name": "Rome",
+      "label": "Rome",
+      "lon": 12.45,
+      "lat": 41.9,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "He had been buried for nine months.",
+   "tts": "He had been buried for nine months.",
+   "key": "nine",
+   "escena": {
+    "type": "stat",
+    "value": 9,
+    "suffix": " mo",
+    "label": "In the grave",
+    "ring": true,
+    "surface": "dark",
+    "transition": "card",
+    "vscale": 1.0
+   }
+  },
+  {
+   "who": "D",
+   "texto": "They dressed him in papal robes and sat him on a throne.",
+   "tts": "They dressed him in papal robes and sat him on a throne.",
+   "key": "throne",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      12.3,
+      41.8
+     ],
+     [
+      12.7,
+      42.0
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      12.3,
+      41.8
+     ],
+     [
+      12.7,
+      42.0
+     ]
+    ],
+    "surface": "dark",
+    "transition": "cut",
+    "points": [
+     {
+      "name": "Rome",
+      "label": "Rome",
+      "lon": 12.45,
+      "lat": 41.9,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "The verdict: guilty.",
+   "tts": "The verdict: guilty.",
+   "key": "guilty",
+   "escena": {
+    "type": "date",
+    "year": 897,
+    "from": 897,
+    "travel": 0.6,
+    "chip": "verdict",
+    "surface": "dark",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "They cut off his blessing fingers and threw him in the Tiber.",
+   "tts": "They cut off his blessing fingers and threw him in the Tiber.",
+   "key": "Tiber",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      12.3,
+      41.8
+     ],
+     [
+      12.7,
+      42.0
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      12.3,
+      41.8
+     ],
+     [
+      12.7,
+      42.0
+     ]
+    ],
+    "surface": "blue",
+    "transition": "zoom",
+    "points": [
+     {
+      "name": "Tiber",
+      "label": "Tiber",
+      "lon": 12.47,
+      "lat": 41.89,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Months later, Stephen was jailed and strangled.",
+   "tts": "Months later, Stephen was jailed and strangled.",
+   "key": "strangled",
+   "escena": {
+    "type": "date",
+    "year": 897,
+    "from": 897,
+    "travel": 0.6,
+    "chip": "August",
+    "surface": "dark",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "History calls it the Cadaver Synod.",
+   "tts": "History calls it the Cadaver Synod.",
+   "key": "Cadaver",
+   "escena": {
+    "type": "date",
+    "year": 897,
+    "from": 896,
+    "travel": 0.6,
+    "chip": "Rome",
+    "surface": "dark",
+    "transition": "cut"
+   }
+  }
+ ]
+}
