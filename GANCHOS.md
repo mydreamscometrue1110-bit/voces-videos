@@ -29,3 +29,15 @@ Fuentes: fluxnote.io/blog/best-hooks-for-viral-short-form-video (mayo de 2026, c
 ## Cómo saber si funcionó
 
 Para cada Short, en YouTube Studio → Analytics → Content → Shorts, apunta el % de *Stayed to watch* y la duración media vista. Cambia una sola cosa cada vez (solo el gancho, o solo la duración) para saber qué fue lo que funcionó.
+
+## Estilo visual de los Shorts de historia mejor posicionados (2026-12-21)
+
+He mirado las miniaturas de los 18 primeros resultados de YouTube para "history shorts". La búsqueda no devolvió el número de visitas, así que esto indica qué se repite entre lo mejor posicionado, no qué retiene más.
+
+- **Lo más frecuente (~8 de 18): pintura histórica realista y cinematográfica**, generada con IA: luz dramática, una cara en primer plano y detalles de la época.
+- **Muñecos cartoon simples tipo "stickman"** (~4 de 18): personajes redondos, con trazo limpio y fondos planos.
+- **Foto de archivo en blanco y negro con texto encima** (~4 de 18).
+- **Mapas animados** (~2 de 18).
+- **Casi todos llevan texto ENORME en el cuadro 0** con el gancho ("HE SHOT A COLONEL AT 12", "CAN HE LIVE FOREVER?") o un subtítulo grande con una palabra resaltada en color.
+
+Decisión: el Short de Baler pasa a pintura realista cinematográfica, con texto enorme en el cuadro 0. Se inspira en el estilo; no copia imágenes concretas. La versión cartoon del gancho se guarda en `imagenes/cartoon/` para comparar.
