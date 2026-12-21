@@ -1,0 +1,336 @@
+{
+ "titulo": "Defendieron una iglesia 337 días por un país que ya habían vendido",
+ "tema": "editorial",
+ "formato": "vertical",
+ "idioma": "es",
+ "tope_caracteres": 700,
+ "pausa_s": 0.12,
+ "voz": "gratis (ver voz_eleccion.json)",
+ "musica": {
+  "generar": true,
+  "bajo_voz_db": 17
+ },
+ "sonido": "pro",
+ "fuentes": [
+  "Saturnino Martín Cerezo, El sitio de Baler (1904)",
+  "Real Academia de la Historia, DB~e: Saturnino Martín Cerezo",
+  "Britannica: Treaty of Paris (1898)",
+  "Decreto de Emilio Aguinaldo, 30 de junio de 1899"
+ ],
+ "estilo_imagenes": "Ilustración cartoon 2D de colores saturados, personajes con ojos grandes y expresivos, contorno negro grueso, luz dramática; vertical 9:16; nada de texto dentro de la imagen.",
+ "notas_montaje": [
+  "Cuadro 0: la imagen de la línea 0 YA en pantalla, con texto grande 'DEFENDIERON UNA IGLESIA 337 DÍAS' arriba. Sin intro, sin logo.",
+  "Estilo de imagen como el Short del sapo: cartoon expresivo con cara en primer plano. Un corte cada 1,5–2,5 s; zoom lento dentro de cada plano.",
+  "Subtítulos palabra a palabra; la 'key' de cada línea en amarillo.",
+  "Último plano = primer plano (iglesia rodeada), para el bucle."
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "¡Defendieron una iglesia 337 días… por un país que España ya había vendido!",
+   "tts": "¡Defendieron una iglesia trescientos treinta y siete días… por un país que España ya había vendido!",
+   "key": "iglesia",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      121.4,
+      15.65
+     ],
+     [
+      121.65,
+      15.85
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      116,
+      4
+     ],
+     [
+      127,
+      20
+     ]
+    ],
+    "surface": "dark",
+    "transition": "cut",
+    "points": [
+     {
+      "name": "Baler",
+      "label": "Baler",
+      "lon": 121.56,
+      "lat": 15.76,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   },
+   "imagen": "Soldados españoles de 1898 con uniforme de rayadillo y sombrero de paja, asomados con fusiles a las ventanas de una iglesia de piedra en llamas, rodeada de selva; caras sudorosas y desafiantes."
+  },
+  {
+   "who": "D",
+   "texto": "Filipinas, 1898. Unos cincuenta soldados españoles se encierran en la iglesia de Baler.",
+   "tts": "Filipinas, mil ochocientos noventa y ocho. Unos cincuenta soldados españoles se encierran en la iglesia de Baler.",
+   "key": "Baler",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      121.4,
+      15.65
+     ],
+     [
+      121.65,
+      15.85
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      -20,
+      -5
+     ],
+     [
+      140,
+      55
+     ]
+    ],
+    "surface": "blue",
+    "transition": "zoom",
+    "points": [
+     {
+      "name": "Baler",
+      "label": "Baler",
+      "lon": 121.56,
+      "lat": 15.76,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   },
+   "imagen": "Vista aérea cartoon de un pueblo tropical con una iglesia de piedra en el centro y soldados corriendo a meterse dentro."
+  },
+  {
+   "who": "D",
+   "texto": "Fuera, los rebeldes filipinos los rodean.",
+   "tts": "Fuera, los rebeldes filipinos los rodean.",
+   "key": "rodean",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      121.4,
+      15.65
+     ],
+     [
+      121.65,
+      15.85
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      121.4,
+      15.65
+     ],
+     [
+      121.65,
+      15.85
+     ]
+    ],
+    "surface": "dark",
+    "transition": "cut",
+    "points": [
+     {
+      "name": "Baler",
+      "label": "Baler",
+      "lon": 121.56,
+      "lat": 15.76,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   },
+   "imagen": "Siluetas de combatientes filipinos entre la selva de noche, rodeando la iglesia; ojos brillando en la oscuridad."
+  },
+  {
+   "who": "D",
+   "texto": "En diciembre, España vende Filipinas a Estados Unidos por veinte millones de dólares.",
+   "tts": "En diciembre, España vende Filipinas a Estados Unidos por veinte millones de dólares.",
+   "key": "vende",
+   "escena": {
+    "type": "stat",
+    "value": 20,
+    "suffix": " M$",
+    "label": "Tratado de París",
+    "ring": true,
+    "surface": "dark",
+    "transition": "card",
+    "vscale": 1.0
+   },
+   "imagen": "Dos diplomáticos de 1898 en una mesa elegante firmando un tratado; montones de billetes de dólar; mapa de Filipinas sobre la mesa."
+  },
+  {
+   "who": "D",
+   "texto": "¡Pero ellos no se lo creen!",
+   "tts": "¡Pero ellos no se lo creen!",
+   "key": "creen",
+   "escena": {
+    "type": "date",
+    "year": 1898,
+    "from": 1898,
+    "travel": 0.6,
+    "chip": "diciembre",
+    "surface": "dark",
+    "transition": "whip"
+   },
+   "imagen": "Primer plano de un teniente español con bigote, ceja levantada, sonrisa incrédula y brazos cruzados."
+  },
+  {
+   "who": "D",
+   "texto": "Les mandan periódicos, mensajeros, ¡hasta un capitán español! Creen que es una trampa.",
+   "tts": "Les mandan periódicos, mensajeros, ¡hasta un capitán español! Creen que es una trampa.",
+   "key": "trampa",
+   "escena": {
+    "type": "date",
+    "year": 1899,
+    "from": 1898,
+    "travel": 0.6,
+    "chip": "mayo",
+    "surface": "dark",
+    "transition": "whip"
+   },
+   "imagen": "Un oficial español con bandera blanca delante de la iglesia y, en las ventanas, soldados apuntándole con desconfianza."
+  },
+  {
+   "who": "D",
+   "texto": "Pasan hambre. El beriberi los va matando uno a uno.",
+   "tts": "Pasan hambre. El beriberi los va matando uno a uno.",
+   "key": "hambre",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      121.4,
+      15.65
+     ],
+     [
+      121.65,
+      15.85
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      121.4,
+      15.65
+     ],
+     [
+      121.65,
+      15.85
+     ]
+    ],
+    "surface": "dark",
+    "transition": "zoom",
+    "points": [
+     {
+      "name": "Baler",
+      "label": "Baler",
+      "lon": 121.56,
+      "lat": 15.76,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   },
+   "imagen": "Interior oscuro de la iglesia: soldados flacos y agotados apoyados en la pared, cazo vacío, luz entrando por agujeros de bala."
+  },
+  {
+   "who": "D",
+   "texto": "Hasta que el teniente lee una noticia en un periódico… que solo podía ser verdad.",
+   "tts": "Hasta que el teniente lee una noticia en un periódico… que solo podía ser verdad.",
+   "key": "periódico",
+   "escena": {
+    "type": "date",
+    "year": 1899,
+    "from": 1899,
+    "travel": 0.6,
+    "chip": "junio",
+    "surface": "dark",
+    "transition": "whip"
+   },
+   "imagen": "Primer plano del teniente con los ojos muy abiertos leyendo un periódico viejo a la luz de una vela; cara de shock."
+  },
+  {
+   "who": "D",
+   "texto": "Junio de 1899. ¡Por fin se rinden! Solo quedan 33.",
+   "tts": "Junio de mil ochocientos noventa y nueve. ¡Por fin se rinden! Solo quedan treinta y tres.",
+   "key": "rinden",
+   "escena": {
+    "type": "stat",
+    "value": 33,
+    "suffix": "",
+    "label": "supervivientes",
+    "ring": true,
+    "surface": "dark",
+    "transition": "card",
+    "vscale": 1.0
+   },
+   "imagen": "Los soldados salen de la iglesia en fila, delgados y con barba, bajo el sol; filipinos a ambos lados mirándolos con respeto."
+  },
+  {
+   "who": "D",
+   "texto": "Sus enemigos los dejaron volver a casa como amigos. Son los últimos de Filipinas.",
+   "tts": "Sus enemigos los dejaron volver a casa como amigos. Son los últimos de Filipinas.",
+   "key": "últimos",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      121.4,
+      15.65
+     ],
+     [
+      121.65,
+      15.85
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      116,
+      4
+     ],
+     [
+      127,
+      20
+     ]
+    ],
+    "surface": "dark",
+    "transition": "cut",
+    "points": [
+     {
+      "name": "Baler",
+      "label": "Baler",
+      "lon": 121.56,
+      "lat": 15.76,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   },
+   "imagen": "Plano final: la misma iglesia rodeada de selva del primer plano, ahora en silencio al atardecer, con la bandera española aún arriba."
+  }
+ ]
+}
