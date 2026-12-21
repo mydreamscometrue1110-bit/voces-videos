@@ -1,0 +1,107 @@
+{
+ "titulo": "A Pope Put a Corpse on Trial",
+ "miniatura": {
+  "imagen": "stickman pope pointing at a dead pope on a throne",
+  "texto": "GUILTY!"
+ },
+ "idioma": "en",
+ "pausa_s": 0.1,
+ "estilo": "stickman",
+ "gancho_pantalla": [
+  "A POPE PUT",
+  "A CORPSE ON TRIAL"
+ ],
+ "fuentes": [
+  "Britannica: Cadaver Synod",
+  "Liutprand de Cremona, Antapodosis (s. X)",
+  "Catholic Encyclopedia: Pope Stephen VI; Pope Formosus"
+ ],
+ "reglas_aplicadas": [
+  "1.ª frase = lo que promete la miniatura; 2.ª abre una pregunta que se responde al final",
+  "cada 10-15 s un giro nuevo; se abre la siguiente pregunta antes de cerrar la anterior",
+  "una broma propia (el muerto no se defendió muy bien)",
+  "sin anunciar el final; el final enlaza con el principio"
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "In 897, a pope dug up another pope… and put him on trial!",
+   "tts": "In eight ninety-seven, a pope dug up another pope… and put him on trial!",
+   "key": "trial",
+   "escena": "juicio"
+  },
+  {
+   "who": "D",
+   "texto": "And the craziest part isn't the trial. It's what happened to the judge.",
+   "tts": "And the craziest part isn't the trial. It's what happened to the judge.",
+   "key": "judge",
+   "escena": "pregunta"
+  },
+  {
+   "who": "D",
+   "texto": "The dead man was Pope Formosus. He'd been buried for nine months.",
+   "tts": "The dead man was Pope Formosus. He'd been buried for nine months.",
+   "key": "nine",
+   "escena": "tumba"
+  },
+  {
+   "who": "D",
+   "texto": "They dressed the corpse in papal robes… and sat him on the throne.",
+   "tts": "They dressed the corpse in papal robes… and sat him on the throne.",
+   "key": "throne",
+   "escena": "trono"
+  },
+  {
+   "who": "D",
+   "texto": "A deacon answered for him. Spoiler: he didn't defend himself very well.",
+   "tts": "A deacon answered for him. Spoiler: he didn't defend himself very well.",
+   "key": "defend",
+   "escena": "diacono"
+  },
+  {
+   "who": "D",
+   "texto": "The verdict: guilty!",
+   "tts": "The verdict: guilty!",
+   "key": "guilty",
+   "escena": "culpable"
+  },
+  {
+   "who": "D",
+   "texto": "They cut off his blessing fingers… and threw him in the Tiber River.",
+   "tts": "They cut off his blessing fingers… and threw him in the Tiber River.",
+   "key": "Tiber",
+   "escena": "rio"
+  },
+  {
+   "who": "D",
+   "texto": "But Rome took the dead man's side.",
+   "tts": "But Rome took the dead man's side.",
+   "key": "side",
+   "escena": "multitud"
+  },
+  {
+   "who": "D",
+   "texto": "Months later, Pope Stephen was thrown in prison… and strangled!",
+   "tts": "Months later, Pope Stephen was thrown in prison… and strangled!",
+   "key": "prison",
+   "escena": "carcel"
+  },
+  {
+   "who": "D",
+   "texto": "They call it the Cadaver Synod. And it really happened.",
+   "tts": "They call it the Cadaver Synod. And it really happened.",
+   "key": "Cadaver",
+   "escena": "final"
+  }
+ ],
+ "textos_pantalla": {
+  "meses": "9 MONTHS",
+  "culpable": "GUILTY!",
+  "rio": "TIBER RIVER",
+  "final": [
+   "CADAVER",
+   "SYNOD"
+  ],
+  "tumba": "FORMOSUS"
+ }
+}

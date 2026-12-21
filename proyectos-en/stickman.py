@@ -9,7 +9,8 @@ from multiprocessing import Pool
 P=sys.argv[1].rstrip('/'); RAIZ=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FUENTE=f'{RAIZ}/fuentes/Anton-Regular.ttf'; SFX=f'{RAIZ}/sfx/biblioteca'
 W,H,FPS,SS=1080,1920,30,2                     # SS: dibujo a 2x y reduzco (bordes suaves)
-g=json.load(open(f'{P}/guion.json')); L=g['lineas']; VOZ=f'{P}/toma-es.mp3'
+g=json.load(open(f'{P}/guion.json')); L=g['lineas']; IDI=g.get('idioma','es'); VOZ=f'{P}/toma-{IDI}.mp3'
+TX={'meses':'9 MESES','culpable':'¡CULPABLE!','rio':'RÍO TÍBER','final':['SÍNODO','DEL CADÁVER'],'tumba':'FORMOSO'}; TX.update(g.get('textos_pantalla',{}))
 dur=float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',VOZ],capture_output=True,text=True).stdout)
 NF=int(dur*FPS)+FPS//2
 NEGRO=(20,20,24); BLANCO=(255,255,255); AMARILLO=(255,214,0); ROJO=(230,40,40)
@@ -21,7 +22,7 @@ if os.path.exists(cache) and os.path.getmtime(cache)>os.path.getmtime(VOZ): pal=
 else:
     from faster_whisper import WhisperModel
     a16=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',VOZ,'-f','s16le','-ac','1','-ar','16000','-'],capture_output=True).stdout,np.int16).astype(np.float32)/32768
-    seg,_=WhisperModel('small',compute_type='int8').transcribe(a16,language='es',word_timestamps=True)
+    seg,_=WhisperModel('small',compute_type='int8').transcribe(a16,language=IDI,word_timestamps=True)
     oidas=[(w.word.strip(),w.start,w.end) for s in seg for w in s.words]
     guion=[(i,t) for i,l in enumerate(L) for t in l['texto'].replace('…',' … ').split() if norm(t)]
     a=[norm(x[1]) for x in guion]; b=[norm(x[0]) for x in oidas]; tt=[None]*len(guion)
@@ -143,10 +144,10 @@ def esc_pregunta(d,t,l,lt):
 def esc_tumba(d,t,l,lt):
     d.rect((0,0,W,H),(25,30,60),None); d.circ(850,260,90,(245,240,210),None)
     for k in range(25): d.circ((k*137)%W,(k*89)%700,4,(220,220,255),None)
-    d.rect((0,1320,W,H),(60,45,35),None); tumba(d,300,1330,'FORMOSO')
+    d.rect((0,1320,W,H),(60,45,35),None); tumba(d,300,1330,TX['tumba'])
     d.ell((520,1280,1000,1420),(90,65,45),NEGRO,8)
     stick(d,740,1390,1.2,t,'malo',pose='cava',**ESTEBAN); d.line([(880,1180),(980,1450)],14,(120,80,40))
-    d.text((540,420),'9 MESES',170,AMARILLO,16)
+    d.text((540,420),TX['meses'],170,AMARILLO,16)
 def esc_trono(d,t,l,lt):
     fondo_iglesia(d); trono(d,540,1500)
     stick(d,540,1380,1.15,t,muerto=True,sombrero='mitra',ropa=(250,248,240),cara=(190,215,170),pose='sentado')
@@ -165,7 +166,7 @@ def esc_culpable(d,t,l,lt):
     k=t-INI[l]
     if k>0.45:
         e=max(1.0,2.2-(k-0.45)*8)
-        d.text((540,520),'¡CULPABLE!',170*e,ROJO,16)
+        d.text((540,520),TX['culpable'],170*e,ROJO,16)
 def esc_rio(d,t,l,lt):
     d.rect((0,0,W,H),(150,210,240),None); d.circ(160,220,80,(255,230,90),None)
     d.rect((0,1050,W,H),(40,110,190),None)
@@ -173,7 +174,7 @@ def esc_rio(d,t,l,lt):
         y=1100+k*95; d.d.line([(d.S(x),d.S(y+math.sin(x/60+t*3+k)*14)) for x in range(0,W+20,20)],fill=(230,245,255),width=d.S(6))
     k=t-INI[l]; x=200+min(1,k/2.5)*520; y=650+(min(1,k/2.5)**2)*520
     stick(d,x,y,1.0,t,muerto=True,sombrero='mitra',ropa=(250,248,240),cara=(190,215,170),pose='arriba')
-    d.text((540,980),'RÍO TÍBER',110,BLANCO,12)
+    d.text((540,980),TX['rio'],110,BLANCO,12)
 def esc_multitud(d,t,l,lt):
     d.rect((0,0,W,H),(250,150,80),None); d.rect((0,1300,W,H),(150,120,90),None)
     for fila,(yy,ss) in enumerate(((1150,0.75),(1330,0.95),(1520,1.15))):
@@ -190,7 +191,7 @@ def esc_carcel(d,t,l,lt):
     for x in range(90,W,150): d.line([(x,0),(x,1500)],22,(40,40,45))
     d.line([(0,1500),(W,1500)],26,(40,40,45))
 def esc_final(d,t,l,lt):
-    esc_juicio(d,t,l,lt); d.text((540,430),'SÍNODO',170,AMARILLO,16); d.text((540,600),'DEL CADÁVER',120,BLANCO,12)
+    esc_juicio(d,t,l,lt); d.text((540,430),TX['final'][0],170,AMARILLO,16); d.text((540,600),TX['final'][1],120,BLANCO,12)
 ESC={k[4:]:v for k,v in globals().items() if k.startswith('esc_')}
 
 # ---------------- subtítulos ----------------
@@ -221,7 +222,10 @@ def render(n):
     ESC[L[l]['escena']](d,t,l,lt)
     if l==0 and t<FIN[0]:
         e=min(1,0.8+t*1.5); a,b=g['gancho_pantalla']
-        d.text((540,230),a,150*e,AMARILLO,16); d.text((540,400),b,150*e,BLANCO,16)
+        def tam(x,t0=150):
+            while ImageFont.truetype(FUENTE,t0).getlength(x)>960: t0-=4
+            return t0
+        d.text((540,230),a,tam(a)*e,AMARILLO,16); d.text((540,400),b,tam(b)*e,BLANCO,16)
     elif t<dur-0.6 and L[l]['escena'] not in('final','culpable'): subtitulo(d,t)
     im=im.resize((W,H),Image.LANCZOS)
     # cámara: empuje lento por escena + temblor en el veredicto

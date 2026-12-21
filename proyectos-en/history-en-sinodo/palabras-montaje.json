@@ -1,0 +1,638 @@
+[
+ {
+  "linea": 0,
+  "texto": "In",
+  "ini": 0.0,
+  "fin": 0.14
+ },
+ {
+  "linea": 0,
+  "texto": "897,",
+  "ini": 0.14,
+  "fin": 0.88
+ },
+ {
+  "linea": 0,
+  "texto": "a",
+  "ini": 1.38,
+  "fin": 1.58
+ },
+ {
+  "linea": 0,
+  "texto": "pope",
+  "ini": 1.58,
+  "fin": 1.82
+ },
+ {
+  "linea": 0,
+  "texto": "dug",
+  "ini": 1.82,
+  "fin": 2.22
+ },
+ {
+  "linea": 0,
+  "texto": "up",
+  "ini": 2.22,
+  "fin": 2.38
+ },
+ {
+  "linea": 0,
+  "texto": "another",
+  "ini": 2.38,
+  "fin": 2.68
+ },
+ {
+  "linea": 0,
+  "texto": "pope",
+  "ini": 2.68,
+  "fin": 3.02
+ },
+ {
+  "linea": 0,
+  "texto": "and",
+  "ini": 3.02,
+  "fin": 3.4
+ },
+ {
+  "linea": 0,
+  "texto": "put",
+  "ini": 3.4,
+  "fin": 3.6
+ },
+ {
+  "linea": 0,
+  "texto": "him",
+  "ini": 3.6,
+  "fin": 3.72
+ },
+ {
+  "linea": 0,
+  "texto": "on",
+  "ini": 3.72,
+  "fin": 3.84
+ },
+ {
+  "linea": 0,
+  "texto": "trial!",
+  "ini": 3.84,
+  "fin": 4.2
+ },
+ {
+  "linea": 1,
+  "texto": "And",
+  "ini": 4.56,
+  "fin": 4.66
+ },
+ {
+  "linea": 1,
+  "texto": "the",
+  "ini": 4.66,
+  "fin": 4.82
+ },
+ {
+  "linea": 1,
+  "texto": "craziest",
+  "ini": 4.82,
+  "fin": 5.36
+ },
+ {
+  "linea": 1,
+  "texto": "part",
+  "ini": 5.36,
+  "fin": 5.76
+ },
+ {
+  "linea": 1,
+  "texto": "isn't",
+  "ini": 5.76,
+  "fin": 6.26
+ },
+ {
+  "linea": 1,
+  "texto": "the",
+  "ini": 6.26,
+  "fin": 6.36
+ },
+ {
+  "linea": 1,
+  "texto": "trial.",
+  "ini": 6.36,
+  "fin": 6.66
+ },
+ {
+  "linea": 1,
+  "texto": "It's",
+  "ini": 6.92,
+  "fin": 7.08
+ },
+ {
+  "linea": 1,
+  "texto": "what",
+  "ini": 7.08,
+  "fin": 7.22
+ },
+ {
+  "linea": 1,
+  "texto": "happened",
+  "ini": 7.22,
+  "fin": 7.46
+ },
+ {
+  "linea": 1,
+  "texto": "to",
+  "ini": 7.46,
+  "fin": 7.64
+ },
+ {
+  "linea": 1,
+  "texto": "the",
+  "ini": 7.64,
+  "fin": 7.72
+ },
+ {
+  "linea": 1,
+  "texto": "judge.",
+  "ini": 7.72,
+  "fin": 8.02
+ },
+ {
+  "linea": 2,
+  "texto": "The",
+  "ini": 8.32,
+  "fin": 8.48
+ },
+ {
+  "linea": 2,
+  "texto": "dead",
+  "ini": 8.48,
+  "fin": 8.72
+ },
+ {
+  "linea": 2,
+  "texto": "man",
+  "ini": 8.72,
+  "fin": 8.92
+ },
+ {
+  "linea": 2,
+  "texto": "was",
+  "ini": 8.92,
+  "fin": 9.12
+ },
+ {
+  "linea": 2,
+  "texto": "Pope",
+  "ini": 9.12,
+  "fin": 9.38
+ },
+ {
+  "linea": 2,
+  "texto": "Formosus.",
+  "ini": 9.38,
+  "fin": 10.04
+ },
+ {
+  "linea": 2,
+  "texto": "He'd",
+  "ini": 10.38,
+  "fin": 10.58
+ },
+ {
+  "linea": 2,
+  "texto": "been",
+  "ini": 10.58,
+  "fin": 10.7
+ },
+ {
+  "linea": 2,
+  "texto": "buried",
+  "ini": 10.7,
+  "fin": 11.0
+ },
+ {
+  "linea": 2,
+  "texto": "for",
+  "ini": 11.0,
+  "fin": 11.22
+ },
+ {
+  "linea": 2,
+  "texto": "nine",
+  "ini": 11.22,
+  "fin": 11.46
+ },
+ {
+  "linea": 2,
+  "texto": "months.",
+  "ini": 11.46,
+  "fin": 11.82
+ },
+ {
+  "linea": 3,
+  "texto": "They",
+  "ini": 12.24,
+  "fin": 12.34
+ },
+ {
+  "linea": 3,
+  "texto": "dressed",
+  "ini": 12.34,
+  "fin": 12.7
+ },
+ {
+  "linea": 3,
+  "texto": "the",
+  "ini": 12.7,
+  "fin": 12.9
+ },
+ {
+  "linea": 3,
+  "texto": "corpse",
+  "ini": 12.9,
+  "fin": 13.16
+ },
+ {
+  "linea": 3,
+  "texto": "in",
+  "ini": 13.16,
+  "fin": 13.36
+ },
+ {
+  "linea": 3,
+  "texto": "papal",
+  "ini": 13.36,
+  "fin": 13.74
+ },
+ {
+  "linea": 3,
+  "texto": "robes",
+  "ini": 13.74,
+  "fin": 14.24
+ },
+ {
+  "linea": 3,
+  "texto": "and",
+  "ini": 14.24,
+  "fin": 14.56
+ },
+ {
+  "linea": 3,
+  "texto": "sat",
+  "ini": 14.56,
+  "fin": 14.84
+ },
+ {
+  "linea": 3,
+  "texto": "him",
+  "ini": 14.84,
+  "fin": 15.04
+ },
+ {
+  "linea": 3,
+  "texto": "on",
+  "ini": 15.04,
+  "fin": 15.18
+ },
+ {
+  "linea": 3,
+  "texto": "the",
+  "ini": 15.18,
+  "fin": 15.34
+ },
+ {
+  "linea": 3,
+  "texto": "throne.",
+  "ini": 15.34,
+  "fin": 15.68
+ },
+ {
+  "linea": 4,
+  "texto": "A",
+  "ini": 16.06,
+  "fin": 16.18
+ },
+ {
+  "linea": 4,
+  "texto": "deacon",
+  "ini": 16.18,
+  "fin": 16.62
+ },
+ {
+  "linea": 4,
+  "texto": "answered",
+  "ini": 16.62,
+  "fin": 17.1
+ },
+ {
+  "linea": 4,
+  "texto": "for",
+  "ini": 17.1,
+  "fin": 17.42
+ },
+ {
+  "linea": 4,
+  "texto": "him.",
+  "ini": 17.42,
+  "fin": 17.62
+ },
+ {
+  "linea": 4,
+  "texto": "Spoiler:",
+  "ini": 17.9,
+  "fin": 18.34
+ },
+ {
+  "linea": 4,
+  "texto": "he",
+  "ini": 18.62,
+  "fin": 18.7
+ },
+ {
+  "linea": 4,
+  "texto": "didn't",
+  "ini": 18.7,
+  "fin": 18.92
+ },
+ {
+  "linea": 4,
+  "texto": "defend",
+  "ini": 18.92,
+  "fin": 19.28
+ },
+ {
+  "linea": 4,
+  "texto": "himself",
+  "ini": 19.28,
+  "fin": 19.76
+ },
+ {
+  "linea": 4,
+  "texto": "very",
+  "ini": 19.76,
+  "fin": 20.1
+ },
+ {
+  "linea": 4,
+  "texto": "well.",
+  "ini": 20.1,
+  "fin": 20.44
+ },
+ {
+  "linea": 5,
+  "texto": "The",
+  "ini": 20.72,
+  "fin": 20.82
+ },
+ {
+  "linea": 5,
+  "texto": "verdict:",
+  "ini": 20.82,
+  "fin": 21.16
+ },
+ {
+  "linea": 5,
+  "texto": "guilty!",
+  "ini": 21.52,
+  "fin": 21.88
+ },
+ {
+  "linea": 6,
+  "texto": "They",
+  "ini": 22.26,
+  "fin": 22.44
+ },
+ {
+  "linea": 6,
+  "texto": "cut",
+  "ini": 22.44,
+  "fin": 22.7
+ },
+ {
+  "linea": 6,
+  "texto": "off",
+  "ini": 22.7,
+  "fin": 22.88
+ },
+ {
+  "linea": 6,
+  "texto": "his",
+  "ini": 22.88,
+  "fin": 23.02
+ },
+ {
+  "linea": 6,
+  "texto": "blessing",
+  "ini": 23.02,
+  "fin": 23.36
+ },
+ {
+  "linea": 6,
+  "texto": "fingers",
+  "ini": 23.36,
+  "fin": 23.8
+ },
+ {
+  "linea": 6,
+  "texto": "and",
+  "ini": 23.8,
+  "fin": 24.24
+ },
+ {
+  "linea": 6,
+  "texto": "threw",
+  "ini": 24.24,
+  "fin": 24.54
+ },
+ {
+  "linea": 6,
+  "texto": "him",
+  "ini": 24.54,
+  "fin": 24.8
+ },
+ {
+  "linea": 6,
+  "texto": "in",
+  "ini": 24.8,
+  "fin": 24.96
+ },
+ {
+  "linea": 6,
+  "texto": "the",
+  "ini": 24.96,
+  "fin": 25.06
+ },
+ {
+  "linea": 6,
+  "texto": "Tiber",
+  "ini": 25.06,
+  "fin": 25.42
+ },
+ {
+  "linea": 6,
+  "texto": "River.",
+  "ini": 25.42,
+  "fin": 25.76
+ },
+ {
+  "linea": 7,
+  "texto": "But",
+  "ini": 26.06,
+  "fin": 26.18
+ },
+ {
+  "linea": 7,
+  "texto": "Rome",
+  "ini": 26.18,
+  "fin": 26.64
+ },
+ {
+  "linea": 7,
+  "texto": "took",
+  "ini": 26.64,
+  "fin": 27.0
+ },
+ {
+  "linea": 7,
+  "texto": "the",
+  "ini": 27.0,
+  "fin": 27.26
+ },
+ {
+  "linea": 7,
+  "texto": "dead",
+  "ini": 27.26,
+  "fin": 27.48
+ },
+ {
+  "linea": 7,
+  "texto": "man's",
+  "ini": 27.48,
+  "fin": 27.9
+ },
+ {
+  "linea": 7,
+  "texto": "side.",
+  "ini": 27.9,
+  "fin": 28.18
+ },
+ {
+  "linea": 8,
+  "texto": "Months",
+  "ini": 28.18,
+  "fin": 29.06
+ },
+ {
+  "linea": 8,
+  "texto": "later,",
+  "ini": 29.06,
+  "fin": 29.24
+ },
+ {
+  "linea": 8,
+  "texto": "Pope",
+  "ini": 29.38,
+  "fin": 29.56
+ },
+ {
+  "linea": 8,
+  "texto": "Stephen",
+  "ini": 29.56,
+  "fin": 30.04
+ },
+ {
+  "linea": 8,
+  "texto": "was",
+  "ini": 30.04,
+  "fin": 30.32
+ },
+ {
+  "linea": 8,
+  "texto": "thrown",
+  "ini": 30.32,
+  "fin": 30.72
+ },
+ {
+  "linea": 8,
+  "texto": "in",
+  "ini": 30.72,
+  "fin": 31.02
+ },
+ {
+  "linea": 8,
+  "texto": "prison",
+  "ini": 31.02,
+  "fin": 31.4
+ },
+ {
+  "linea": 8,
+  "texto": "and",
+  "ini": 31.4,
+  "fin": 31.92
+ },
+ {
+  "linea": 8,
+  "texto": "strangled!",
+  "ini": 31.92,
+  "fin": 33.0
+ },
+ {
+  "linea": 9,
+  "texto": "They",
+  "ini": 33.24,
+  "fin": 33.46
+ },
+ {
+  "linea": 9,
+  "texto": "call",
+  "ini": 33.46,
+  "fin": 33.84
+ },
+ {
+  "linea": 9,
+  "texto": "it",
+  "ini": 33.84,
+  "fin": 34.04
+ },
+ {
+  "linea": 9,
+  "texto": "the",
+  "ini": 34.04,
+  "fin": 34.16
+ },
+ {
+  "linea": 9,
+  "texto": "Cadaver",
+  "ini": 34.16,
+  "fin": 34.76
+ },
+ {
+  "linea": 9,
+  "texto": "Synod.",
+  "ini": 34.76,
+  "fin": 35.28
+ },
+ {
+  "linea": 9,
+  "texto": "And",
+  "ini": 35.34,
+  "fin": 35.44
+ },
+ {
+  "linea": 9,
+  "texto": "it",
+  "ini": 35.44,
+  "fin": 35.54
+ },
+ {
+  "linea": 9,
+  "texto": "really",
+  "ini": 35.54,
+  "fin": 35.92
+ },
+ {
+  "linea": 9,
+  "texto": "happened.",
+  "ini": 35.92,
+  "fin": 36.36
+ }
+]
