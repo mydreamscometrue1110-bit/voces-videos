@@ -103,5 +103,13 @@
    "SYNOD"
   ],
   "tumba": "FORMOSUS"
+ },
+ "fondos": {
+  "iglesia": "interior of a medieval basilica, stone columns, golden altar, stained glass windows, red carpet",
+  "cementerio": "medieval graveyard at night, full moon, old tombstones, dead tree, blue fog",
+  "rio": "ancient Rome river Tiber, stone bridge, terracotta buildings, sunny day, blue water",
+  "calle": "medieval Rome street at sunset, orange sky, old houses, cobblestones",
+  "mazmorra": "dark medieval dungeon prison cell, stone walls, iron chains, torch light",
+  "noche": "dark purple night sky over medieval Rome rooftops, stars"
  }
 }
