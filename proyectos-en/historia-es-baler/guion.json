@@ -17,7 +17,7 @@
   "Britannica: Treaty of Paris (1898)",
   "Decreto de Emilio Aguinaldo, 30 de junio de 1899"
  ],
- "estilo_imagenes": "Cinematic hyper-detailed realistic historical painting, like a film still: dramatic chiaroscuro lighting, warm firelight and deep shadows, shallow depth of field, close-up on an expressive human face in the upper half of the frame, period-accurate details. Vertical 9:16. No text, no letters. Soldiers always wear 1898 Spanish rayadillo pinstriped uniforms and straw hats: never camouflage, never modern helmets.",
+ "estilo_imagenes": "Cinematic hyper-detailed realistic historical painting, like a film still: dramatic chiaroscuro lighting, warm firelight and deep shadows, shallow depth of field, close-up on an expressive human face in the upper half of the frame, period-accurate details. Vertical 9:16. No text, no letters. Soldiers always wear 1898 Spanish rayadillo pinstriped uniforms and straw hats: never camouflage, never modern helmets. Absolutely no steel helmets, no modern rifles or machine guns, no camouflage: 1898 only, Mauser bolt-action rifles and machetes.",
  "notas_montaje": [
   "Cuadro 0: la imagen de la línea 0 YA en pantalla, con texto ENORME arriba en dos líneas: '337 DÍAS' (amarillo) / 'DEFENDIENDO UNA IGLESIA' (blanco), con contorno negro. Sin intro, sin logo.",
   "Estilo de imagen: pintura histórica realista y cinematográfica (el estilo más repetido entre los Shorts de historia mejor posicionados), con cara en primer plano. Un corte cada 1,5–2,5 s y zoom lento (Ken Burns) dentro de cada plano.",
@@ -68,7 +68,8 @@
      }
     ]
    },
-   "imagen": "Soldados españoles de 1898 con uniforme de rayadillo y sombrero de paja, asomados con fusiles a las ventanas de una iglesia de piedra en llamas, rodeada de selva; caras sudorosas y desafiantes."
+   "imagen": "Soldados españoles de 1898 con uniforme de rayadillo y sombrero de paja, asomados con fusiles a las ventanas de una iglesia de piedra en llamas, rodeada de selva; caras sudorosas y desafiantes.",
+   "imagen_corta": "close-up of a sweaty furious Spanish soldier, 1898, straw hat, aiming a rifle from the window of a burning stone church, jungle night, firelight"
   },
   {
    "who": "D",
@@ -113,7 +114,8 @@
      }
     ]
    },
-   "imagen": "Vista aérea cartoon de un pueblo tropical con una iglesia de piedra en el centro y soldados corriendo a meterse dentro."
+   "imagen": "Vista aérea cartoon de un pueblo tropical con una iglesia de piedra en el centro y soldados corriendo a meterse dentro.",
+   "imagen_corta": "Spanish colonial soldiers, 1898, straw hats, running into an old stone church in a tropical village, dust, golden hour"
   },
   {
    "who": "D",
@@ -158,7 +160,8 @@
      }
     ]
    },
-   "imagen": "Siluetas de combatientes filipinos entre la selva de noche, rodeando la iglesia; ojos brillando en la oscuridad."
+   "imagen": "Filipino revolutionaries of 1898 in white cotton shirts and straw salakot hats, holding machetes (bolos) and old rifles, crouching in the dark jungle at night, faces lit by torchlight, watching a distant stone church.",
+   "imagen_corta": "Filipino revolutionaries 1898, white shirts, salakot hats, machetes, hiding in dark jungle at night, torchlight on faces"
   },
   {
    "who": "D",
@@ -175,7 +178,8 @@
     "transition": "card",
     "vscale": 1.0
    },
-   "imagen": "Dos diplomáticos de 1898 en una mesa elegante firmando un tratado; montones de billetes de dólar; mapa de Filipinas sobre la mesa."
+   "imagen": "Dos diplomáticos de 1898 en una mesa elegante firmando un tratado; montones de billetes de dólar; mapa de Filipinas sobre la mesa.",
+   "imagen_corta": "two 19th century diplomats in black frock coats signing a treaty at a candlelit table, piles of money, map"
   },
   {
    "who": "D",
@@ -191,7 +195,9 @@
     "surface": "dark",
     "transition": "whip"
    },
-   "imagen": "Primer plano de un teniente español con bigote, ceja levantada, sonrisa incrédula y brazos cruzados."
+   "imagen": "Primer plano de un teniente español con bigote, ceja levantada, sonrisa incrédula y brazos cruzados.",
+   "golpe": true,
+   "imagen_corta": "close-up portrait of a Spanish lieutenant in 1898, wide straw boater hat, thick black moustache, smirking in disbelief, arms crossed, candlelit stone church interior, alone"
   },
   {
    "who": "D",
@@ -207,7 +213,8 @@
     "surface": "dark",
     "transition": "whip"
    },
-   "imagen": "Un oficial español con bandera blanca delante de la iglesia y, en las ventanas, soldados apuntándole con desconfianza."
+   "imagen": "Un oficial español con bandera blanca delante de la iglesia y, en las ventanas, soldados apuntándole con desconfianza.",
+   "imagen_corta": "Spanish officer holding a white flag in front of a stone church, soldiers aiming rifles from the windows, tense, dusk"
   },
   {
    "who": "D",
@@ -252,7 +259,8 @@
      }
     ]
    },
-   "imagen": "Interior oscuro de la iglesia: soldados flacos y agotados apoyados en la pared, cazo vacío, luz entrando por agujeros de bala."
+   "imagen": "Interior oscuro de la iglesia: soldados flacos y agotados apoyados en la pared, cazo vacío, luz entrando por agujeros de bala.",
+   "imagen_corta": "gaunt exhausted soldiers in khaki tropical uniforms and straw hats sitting against the wall inside a dark ruined stone church, one holds an empty tin cup, beams of light through holes in the wall, 1898"
   },
   {
    "who": "D",
@@ -268,7 +276,8 @@
     "surface": "dark",
     "transition": "whip"
    },
-   "imagen": "Primer plano del teniente con los ojos muy abiertos leyendo un periódico viejo a la luz de una vela; cara de shock."
+   "imagen": "Primer plano del teniente con los ojos muy abiertos leyendo un periódico viejo a la luz de una vela; cara de shock.",
+   "imagen_corta": "close-up of a shocked Spanish lieutenant 1898 reading an old newspaper by candlelight, wide eyes, dark room"
   },
   {
    "who": "D",
@@ -285,7 +294,9 @@
     "transition": "card",
     "vscale": 1.0
    },
-   "imagen": "Los soldados salen de la iglesia en fila, delgados y con barba, bajo el sol; filipinos a ambos lados mirándolos con respeto."
+   "imagen": "Los soldados salen de la iglesia en fila, delgados y con barba, bajo el sol; filipinos a ambos lados mirándolos con respeto.",
+   "golpe": true,
+   "imagen_corta": "thin bearded Spanish soldiers 1898 walking out of a ruined stone church in a line, bright sun, villagers watching"
   },
   {
    "who": "D",
@@ -330,7 +341,12 @@
      }
     ]
    },
-   "imagen": "Plano final: la misma iglesia rodeada de selva del primer plano, ahora en silencio al atardecer, con la bandera española aún arriba."
+   "imagen": "Plano final: la misma iglesia rodeada de selva del primer plano, ahora en silencio al atardecer, con la bandera española aún arriba.",
+   "imagen_corta": "old stone church in the tropical jungle at sunset, Spanish flag on the bell tower, smoke, silence"
   }
+ ],
+ "gancho_pantalla": [
+  "337 DÍAS",
+  "DEFENDIENDO UNA IGLESIA"
  ]
 }

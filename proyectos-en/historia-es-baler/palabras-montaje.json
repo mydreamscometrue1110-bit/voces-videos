@@ -1,0 +1,680 @@
+[
+ {
+  "linea": 0,
+  "texto": "¡Defendieron",
+  "ini": 0.0,
+  "fin": 0.46
+ },
+ {
+  "linea": 0,
+  "texto": "una",
+  "ini": 0.46,
+  "fin": 0.66
+ },
+ {
+  "linea": 0,
+  "texto": "iglesia",
+  "ini": 0.66,
+  "fin": 0.92
+ },
+ {
+  "linea": 0,
+  "texto": "337",
+  "ini": 1.1,
+  "fin": 2.12
+ },
+ {
+  "linea": 0,
+  "texto": "días",
+  "ini": 2.12,
+  "fin": 2.44
+ },
+ {
+  "linea": 0,
+  "texto": "por",
+  "ini": 2.78,
+  "fin": 2.86
+ },
+ {
+  "linea": 0,
+  "texto": "un",
+  "ini": 2.86,
+  "fin": 2.98
+ },
+ {
+  "linea": 0,
+  "texto": "país",
+  "ini": 2.98,
+  "fin": 3.22
+ },
+ {
+  "linea": 0,
+  "texto": "que",
+  "ini": 3.22,
+  "fin": 3.4
+ },
+ {
+  "linea": 0,
+  "texto": "España",
+  "ini": 3.4,
+  "fin": 3.74
+ },
+ {
+  "linea": 0,
+  "texto": "ya",
+  "ini": 3.74,
+  "fin": 3.98
+ },
+ {
+  "linea": 0,
+  "texto": "había",
+  "ini": 3.98,
+  "fin": 4.2
+ },
+ {
+  "linea": 0,
+  "texto": "vendido!",
+  "ini": 4.2,
+  "fin": 4.64
+ },
+ {
+  "linea": 1,
+  "texto": "Filipinas,",
+  "ini": 4.8,
+  "fin": 5.24
+ },
+ {
+  "linea": 1,
+  "texto": "1898.",
+  "ini": 5.54,
+  "fin": 6.7
+ },
+ {
+  "linea": 1,
+  "texto": "Unos",
+  "ini": 7.46,
+  "fin": 7.7
+ },
+ {
+  "linea": 1,
+  "texto": "cincuenta",
+  "ini": 7.83,
+  "fin": 7.96
+ },
+ {
+  "linea": 1,
+  "texto": "soldados",
+  "ini": 7.96,
+  "fin": 8.56
+ },
+ {
+  "linea": 1,
+  "texto": "españoles",
+  "ini": 8.56,
+  "fin": 9.18
+ },
+ {
+  "linea": 1,
+  "texto": "se",
+  "ini": 9.18,
+  "fin": 9.4
+ },
+ {
+  "linea": 1,
+  "texto": "encierran",
+  "ini": 9.4,
+  "fin": 9.82
+ },
+ {
+  "linea": 1,
+  "texto": "en",
+  "ini": 9.82,
+  "fin": 9.92
+ },
+ {
+  "linea": 1,
+  "texto": "la",
+  "ini": 9.92,
+  "fin": 10.0
+ },
+ {
+  "linea": 1,
+  "texto": "iglesia",
+  "ini": 10.0,
+  "fin": 10.3
+ },
+ {
+  "linea": 1,
+  "texto": "de",
+  "ini": 10.5,
+  "fin": 10.7
+ },
+ {
+  "linea": 1,
+  "texto": "Baler.",
+  "ini": 10.7,
+  "fin": 10.9
+ },
+ {
+  "linea": 2,
+  "texto": "Fuera,",
+  "ini": 10.9,
+  "fin": 11.16
+ },
+ {
+  "linea": 2,
+  "texto": "los",
+  "ini": 11.62,
+  "fin": 11.72
+ },
+ {
+  "linea": 2,
+  "texto": "rebeldes",
+  "ini": 11.72,
+  "fin": 12.06
+ },
+ {
+  "linea": 2,
+  "texto": "filipinos",
+  "ini": 12.06,
+  "fin": 12.54
+ },
+ {
+  "linea": 2,
+  "texto": "los",
+  "ini": 12.54,
+  "fin": 12.74
+ },
+ {
+  "linea": 2,
+  "texto": "rodean.",
+  "ini": 12.74,
+  "fin": 13.2
+ },
+ {
+  "linea": 3,
+  "texto": "En",
+  "ini": 13.42,
+  "fin": 13.54
+ },
+ {
+  "linea": 3,
+  "texto": "diciembre,",
+  "ini": 13.54,
+  "fin": 14.08
+ },
+ {
+  "linea": 3,
+  "texto": "España",
+  "ini": 14.34,
+  "fin": 14.76
+ },
+ {
+  "linea": 3,
+  "texto": "vende",
+  "ini": 14.76,
+  "fin": 15.08
+ },
+ {
+  "linea": 3,
+  "texto": "Filipinas",
+  "ini": 15.08,
+  "fin": 15.68
+ },
+ {
+  "linea": 3,
+  "texto": "a",
+  "ini": 15.68,
+  "fin": 15.86
+ },
+ {
+  "linea": 3,
+  "texto": "Estados",
+  "ini": 15.86,
+  "fin": 16.2
+ },
+ {
+  "linea": 3,
+  "texto": "Unidos",
+  "ini": 16.2,
+  "fin": 16.6
+ },
+ {
+  "linea": 3,
+  "texto": "por",
+  "ini": 16.6,
+  "fin": 16.9
+ },
+ {
+  "linea": 3,
+  "texto": "veinte",
+  "ini": 17.05,
+  "fin": 17.2
+ },
+ {
+  "linea": 3,
+  "texto": "millones",
+  "ini": 17.2,
+  "fin": 17.56
+ },
+ {
+  "linea": 3,
+  "texto": "de",
+  "ini": 17.56,
+  "fin": 17.74
+ },
+ {
+  "linea": 3,
+  "texto": "dólares.",
+  "ini": 17.74,
+  "fin": 18.04
+ },
+ {
+  "linea": 4,
+  "texto": "¡Pero",
+  "ini": 18.3,
+  "fin": 18.52
+ },
+ {
+  "linea": 4,
+  "texto": "ellos",
+  "ini": 18.52,
+  "fin": 18.74
+ },
+ {
+  "linea": 4,
+  "texto": "no",
+  "ini": 18.74,
+  "fin": 19.0
+ },
+ {
+  "linea": 4,
+  "texto": "se",
+  "ini": 19.0,
+  "fin": 19.14
+ },
+ {
+  "linea": 4,
+  "texto": "lo",
+  "ini": 19.14,
+  "fin": 19.26
+ },
+ {
+  "linea": 4,
+  "texto": "creen!",
+  "ini": 19.26,
+  "fin": 19.58
+ },
+ {
+  "linea": 5,
+  "texto": "Les",
+  "ini": 19.76,
+  "fin": 19.88
+ },
+ {
+  "linea": 5,
+  "texto": "mandan",
+  "ini": 19.88,
+  "fin": 20.18
+ },
+ {
+  "linea": 5,
+  "texto": "periódicos,",
+  "ini": 20.18,
+  "fin": 20.78
+ },
+ {
+  "linea": 5,
+  "texto": "mensajeros,",
+  "ini": 20.94,
+  "fin": 21.44
+ },
+ {
+  "linea": 5,
+  "texto": "¡hasta",
+  "ini": 21.74,
+  "fin": 22.02
+ },
+ {
+  "linea": 5,
+  "texto": "un",
+  "ini": 22.05,
+  "fin": 22.08
+ },
+ {
+  "linea": 5,
+  "texto": "capitán",
+  "ini": 22.08,
+  "fin": 22.5
+ },
+ {
+  "linea": 5,
+  "texto": "español!",
+  "ini": 22.5,
+  "fin": 22.92
+ },
+ {
+  "linea": 5,
+  "texto": "Creen",
+  "ini": 23.24,
+  "fin": 23.46
+ },
+ {
+  "linea": 5,
+  "texto": "que",
+  "ini": 23.46,
+  "fin": 23.56
+ },
+ {
+  "linea": 5,
+  "texto": "es",
+  "ini": 23.56,
+  "fin": 23.68
+ },
+ {
+  "linea": 5,
+  "texto": "una",
+  "ini": 23.68,
+  "fin": 23.8
+ },
+ {
+  "linea": 5,
+  "texto": "trampa.",
+  "ini": 23.8,
+  "fin": 24.2
+ },
+ {
+  "linea": 6,
+  "texto": "Pasan",
+  "ini": 24.86,
+  "fin": 25.44
+ },
+ {
+  "linea": 6,
+  "texto": "hambre.",
+  "ini": 25.44,
+  "fin": 25.7
+ },
+ {
+  "linea": 6,
+  "texto": "El",
+  "ini": 25.7,
+  "fin": 26.22
+ },
+ {
+  "linea": 6,
+  "texto": "beriberi",
+  "ini": 26.22,
+  "fin": 26.76
+ },
+ {
+  "linea": 6,
+  "texto": "los",
+  "ini": 26.76,
+  "fin": 26.9
+ },
+ {
+  "linea": 6,
+  "texto": "va",
+  "ini": 26.9,
+  "fin": 27.08
+ },
+ {
+  "linea": 6,
+  "texto": "matando",
+  "ini": 27.08,
+  "fin": 27.56
+ },
+ {
+  "linea": 6,
+  "texto": "uno",
+  "ini": 27.56,
+  "fin": 27.76
+ },
+ {
+  "linea": 6,
+  "texto": "a",
+  "ini": 27.76,
+  "fin": 27.9
+ },
+ {
+  "linea": 6,
+  "texto": "uno.",
+  "ini": 27.9,
+  "fin": 28.2
+ },
+ {
+  "linea": 7,
+  "texto": "Hasta",
+  "ini": 28.32,
+  "fin": 28.56
+ },
+ {
+  "linea": 7,
+  "texto": "que",
+  "ini": 28.56,
+  "fin": 28.74
+ },
+ {
+  "linea": 7,
+  "texto": "el",
+  "ini": 28.74,
+  "fin": 28.86
+ },
+ {
+  "linea": 7,
+  "texto": "teniente",
+  "ini": 28.86,
+  "fin": 29.26
+ },
+ {
+  "linea": 7,
+  "texto": "lee",
+  "ini": 29.26,
+  "fin": 29.5
+ },
+ {
+  "linea": 7,
+  "texto": "una",
+  "ini": 29.5,
+  "fin": 29.68
+ },
+ {
+  "linea": 7,
+  "texto": "noticia",
+  "ini": 29.68,
+  "fin": 30.12
+ },
+ {
+  "linea": 7,
+  "texto": "en",
+  "ini": 30.12,
+  "fin": 30.24
+ },
+ {
+  "linea": 7,
+  "texto": "un",
+  "ini": 30.24,
+  "fin": 30.32
+ },
+ {
+  "linea": 7,
+  "texto": "periódico",
+  "ini": 30.32,
+  "fin": 30.96
+ },
+ {
+  "linea": 7,
+  "texto": "que",
+  "ini": 31.16,
+  "fin": 31.28
+ },
+ {
+  "linea": 7,
+  "texto": "solo",
+  "ini": 31.28,
+  "fin": 31.52
+ },
+ {
+  "linea": 7,
+  "texto": "podía",
+  "ini": 31.52,
+  "fin": 31.82
+ },
+ {
+  "linea": 7,
+  "texto": "ser",
+  "ini": 31.82,
+  "fin": 32.06
+ },
+ {
+  "linea": 7,
+  "texto": "verdad.",
+  "ini": 32.06,
+  "fin": 32.36
+ },
+ {
+  "linea": 8,
+  "texto": "Junio",
+  "ini": 32.58,
+  "fin": 32.9
+ },
+ {
+  "linea": 8,
+  "texto": "de",
+  "ini": 32.9,
+  "fin": 33.02
+ },
+ {
+  "linea": 8,
+  "texto": "1899.",
+  "ini": 33.02,
+  "fin": 34.16
+ },
+ {
+  "linea": 8,
+  "texto": "¡Por",
+  "ini": 34.56,
+  "fin": 34.78
+ },
+ {
+  "linea": 8,
+  "texto": "fin",
+  "ini": 34.78,
+  "fin": 34.98
+ },
+ {
+  "linea": 8,
+  "texto": "se",
+  "ini": 34.98,
+  "fin": 35.12
+ },
+ {
+  "linea": 8,
+  "texto": "rinden!",
+  "ini": 35.12,
+  "fin": 35.52
+ },
+ {
+  "linea": 8,
+  "texto": "Solo",
+  "ini": 35.8,
+  "fin": 36.16
+ },
+ {
+  "linea": 8,
+  "texto": "quedan",
+  "ini": 36.16,
+  "fin": 36.44
+ },
+ {
+  "linea": 8,
+  "texto": "33.",
+  "ini": 36.44,
+  "fin": 36.72
+ },
+ {
+  "linea": 9,
+  "texto": "Sus",
+  "ini": 37.38,
+  "fin": 37.5
+ },
+ {
+  "linea": 9,
+  "texto": "enemigos",
+  "ini": 37.5,
+  "fin": 37.98
+ },
+ {
+  "linea": 9,
+  "texto": "los",
+  "ini": 37.98,
+  "fin": 38.2
+ },
+ {
+  "linea": 9,
+  "texto": "dejaron",
+  "ini": 38.2,
+  "fin": 38.6
+ },
+ {
+  "linea": 9,
+  "texto": "volver",
+  "ini": 38.6,
+  "fin": 38.8
+ },
+ {
+  "linea": 9,
+  "texto": "a",
+  "ini": 38.8,
+  "fin": 38.98
+ },
+ {
+  "linea": 9,
+  "texto": "casa",
+  "ini": 38.98,
+  "fin": 39.2
+ },
+ {
+  "linea": 9,
+  "texto": "como",
+  "ini": 39.2,
+  "fin": 39.44
+ },
+ {
+  "linea": 9,
+  "texto": "amigos.",
+  "ini": 39.44,
+  "fin": 39.72
+ },
+ {
+  "linea": 9,
+  "texto": "Son",
+  "ini": 40.12,
+  "fin": 40.32
+ },
+ {
+  "linea": 9,
+  "texto": "los",
+  "ini": 40.32,
+  "fin": 40.48
+ },
+ {
+  "linea": 9,
+  "texto": "últimos",
+  "ini": 40.48,
+  "fin": 40.84
+ },
+ {
+  "linea": 9,
+  "texto": "de",
+  "ini": 40.84,
+  "fin": 41.06
+ },
+ {
+  "linea": 9,
+  "texto": "Filipinas.",
+  "ini": 41.06,
+  "fin": 41.56
+ }
+]
