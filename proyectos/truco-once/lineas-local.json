@@ -1,0 +1,50 @@
+[
+ {
+  "i": 1,
+  "ini": 0.25,
+  "fin": 6.147732426303855,
+  "texto": "¿Cuántos años tenías cuando descubriste que puedes multiplicar cualquier número por once en dos segundos?"
+ },
+ {
+  "i": 2,
+  "ini": 6.4977324263038545,
+  "fin": 8.017278911564626,
+  "texto": "Cincuenta y tres por once."
+ },
+ {
+  "i": 3,
+  "ini": 8.267278911564626,
+  "fin": 10.998390022675737,
+  "texto": "Separa las dos cifras: cinco y tres."
+ },
+ {
+  "i": 4,
+  "ini": 11.248390022675737,
+  "fin": 13.749750566893425,
+  "texto": "Súmalas: cinco más tres, ocho."
+ },
+ {
+  "i": 5,
+  "ini": 13.999750566893425,
+  "fin": 16.796802721088437,
+  "texto": "Pon el ocho en medio: quinientos ochenta y tres."
+ },
+ {
+  "i": 6,
+  "ini": 17.096802721088437,
+  "fin": 17.623424036281182,
+  "texto": "Listo."
+ },
+ {
+  "i": 7,
+  "ini": 18.07342403628118,
+  "fin": 23.12498866213152,
+  "texto": "¿Por qué funciona? Porque once es diez más uno: quinientos treinta más cincuenta y tres."
+ },
+ {
+  "i": 8,
+  "ini": 23.474988662131523,
+  "fin": 27.619931972789118,
+  "texto": "Ahora tú: ¿cuánto es setenta y dos por once? Te leo en comentarios."
+ }
+]

@@ -1,0 +1,13 @@
+{
+ "desfase": 0.0,
+ "cola": 0.9,
+ "arreglos": {"0": "¿Cuántos", "1": "años", "25": "Súmalas:", "26": "", "17": "11.", "21": "cifras:", "35": "medio:", "51": "tú:"},
+ "acentos": [37],
+ "frases": [[0, 6], [7, 14], [15, 17], [18, 24], [25, 30], [31, 36], [37, 37], [38, 40], [41, 46], [47, 49], [50, 56], [57, 60]],
+ "k": {"dos": 13, "num": 15, "separa": 18, "c5": 22, "c3": 24, "suma": 25, "s5": 27, "mas": 28, "s3": 29, "ocho": 30,
+       "pon": 31, "ocho_baja": 33, "r583": 36, "listo": 37, "porque": 38, "r11": 42, "r530": 47, "r53": 49, "ahora": 50, "cuanto": 52},
+ "sfx": [["whoosh_deep_1", 0.0, 0.5], ["ui_pop_1", "dos", 0.45], ["impact_hit_1", "num", 0.45], ["swish_soft_1", "separa", 0.5],
+         ["ui_pop_2", "c5", 0.35], ["ui_pop_1", "c3", 0.35], ["ui_pop_2", "ocho", 0.45], ["whoosh_fast_1", "ocho_baja", 0.45],
+         ["impact_hit_2", "r583", 0.55], ["sub_drop_1", "listo", 0.35], ["paper_turn_1", "r11", 0.4], ["ui_pop_2", "r53", 0.35],
+         ["whoosh_deep_2", "ahora", 0.45], ["tick_roll_1", "cuanto", 0.3]]
+}

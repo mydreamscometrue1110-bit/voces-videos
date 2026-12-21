@@ -1,0 +1,18 @@
+{
+ "titulo": "Multiplica cualquier número por 11 en 2 segundos",
+ "tope_caracteres": 1200,
+ "pausa_max_s": 0.3,
+ "lineas": [
+  {"who": "C", "texto": "¿Cuántos años tenías cuando descubriste que puedes multiplicar cualquier número por once en dos segundos?",
+   "tts": "[curious] ¿Cuántos años tenías cuando descubriste que puedes multiplicar cualquier número por once en dos segundos?"},
+  {"who": "C", "texto": "Cincuenta y tres por once.", "tts": "Cincuenta y tres por once."},
+  {"who": "C", "texto": "Separa las dos cifras: cinco y tres.", "tts": "Separa las dos cifras: cinco y tres."},
+  {"who": "C", "texto": "Súmalas: cinco más tres, ocho.", "tts": "Súmalas: cinco más tres, ocho."},
+  {"who": "C", "texto": "Pon el ocho en medio: quinientos ochenta y tres.", "tts": "Pon el ocho en medio: quinientos ochenta y tres."},
+  {"who": "C", "texto": "Listo.", "tts": "[confident] Listo."},
+  {"who": "C", "texto": "¿Por qué funciona? Porque once es diez más uno: quinientos treinta más cincuenta y tres.",
+   "tts": "¿Por qué funciona? Porque once es diez más uno: quinientos treinta más cincuenta y tres."},
+  {"who": "C", "texto": "Ahora tú: ¿cuánto es setenta y dos por once? Te leo en comentarios.",
+   "tts": "[playful] Ahora tú: ¿cuánto es setenta y dos por once? Te leo en comentarios."}
+ ]
+}
