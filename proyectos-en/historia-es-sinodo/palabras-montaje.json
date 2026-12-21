@@ -1,0 +1,620 @@
+[
+ {
+  "linea": 0,
+  "texto": "En",
+  "ini": 0.0,
+  "fin": 0.14
+ },
+ {
+  "linea": 0,
+  "texto": "el",
+  "ini": 0.14,
+  "fin": 0.26
+ },
+ {
+  "linea": 0,
+  "texto": "año",
+  "ini": 0.26,
+  "fin": 0.5
+ },
+ {
+  "linea": 0,
+  "texto": "897,",
+  "ini": 0.5,
+  "fin": 1.68
+ },
+ {
+  "linea": 0,
+  "texto": "un",
+  "ini": 2.3,
+  "fin": 2.42
+ },
+ {
+  "linea": 0,
+  "texto": "papa",
+  "ini": 2.42,
+  "fin": 2.64
+ },
+ {
+  "linea": 0,
+  "texto": "desenterró",
+  "ini": 2.64,
+  "fin": 3.3
+ },
+ {
+  "linea": 0,
+  "texto": "a",
+  "ini": 3.3,
+  "fin": 3.4
+ },
+ {
+  "linea": 0,
+  "texto": "otro",
+  "ini": 3.4,
+  "fin": 3.6
+ },
+ {
+  "linea": 0,
+  "texto": "papa",
+  "ini": 3.6,
+  "fin": 3.9
+ },
+ {
+  "linea": 0,
+  "texto": "¡y",
+  "ini": 3.9,
+  "fin": 4.32
+ },
+ {
+  "linea": 0,
+  "texto": "lo",
+  "ini": 4.32,
+  "fin": 4.42
+ },
+ {
+  "linea": 0,
+  "texto": "juzgó!",
+  "ini": 4.42,
+  "fin": 4.78
+ },
+ {
+  "linea": 1,
+  "texto": "Y",
+  "ini": 4.78,
+  "fin": 5.04
+ },
+ {
+  "linea": 1,
+  "texto": "lo",
+  "ini": 5.04,
+  "fin": 5.14
+ },
+ {
+  "linea": 1,
+  "texto": "más",
+  "ini": 5.14,
+  "fin": 5.3
+ },
+ {
+  "linea": 1,
+  "texto": "loco",
+  "ini": 5.3,
+  "fin": 5.6
+ },
+ {
+  "linea": 1,
+  "texto": "no",
+  "ini": 5.6,
+  "fin": 5.72
+ },
+ {
+  "linea": 1,
+  "texto": "es",
+  "ini": 5.72,
+  "fin": 5.82
+ },
+ {
+  "linea": 1,
+  "texto": "el",
+  "ini": 5.82,
+  "fin": 5.92
+ },
+ {
+  "linea": 1,
+  "texto": "juicio.",
+  "ini": 5.92,
+  "fin": 6.24
+ },
+ {
+  "linea": 1,
+  "texto": "Es",
+  "ini": 6.62,
+  "fin": 6.84
+ },
+ {
+  "linea": 1,
+  "texto": "cómo",
+  "ini": 6.84,
+  "fin": 7.14
+ },
+ {
+  "linea": 1,
+  "texto": "acabó",
+  "ini": 7.14,
+  "fin": 7.46
+ },
+ {
+  "linea": 1,
+  "texto": "el",
+  "ini": 7.46,
+  "fin": 7.54
+ },
+ {
+  "linea": 1,
+  "texto": "que",
+  "ini": 7.54,
+  "fin": 7.62
+ },
+ {
+  "linea": 1,
+  "texto": "juzgaba.",
+  "ini": 7.62,
+  "fin": 8.06
+ },
+ {
+  "linea": 2,
+  "texto": "El",
+  "ini": 8.32,
+  "fin": 8.4
+ },
+ {
+  "linea": 2,
+  "texto": "muerto",
+  "ini": 8.4,
+  "fin": 8.72
+ },
+ {
+  "linea": 2,
+  "texto": "era",
+  "ini": 8.72,
+  "fin": 8.94
+ },
+ {
+  "linea": 2,
+  "texto": "el",
+  "ini": 8.94,
+  "fin": 9.08
+ },
+ {
+  "linea": 2,
+  "texto": "papa",
+  "ini": 9.08,
+  "fin": 9.26
+ },
+ {
+  "linea": 2,
+  "texto": "Formoso.",
+  "ini": 9.26,
+  "fin": 9.82
+ },
+ {
+  "linea": 2,
+  "texto": "Llevaba",
+  "ini": 10.22,
+  "fin": 10.46
+ },
+ {
+  "linea": 2,
+  "texto": "nueve",
+  "ini": 10.46,
+  "fin": 10.82
+ },
+ {
+  "linea": 2,
+  "texto": "meses",
+  "ini": 10.82,
+  "fin": 11.08
+ },
+ {
+  "linea": 2,
+  "texto": "enterrado.",
+  "ini": 11.08,
+  "fin": 11.66
+ },
+ {
+  "linea": 3,
+  "texto": "Le",
+  "ini": 11.92,
+  "fin": 11.96
+ },
+ {
+  "linea": 3,
+  "texto": "pusieron",
+  "ini": 11.96,
+  "fin": 12.32
+ },
+ {
+  "linea": 3,
+  "texto": "la",
+  "ini": 12.32,
+  "fin": 12.5
+ },
+ {
+  "linea": 3,
+  "texto": "túnica",
+  "ini": 12.5,
+  "fin": 12.8
+ },
+ {
+  "linea": 3,
+  "texto": "papal",
+  "ini": 12.8,
+  "fin": 13.24
+ },
+ {
+  "linea": 3,
+  "texto": "y",
+  "ini": 13.24,
+  "fin": 13.52
+ },
+ {
+  "linea": 3,
+  "texto": "lo",
+  "ini": 13.52,
+  "fin": 13.6
+ },
+ {
+  "linea": 3,
+  "texto": "sentaron",
+  "ini": 13.6,
+  "fin": 14.08
+ },
+ {
+  "linea": 3,
+  "texto": "en",
+  "ini": 14.08,
+  "fin": 14.24
+ },
+ {
+  "linea": 3,
+  "texto": "el",
+  "ini": 14.24,
+  "fin": 14.38
+ },
+ {
+  "linea": 3,
+  "texto": "trono.",
+  "ini": 14.38,
+  "fin": 14.68
+ },
+ {
+  "linea": 4,
+  "texto": "Un",
+  "ini": 14.92,
+  "fin": 15.06
+ },
+ {
+  "linea": 4,
+  "texto": "diácono",
+  "ini": 15.06,
+  "fin": 15.4
+ },
+ {
+  "linea": 4,
+  "texto": "respondía",
+  "ini": 15.4,
+  "fin": 15.96
+ },
+ {
+  "linea": 4,
+  "texto": "por",
+  "ini": 15.96,
+  "fin": 16.16
+ },
+ {
+  "linea": 4,
+  "texto": "él.",
+  "ini": 16.16,
+  "fin": 16.3
+ },
+ {
+  "linea": 4,
+  "texto": "Spoiler:",
+  "ini": 16.58,
+  "fin": 16.9
+ },
+ {
+  "linea": 4,
+  "texto": "no",
+  "ini": 16.9,
+  "fin": 17.26
+ },
+ {
+  "linea": 4,
+  "texto": "se",
+  "ini": 17.26,
+  "fin": 17.4
+ },
+ {
+  "linea": 4,
+  "texto": "defendió",
+  "ini": 17.4,
+  "fin": 17.8
+ },
+ {
+  "linea": 4,
+  "texto": "muy",
+  "ini": 17.8,
+  "fin": 17.96
+ },
+ {
+  "linea": 4,
+  "texto": "bien.",
+  "ini": 17.96,
+  "fin": 18.22
+ },
+ {
+  "linea": 5,
+  "texto": "Veredicto:",
+  "ini": 18.48,
+  "fin": 19.0
+ },
+ {
+  "linea": 5,
+  "texto": "¡culpable!",
+  "ini": 19.0,
+  "fin": 19.56
+ },
+ {
+  "linea": 6,
+  "texto": "Le",
+  "ini": 20.24,
+  "fin": 20.76
+ },
+ {
+  "linea": 6,
+  "texto": "cortaron",
+  "ini": 20.76,
+  "fin": 21.18
+ },
+ {
+  "linea": 6,
+  "texto": "los",
+  "ini": 21.18,
+  "fin": 21.36
+ },
+ {
+  "linea": 6,
+  "texto": "dedos",
+  "ini": 21.36,
+  "fin": 21.66
+ },
+ {
+  "linea": 6,
+  "texto": "con",
+  "ini": 21.66,
+  "fin": 21.86
+ },
+ {
+  "linea": 6,
+  "texto": "los",
+  "ini": 21.86,
+  "fin": 21.96
+ },
+ {
+  "linea": 6,
+  "texto": "que",
+  "ini": 21.96,
+  "fin": 22.08
+ },
+ {
+  "linea": 6,
+  "texto": "bendecía",
+  "ini": 22.08,
+  "fin": 22.62
+ },
+ {
+  "linea": 6,
+  "texto": "y",
+  "ini": 22.62,
+  "fin": 23.0
+ },
+ {
+  "linea": 6,
+  "texto": "lo",
+  "ini": 23.0,
+  "fin": 23.12
+ },
+ {
+  "linea": 6,
+  "texto": "tiraron",
+  "ini": 23.12,
+  "fin": 23.46
+ },
+ {
+  "linea": 6,
+  "texto": "al",
+  "ini": 23.46,
+  "fin": 23.64
+ },
+ {
+  "linea": 6,
+  "texto": "río",
+  "ini": 23.64,
+  "fin": 23.8
+ },
+ {
+  "linea": 6,
+  "texto": "Tíber.",
+  "ini": 23.8,
+  "fin": 24.1
+ },
+ {
+  "linea": 7,
+  "texto": "Pero",
+  "ini": 24.28,
+  "fin": 24.42
+ },
+ {
+  "linea": 7,
+  "texto": "Roma",
+  "ini": 24.42,
+  "fin": 24.72
+ },
+ {
+  "linea": 7,
+  "texto": "se",
+  "ini": 24.72,
+  "fin": 24.92
+ },
+ {
+  "linea": 7,
+  "texto": "puso",
+  "ini": 24.92,
+  "fin": 25.2
+ },
+ {
+  "linea": 7,
+  "texto": "del",
+  "ini": 25.2,
+  "fin": 25.4
+ },
+ {
+  "linea": 7,
+  "texto": "lado",
+  "ini": 25.4,
+  "fin": 25.64
+ },
+ {
+  "linea": 7,
+  "texto": "del",
+  "ini": 25.64,
+  "fin": 25.84
+ },
+ {
+  "linea": 7,
+  "texto": "muerto.",
+  "ini": 25.84,
+  "fin": 26.18
+ },
+ {
+  "linea": 8,
+  "texto": "Meses",
+  "ini": 27.92,
+  "fin": 28.4
+ },
+ {
+  "linea": 8,
+  "texto": "después,",
+  "ini": 28.4,
+  "fin": 28.78
+ },
+ {
+  "linea": 8,
+  "texto": "el",
+  "ini": 29.2,
+  "fin": 29.28
+ },
+ {
+  "linea": 8,
+  "texto": "papa",
+  "ini": 29.28,
+  "fin": 29.5
+ },
+ {
+  "linea": 8,
+  "texto": "Esteban",
+  "ini": 29.5,
+  "fin": 29.98
+ },
+ {
+  "linea": 8,
+  "texto": "acabó",
+  "ini": 29.98,
+  "fin": 30.38
+ },
+ {
+  "linea": 8,
+  "texto": "en",
+  "ini": 30.38,
+  "fin": 30.44
+ },
+ {
+  "linea": 8,
+  "texto": "la",
+  "ini": 30.44,
+  "fin": 30.54
+ },
+ {
+  "linea": 8,
+  "texto": "cárcel",
+  "ini": 30.54,
+  "fin": 30.96
+ },
+ {
+  "linea": 8,
+  "texto": "¡estrangulado!",
+  "ini": 31.65,
+  "fin": 32.34
+ },
+ {
+  "linea": 9,
+  "texto": "Lo",
+  "ini": 32.34,
+  "fin": 32.42
+ },
+ {
+  "linea": 9,
+  "texto": "llaman",
+  "ini": 32.42,
+  "fin": 32.7
+ },
+ {
+  "linea": 9,
+  "texto": "el",
+  "ini": 32.7,
+  "fin": 32.86
+ },
+ {
+  "linea": 9,
+  "texto": "Sínodo",
+  "ini": 33.01,
+  "fin": 33.16
+ },
+ {
+  "linea": 9,
+  "texto": "del",
+  "ini": 33.16,
+  "fin": 33.34
+ },
+ {
+  "linea": 9,
+  "texto": "Cadáver.",
+  "ini": 33.34,
+  "fin": 33.86
+ },
+ {
+  "linea": 9,
+  "texto": "Y",
+  "ini": 34.14,
+  "fin": 34.2
+ },
+ {
+  "linea": 9,
+  "texto": "pasó",
+  "ini": 34.2,
+  "fin": 34.46
+ },
+ {
+  "linea": 9,
+  "texto": "de",
+  "ini": 34.46,
+  "fin": 34.62
+ },
+ {
+  "linea": 9,
+  "texto": "verdad.",
+  "ini": 34.62,
+  "fin": 34.84
+ }
+]

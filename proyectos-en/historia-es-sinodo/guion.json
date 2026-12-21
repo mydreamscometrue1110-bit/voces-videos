@@ -1,0 +1,97 @@
+{
+ "titulo": "Un papa juzgó a un muerto",
+ "miniatura": {
+  "imagen": "stickman papa señalando a un papa muerto en un trono",
+  "texto": "¡CULPABLE!"
+ },
+ "idioma": "es",
+ "pausa_s": 0.1,
+ "estilo": "stickman",
+ "gancho_pantalla": [
+  "UN PAPA JUZGÓ",
+  "A UN MUERTO"
+ ],
+ "fuentes": [
+  "Britannica: Cadaver Synod",
+  "Liutprand de Cremona, Antapodosis (s. X)",
+  "Catholic Encyclopedia: Pope Stephen VI; Pope Formosus"
+ ],
+ "reglas_aplicadas": [
+  "1.ª frase = lo que promete la miniatura; 2.ª abre una pregunta que se responde al final",
+  "cada 10-15 s un giro nuevo; se abre la siguiente pregunta antes de cerrar la anterior",
+  "una broma propia (el muerto no se defendió muy bien)",
+  "sin anunciar el final; el final enlaza con el principio"
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "En el año 897, un papa desenterró a otro papa… ¡y lo juzgó!",
+   "tts": "En el año ochocientos noventa y siete, un papa desenterró a otro papa… ¡y lo juzgó!",
+   "key": "juzgó",
+   "escena": "juicio"
+  },
+  {
+   "who": "D",
+   "texto": "Y lo más loco no es el juicio. Es cómo acabó el que juzgaba.",
+   "tts": "Y lo más loco no es el juicio. Es cómo acabó el que juzgaba.",
+   "key": "acabó",
+   "escena": "pregunta"
+  },
+  {
+   "who": "D",
+   "texto": "El muerto era el papa Formoso. Llevaba nueve meses enterrado.",
+   "tts": "El muerto era el papa Formoso. Llevaba nueve meses enterrado.",
+   "key": "nueve",
+   "escena": "tumba"
+  },
+  {
+   "who": "D",
+   "texto": "Le pusieron la túnica papal… y lo sentaron en el trono.",
+   "tts": "Le pusieron la túnica papal… y lo sentaron en el trono.",
+   "key": "trono",
+   "escena": "trono"
+  },
+  {
+   "who": "D",
+   "texto": "Un diácono respondía por él. Spoiler: no se defendió muy bien.",
+   "tts": "Un diácono respondía por él. Spoiler: no se defendió muy bien.",
+   "key": "defendió",
+   "escena": "diacono"
+  },
+  {
+   "who": "D",
+   "texto": "Veredicto: ¡culpable!",
+   "tts": "Veredicto: ¡culpable!",
+   "key": "culpable",
+   "escena": "culpable"
+  },
+  {
+   "who": "D",
+   "texto": "Le cortaron los dedos con los que bendecía… y lo tiraron al río Tíber.",
+   "tts": "Le cortaron los dedos con los que bendecía… y lo tiraron al río Tíber.",
+   "key": "Tíber",
+   "escena": "rio"
+  },
+  {
+   "who": "D",
+   "texto": "Pero Roma se puso del lado del muerto.",
+   "tts": "Pero Roma se puso del lado del muerto.",
+   "key": "muerto",
+   "escena": "multitud"
+  },
+  {
+   "who": "D",
+   "texto": "Meses después, el papa Esteban acabó en la cárcel… ¡estrangulado!",
+   "tts": "Meses después, el papa Esteban acabó en la cárcel… ¡estrangulado!",
+   "key": "cárcel",
+   "escena": "carcel"
+  },
+  {
+   "who": "D",
+   "texto": "Lo llaman el Sínodo del Cadáver. Y pasó de verdad.",
+   "tts": "Lo llaman el Sínodo del Cadáver. Y pasó de verdad.",
+   "key": "Cadáver",
+   "escena": "final"
+  }
+ ]
+}

@@ -17,14 +17,14 @@ for i,l in enumerate(g['lineas']):
     if REHACER is not None and i not in REHACER and os.path.exists(cache):
         w=np.load(cache); partes+=[w,pausa]; continue
     mejor=None
-    for intento in range(4):
-        torch.manual_seed(1000*i+intento)
+    for intento in range(int(os.environ.get('INTENTOS','4'))):
+        torch.manual_seed(1000*i+intento+int(os.environ.get('SEMILLA','0')))
         w=m.generate(l['tts'],language_id='es',audio_prompt_path=ref,exaggeration=EX,cfg_weight=0.3).squeeze().numpy()
         a16=librosa.resample(w,orig_sr=m.sr,target_sr=16000)
         oido=' '.join(s.text for s in W.transcribe(a16,language='es')[0])
         r=difflib.SequenceMatcher(None,norm(oido),norm(l['texto'])).ratio()
         if not mejor or r>mejor[0]: mejor=(r,w,oido)
-        if r>=0.9: break
+        if r>=float(os.environ.get('UMBRAL','0.9')): break
     informe.append({'linea':i,'parecido':round(mejor[0],3),'oido':mejor[2].strip()}); print(i,round(mejor[0],3),mejor[2].strip())
     # recorta silencios del principio/final de cada línea para que vaya seguida
     w,_=librosa.effects.trim(mejor[1],top_db=35); np.save(cache,w); partes+=[w,pausa]
