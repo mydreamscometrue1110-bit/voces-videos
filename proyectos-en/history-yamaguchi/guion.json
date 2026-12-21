@@ -1,0 +1,335 @@
+{
+ "titulo": "He Survived Two Atomic Bombs",
+ "tema": "editorial",
+ "formato": "vertical",
+ "tope_caracteres": 500,
+ "pausa_s": 0.2,
+ "voz": "Kokoro gratis (70% am_michael + 30% am_onyx), NO Brian",
+ "musica": {
+  "generar": true,
+  "bajo_voz_db": 17
+ },
+ "sonido": "pro",
+ "fuentes": [
+  "The Guardian / BBC obituaries of Tsutomu Yamaguchi (January 2010)",
+  "The Independent: 'The man who survived two atomic bombs' (2009)",
+  "Britannica: atomic bombings of Hiroshima and Nagasaki"
+ ],
+ "notas_montaje": [
+  "Cuadro 0: Hiroshima y Nagasaki marcadas a la vez, con el texto 'HE SURVIVED TWO ATOMIC BOMBS'. Sin intro.",
+  "Último plano = primer plano, para el bucle."
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "This man survived two atomic bombs.",
+   "tts": "This man survived two atomic bombs.",
+   "key": "two",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      128,
+      30
+     ],
+     [
+      142,
+      40
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      128,
+      30
+     ],
+     [
+      142,
+      40
+     ]
+    ],
+    "surface": "dark",
+    "transition": "cut",
+    "points": [
+     {
+      "name": "Hiroshima + Nagasaki",
+      "label": "Hiroshima + Nagasaki",
+      "lon": 131.0,
+      "lat": 33.7,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "August 1945. Tsutomu Yamaguchi was in Hiroshima on a work trip.",
+   "tts": "August nineteen forty-five. Tsutomu Yamaguchi was in Hiroshima on a work trip.",
+   "key": "Hiroshima",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      132.2,
+      34.25
+     ],
+     [
+      132.65,
+      34.55
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      128,
+      30
+     ],
+     [
+      142,
+      40
+     ]
+    ],
+    "surface": "blue",
+    "transition": "zoom",
+    "points": [
+     {
+      "name": "Hiroshima",
+      "label": "Hiroshima",
+      "lon": 132.45,
+      "lat": 34.39,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "The bomb exploded about three kilometers away.",
+   "tts": "The bomb exploded about three kilometers away.",
+   "key": "three",
+   "escena": {
+    "type": "stat",
+    "value": 3,
+    "suffix": " km",
+    "label": "From the blast",
+    "ring": true,
+    "surface": "dark",
+    "transition": "card",
+    "vscale": 1.0
+   }
+  },
+  {
+   "who": "D",
+   "texto": "His eardrums burst. His upper body was burned.",
+   "tts": "His eardrums burst. His upper body was burned.",
+   "key": "burned",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      132.2,
+      34.25
+     ],
+     [
+      132.65,
+      34.55
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      132.2,
+      34.25
+     ],
+     [
+      132.65,
+      34.55
+     ]
+    ],
+    "surface": "dark",
+    "transition": "cut",
+    "points": [
+     {
+      "name": "Hiroshima",
+      "label": "Hiroshima",
+      "lon": 132.45,
+      "lat": 34.39,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "Two days later, he was back home. In Nagasaki.",
+   "tts": "Two days later, he was back home. In Nagasaki.",
+   "key": "Nagasaki",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      129.7,
+      32.65
+     ],
+     [
+      130.05,
+      32.9
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      128,
+      30
+     ],
+     [
+      142,
+      40
+     ]
+    ],
+    "surface": "blue",
+    "transition": "zoom",
+    "points": [
+     {
+      "name": "Nagasaki",
+      "label": "Nagasaki",
+      "lon": 129.87,
+      "lat": 32.75,
+      "pos": "l",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "He was telling his boss what one bomb had done to a city…",
+   "tts": "He was telling his boss what one bomb had done to a city…",
+   "key": "boss",
+   "escena": {
+    "type": "date",
+    "year": 1945,
+    "from": 1945,
+    "travel": 0.6,
+    "chip": "Aug 9",
+    "surface": "dark",
+    "transition": "whip"
+   }
+  },
+  {
+   "who": "D",
+   "texto": "…when the room filled with white light.",
+   "tts": "…when the room filled with white light.",
+   "key": "light",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      129.7,
+      32.65
+     ],
+     [
+      130.05,
+      32.9
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      129.7,
+      32.65
+     ],
+     [
+      130.05,
+      32.9
+     ]
+    ],
+    "surface": "dark",
+    "transition": "cut",
+    "points": [
+     {
+      "name": "Nagasaki",
+      "label": "Nagasaki",
+      "lon": 129.87,
+      "lat": 32.75,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "who": "D",
+   "texto": "He survived again. He lived to 93.",
+   "tts": "He survived again. He lived to ninety-three.",
+   "key": "93",
+   "escena": {
+    "type": "stat",
+    "value": 93,
+    "suffix": " yrs",
+    "label": "Tsutomu Yamaguchi",
+    "ring": true,
+    "surface": "dark",
+    "transition": "card",
+    "vscale": 1.0
+   }
+  },
+  {
+   "who": "D",
+   "texto": "In 2009, Japan officially recognized him as a survivor of both bombs.",
+   "tts": "In two thousand nine, Japan officially recognized him as a survivor of both bombs.",
+   "key": "both",
+   "escena": {
+    "type": "map",
+    "bounds": [
+     [
+      128,
+      30
+     ],
+     [
+      142,
+      40
+     ]
+    ],
+    "flyAt": 0,
+    "flyDur": 1.2,
+    "from": [
+     [
+      128,
+      30
+     ],
+     [
+      142,
+      40
+     ]
+    ],
+    "surface": "dark",
+    "transition": "cut",
+    "points": [
+     {
+      "name": "Hiroshima + Nagasaki",
+      "label": "Hiroshima + Nagasaki",
+      "lon": 131.0,
+      "lat": 33.7,
+      "pos": "r",
+      "size": 28,
+      "at": 0.4
+     }
+    ]
+   }
+  }
+ ]
+}
