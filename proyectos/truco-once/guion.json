@@ -3,16 +3,18 @@
  "tope_caracteres": 1200,
  "pausa_max_s": 0.3,
  "lineas": [
-  {"who": "C", "texto": "¿Cuántos años tenías cuando descubriste que puedes multiplicar cualquier número por once en dos segundos?",
-   "tts": "[curious] ¿Cuántos años tenías cuando descubriste que puedes multiplicar cualquier número por once en dos segundos?"},
-  {"who": "C", "texto": "Cincuenta y tres por once.", "tts": "Cincuenta y tres por once."},
-  {"who": "C", "texto": "Separa las dos cifras: cinco y tres.", "tts": "Separa las dos cifras: cinco y tres."},
-  {"who": "C", "texto": "Súmalas: cinco más tres, ocho.", "tts": "Súmalas: cinco más tres, ocho."},
-  {"who": "C", "texto": "Pon el ocho en medio: quinientos ochenta y tres.", "tts": "Pon el ocho en medio: quinientos ochenta y tres."},
-  {"who": "C", "texto": "Listo.", "tts": "[confident] Listo."},
-  {"who": "C", "texto": "¿Por qué funciona? Porque once es diez más uno: quinientos treinta más cincuenta y tres.",
-   "tts": "¿Por qué funciona? Porque once es diez más uno: quinientos treinta más cincuenta y tres."},
-  {"who": "C", "texto": "Ahora tú: ¿cuánto es setenta y dos por once? Te leo en comentarios.",
-   "tts": "[playful] Ahora tú: ¿cuánto es setenta y dos por once? Te leo en comentarios."}
- ]
+  {
+   "who": "C",
+   "host": "api.us.elevenlabs.io",
+   "texto": "¿Cuántos años tenías cuando descubriste que puedes multiplicar por once en dos segundos? Cincuenta y tres por once. Separa: cinco y tres. Súmalos: ocho.",
+   "tts": "[excited] ¿Cuántos años tenías cuando descubriste que puedes multiplicar por once en dos segundos? Cincuenta y tres por once. Separa: cinco y tres. Súmalos: ocho."
+  },
+  {
+   "who": "C",
+   "host": "api.elevenlabs.io",
+   "texto": "Ponlo en medio: quinientos ochenta y tres. ¡Listo! ¿Por qué? Porque once es diez más uno. Ahora tú: ¿setenta y dos por once?",
+   "tts": "[excited] Ponlo en medio: quinientos ochenta y tres. ¡Listo! ¿Por qué? Porque once es diez más uno. Ahora tú: ¿setenta y dos por once?"
+  }
+ ],
+ "nota": "Voz Liam (eleven_v4) en dos tomas, una por cuenta, por falta de saldo. Pausa de 0,7 s añadida antes de «Ahora tú»."
 }

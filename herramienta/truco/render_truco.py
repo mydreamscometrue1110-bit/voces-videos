@@ -212,7 +212,7 @@ def main():
     fR = capa_foco(790, 60, 380, -40, SUELO_Y)
 
     k = E["k"]                       # instantes clave (índices de palabra)
-    tk = {n: T(i) for n, i in k.items()}
+    tk = {n: (T(i[0]) + i[1] if isinstance(i, list) else T(i)) for n, i in k.items()}
     rng = np.random.default_rng(3)
     parpadeo = rng.normal(0, 1, int(dur * FPS) + 10)
 
