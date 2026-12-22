@@ -1,0 +1,23 @@
+{
+ "titulo": "Al que le da igual lo que piensen, probablemente será el más rico",
+ "tope_caracteres": 1500,
+ "pausa_max_s": 0.3,
+ "lineas": [
+  {"who": "C", "texto": "La persona a la que más le da igual lo que piensen… probablemente será la más rica.",
+   "tts": "[serious] La persona a la que más le da igual lo que piensen… probablemente será la más rica."},
+  {"who": "C", "texto": "Ronald Read era conserje y conducía un coche de segunda mano.", "tts": "Ronald Read era conserje y conducía un coche de segunda mano."},
+  {"who": "C", "texto": "Cuando murió, en dos mil catorce, dejó casi ocho millones de dólares. Nadie lo sabía.",
+   "tts": "Cuando murió, en dos mil catorce, dejó casi ocho millones de dólares. [whispers] Nadie lo sabía."},
+  {"who": "C", "texto": "Warren Buffett, uno de los hombres más ricos del mundo, sigue viviendo en la casa que compró en mil novecientos cincuenta y ocho.",
+   "tts": "Warren Buffett, uno de los hombres más ricos del mundo, sigue viviendo en la casa que compró en mil novecientos cincuenta y ocho."},
+  {"who": "C", "texto": "No gastaban para impresionar a nadie.", "tts": "No gastaban para impresionar a nadie."},
+  {"who": "C", "texto": "El móvil nuevo, la ropa de marca, el coche para que te miren… eso no es ser rico. Es parecerlo.",
+   "tts": "El móvil nuevo, la ropa de marca, el coche para que te miren… eso no es ser rico. Es parecerlo."},
+  {"who": "C", "texto": "Gastar dinero para enseñar que tienes dinero es la forma más rápida de tener menos dinero.",
+   "tts": "Gastar dinero para enseñar que tienes dinero es la forma más rápida de tener menos dinero."},
+  {"who": "C", "texto": "Que te dé igual lo que piensen. Y deja que tu dinero crezca en silencio.",
+   "tts": "[confident] Que te dé igual lo que piensen. Y deja que tu dinero crezca en silencio."},
+  {"who": "C", "texto": "¿Tú qué prefieres: parecer rico, o serlo? Te leo en comentarios.",
+   "tts": "¿Tú qué prefieres: parecer rico, o serlo? Te leo en comentarios."}
+ ]
+}
