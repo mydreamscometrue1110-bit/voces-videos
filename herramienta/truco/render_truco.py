@@ -27,7 +27,7 @@ _fc = {}
 
 
 def fuente(path, size):
-    k = (path, int(size))
+    k = (path, max(1, int(size)))
     if k not in _fc: _fc[k] = ImageFont.truetype(path, int(size))
     return _fc[k]
 

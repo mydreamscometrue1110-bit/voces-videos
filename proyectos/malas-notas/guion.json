@@ -1,0 +1,70 @@
+{
+ "titulo": "Malas notas: lo que nadie te dice",
+ "tope_caracteres": 1200,
+ "pausa_max_s": 0.3,
+ "lineas": [
+  {
+   "who": "C",
+   "texto": "Malas notas.",
+   "tts": "[serious] Malas notas.",
+   "local": "¡Malas notas!",
+   "vel": 1.0
+  },
+  {
+   "who": "C",
+   "texto": "¿Crees que con malas notas no vas a llegar a nada? Escucha esto.",
+   "tts": "¿Crees que con malas notas no vas a llegar a nada? Escucha esto."
+  },
+  {
+   "who": "C",
+   "texto": "Richard Branson tenía dislexia y dejó el colegio a los dieciséis.",
+   "tts": "Richard Branson tenía dislexia y dejó el colegio a los dieciséis."
+  },
+  {
+   "who": "C",
+   "texto": "Según cuenta él, su director le dijo: o acabas en la cárcel, o millonario.",
+   "tts": "Según cuenta él, su director le dijo: o acabas en la cárcel, o millonario."
+  },
+  {
+   "who": "C",
+   "texto": "Fundó Virgin: discos, aviones y hasta cohetes.",
+   "tts": "Fundó Virgin: discos, aviones y hasta cohetes."
+  },
+  {
+   "who": "C",
+   "texto": "Las notas miden un examen. No miden lo que puedes aprender.",
+   "tts": "Las notas miden un examen. No miden lo que puedes aprender."
+  },
+  {
+   "who": "C",
+   "texto": "Mira: mejora un uno por ciento cada día, y en un año eres casi treinta y ocho veces mejor.",
+   "tts": "Mira: mejora un uno por ciento cada día, y en un año eres casi treinta y ocho veces mejor."
+  },
+  {
+   "who": "C",
+   "texto": "Empeora un uno por ciento cada día, y te quedas casi en cero.",
+   "tts": "Empeora un uno por ciento cada día, y te quedas casi en cero."
+  },
+  {
+   "who": "C",
+   "texto": "Una hora al día aprendiendo una habilidad son trescientas sesenta y cinco horas al año.",
+   "tts": "Una hora al día aprendiendo una habilidad son trescientas sesenta y cinco horas al año."
+  },
+  {
+   "who": "C",
+   "texto": "Editar vídeos. Programar. Vender. Un idioma.",
+   "tts": "Editar vídeos. Programar. Vender. Un idioma."
+  },
+  {
+   "who": "C",
+   "texto": "Una mala nota es un día. Lo que hagas mañana es tu futuro.",
+   "tts": "Una mala nota es un día. Lo que hagas mañana es tu futuro."
+  },
+  {
+   "who": "C",
+   "texto": "¿Qué habilidad vas a empezar hoy? Te leo en comentarios.",
+   "tts": "[determined] ¿Qué habilidad vas a empezar hoy? Te leo en comentarios."
+  }
+ ],
+ "velocidad": 1.15
+}
