@@ -24,6 +24,9 @@ CX = 340
 # línea de tiempo (s): cada tarjeta dura lo justo para leerla
 S = dict(g1=.15, g2=1.0, g3=2.0, plan=3.6, mes=4.3, pct=5.6, graf=7.2, millon=10.6, t30=13.2, n555=14.7, doble=15.9,
          pones=17.6, resto=19.4, moral=21.6, tiempo=22.9, hoy=24.9, cta=27.0, fin=31.0)
+_tj = Path(sys.argv[1]) / "tiempos.json" if len(sys.argv) > 1 else None
+if _tj and _tj.exists():
+    import json; S.update(json.loads(_tj.read_text(encoding="utf-8")))
 DUR = S["fin"]
 
 
@@ -250,7 +253,8 @@ def main():
     poner(Sx("riser_2"), S["tiempo"] - 2.0, .35); poner(Sx("impact_hit_1"), S["tiempo"], .6); poner(Sx("ui_pop_2"), S["hoy"], .45)
     poner(Sx("whoosh_deep_2"), S["cta"], .45); poner(Sx("ui_pop_1"), S["cta"] + .8, .45)
     if (P / "voz.wav").exists():
-        poner(leer(P / "voz.wav") * 1.0, 0); mix *= 1
+        v = leer(P / "voz.wav"); poner(v / max(np.abs(v).max(), 1e-6) * 1.6, 0)
+        musica_baja = True
     mix = mix[:int(DUR * sr)] * np.clip((DUR - tt[:int(DUR * sr)]) / .5, 0, 1)
     mix = mix / max(np.abs(mix).max(), 1e-6) * .93
     wav = P / "mezcla.wav"
