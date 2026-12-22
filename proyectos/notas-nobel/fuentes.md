@@ -1,0 +1,4 @@
+# Fuentes
+- John Gurdon: informe de Eton de 1949 («quite ridiculous»), último de 250 en biología; Nobel de Medicina 2012; guardaba el informe. https://www.wunc.org/2012-10-10/nobel-prize-winner-proves-teacher-wrong · https://www.mirror.co.uk/news/uk-news/sir-john-gurdon-nobel-prize-1367991
+- Jack Ma: suspendió dos veces el gaokao; 1 punto en matemáticas en el primer intento (lo cuenta él; dato muy repetido, no verificado en documento oficial). https://nextshark.com/jack-ma-failtures
+- Karen Arnold, *Lives of Promise* (1995): 81 primeros de clase de Illinois seguidos 14 años; a casi todos les fue bien, pocos llegaron a destacar como visionarios. https://www.csmonitor.com/1995/0525/25121.html · https://bcheights.com/130587/features/karen-arnold-studies-valedictorians-uncovers-privilege-education/

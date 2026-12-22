@@ -160,7 +160,7 @@ def main():
                 T("lo que piensen", CX, 820, 62, GRIS, a * clamp((t - A("1:piensen")) / .2), fnt=F_BOLD)
             if t >= A("1:rica"):
                 T("SERÁ EL", CX, 930, 84, BLANCO, a, back_out((t - A("1:rica")) / .3))
-                T("MÁS RICO", CX, 1050, 140, ORO, a, back_out((t - A("1:rica") - .1) / .3), brillo=1.)
+                T("MÁS RICO", CX, 1045, 112, ORO, a, back_out((t - A("1:rica") - .1) / .3), brillo=1.)
             # los demás opinan; él pasa (encoge los hombros)
             for i, (x, b) in enumerate(((180, "?!"), (330, "¡JA!"), (480, "..."))):
                 ka = clamp((t - .3 - i * .25) / .3)
