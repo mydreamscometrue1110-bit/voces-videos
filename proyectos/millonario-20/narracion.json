@@ -1,16 +1,66 @@
-[["g1", "Tienes veinte años, y puedes ser millonario."],
- ["g3", "Sin suerte. Sin herencia."],
- ["plan", "Solo necesitas"],
- ["mes", "doscientos sesenta y cuatro euros al mes,"],
- ["pct", "invertidos al siete por ciento anual, desde los veinte hasta los sesenta y cinco."],
- ["graf", "Mira cómo crece."],
- ["millon", "¡Un millón de euros!"],
- ["t30", "¿Y si empiezas a los treinta?"],
- ["n555", "Necesitas quinientos cincuenta y cinco euros al mes."],
- ["doble", "Más del doble."],
- ["pones", "Tú pones ciento cuarenta y dos mil euros."],
- ["resto", "El resto lo pone el tiempo."],
- ["moral", "El dinero no te hace rico."],
- ["tiempo", "El tiempo, sí."],
- ["hoy", "Empieza hoy, aunque sea con poco."],
- ["cta", "¿Cuántos años tienes tú? Te leo en comentarios."]]
+[
+[
+"g1",
+"Tienes veinte años. Y tú puedes ser millonario."
+],
+[
+"g3",
+"Sin suerte. Sin herencia."
+],
+[
+"plan",
+"Solo necesitas"
+],
+[
+"mes",
+"doscientos sesenta y cuatro euros al mes,"
+],
+[
+"pct",
+"invertidos al siete por ciento anual, desde los veinte hasta los sesenta y cinco."
+],
+[
+"graf",
+"Mira cómo crece."
+],
+[
+"millon",
+"¡Un millón de euros!"
+],
+[
+"t30",
+"¿Y si empiezas a los treinta?"
+],
+[
+"n555",
+"Necesitas quinientos cincuenta y cinco euros al mes."
+],
+[
+"doble",
+"Más del doble."
+],
+[
+"pones",
+"Tú pones unos ciento cuarenta mil euros."
+],
+[
+"resto",
+"El resto lo pone el tiempo."
+],
+[
+"moral",
+"El dinero no te hace rico."
+],
+[
+"tiempo",
+"El tiempo, sí."
+],
+[
+"hoy",
+"Empieza hoy, aunque sea con poco."
+],
+[
+"cta",
+"¿Cuántos años tienes tú? Te leo en comentarios."
+]
+]

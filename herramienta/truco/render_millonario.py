@@ -250,7 +250,7 @@ def main():
     poner(Sx("impact_hit_1"), S["millon"], .7); poner(Sx("tick_roll_2"), S["millon"] + .1, .3)
     poner(Sx("sub_drop_2"), S["t30"], .5); poner(Sx("tick_roll_1"), S["n555"], .35); poner(Sx("impact_hit_2"), S["doble"], .45)
     poner(Sx("swish_soft_2"), S["pones"], .5); poner(Sx("tick_roll_2"), S["resto"], .4); poner(Sx("whoosh_fast_2"), S["moral"], .45)
-    poner(Sx("riser_2"), S["tiempo"] - 2.0, .35); poner(Sx("impact_hit_1"), S["tiempo"], .6); poner(Sx("ui_pop_2"), S["hoy"], .45)
+    poner(Sx("riser_2"), S["tiempo"] - .9, .12); poner(Sx("impact_hit_1"), S["tiempo"], .6); poner(Sx("ui_pop_2"), S["hoy"], .45)
     poner(Sx("whoosh_deep_2"), S["cta"], .45); poner(Sx("ui_pop_1"), S["cta"] + .8, .45)
     if (P / "voz.wav").exists():
         v = leer(P / "voz.wav"); poner(v / max(np.abs(v).max(), 1e-6) * 1.6, 0)
