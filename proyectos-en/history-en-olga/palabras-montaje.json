@@ -1,0 +1,734 @@
+[
+ {
+  "linea": 0,
+  "texto": "This",
+  "ini": 0.0,
+  "fin": 0.54
+ },
+ {
+  "linea": 0,
+  "texto": "woman",
+  "ini": 0.54,
+  "fin": 0.82
+ },
+ {
+  "linea": 0,
+  "texto": "got",
+  "ini": 0.82,
+  "fin": 1.06
+ },
+ {
+  "linea": 0,
+  "texto": "revenge",
+  "ini": 1.06,
+  "fin": 1.48
+ },
+ {
+  "linea": 0,
+  "texto": "four",
+  "ini": 1.48,
+  "fin": 1.86
+ },
+ {
+  "linea": 0,
+  "texto": "times",
+  "ini": 1.86,
+  "fin": 2.36
+ },
+ {
+  "linea": 0,
+  "texto": "on",
+  "ini": 2.36,
+  "fin": 2.6
+ },
+ {
+  "linea": 0,
+  "texto": "the",
+  "ini": 2.6,
+  "fin": 2.74
+ },
+ {
+  "linea": 0,
+  "texto": "same",
+  "ini": 2.74,
+  "fin": 3.08
+ },
+ {
+  "linea": 0,
+  "texto": "people!",
+  "ini": 3.08,
+  "fin": 3.42
+ },
+ {
+  "linea": 1,
+  "texto": "And",
+  "ini": 3.42,
+  "fin": 3.86
+ },
+ {
+  "linea": 1,
+  "texto": "her",
+  "ini": 3.86,
+  "fin": 4.02
+ },
+ {
+  "linea": 1,
+  "texto": "last",
+  "ini": 4.02,
+  "fin": 4.44
+ },
+ {
+  "linea": 1,
+  "texto": "revenge",
+  "ini": 4.44,
+  "fin": 4.82
+ },
+ {
+  "linea": 1,
+  "texto": "she",
+  "ini": 4.82,
+  "fin": 5.3
+ },
+ {
+  "linea": 1,
+  "texto": "did",
+  "ini": 5.3,
+  "fin": 5.48
+ },
+ {
+  "linea": 1,
+  "texto": "with",
+  "ini": 5.48,
+  "fin": 5.68
+ },
+ {
+  "linea": 1,
+  "texto": "birds.",
+  "ini": 5.68,
+  "fin": 6.22
+ },
+ {
+  "linea": 2,
+  "texto": "In",
+  "ini": 6.22,
+  "fin": 6.68
+ },
+ {
+  "linea": 2,
+  "texto": "945,",
+  "ini": 6.68,
+  "fin": 7.5
+ },
+ {
+  "linea": 2,
+  "texto": "the",
+  "ini": 7.5,
+  "fin": 8.06
+ },
+ {
+  "linea": 2,
+  "texto": "Drevlians",
+  "ini": 8.56,
+  "fin": 9.06
+ },
+ {
+  "linea": 2,
+  "texto": "killed",
+  "ini": 9.06,
+  "fin": 9.32
+ },
+ {
+  "linea": 2,
+  "texto": "her",
+  "ini": 9.32,
+  "fin": 9.62
+ },
+ {
+  "linea": 2,
+  "texto": "husband,",
+  "ini": 9.62,
+  "fin": 9.96
+ },
+ {
+  "linea": 2,
+  "texto": "Prince",
+  "ini": 9.96,
+  "fin": 10.62
+ },
+ {
+  "linea": 2,
+  "texto": "Igor.",
+  "ini": 10.62,
+  "fin": 11.02
+ },
+ {
+  "linea": 3,
+  "texto": "Then",
+  "ini": 11.02,
+  "fin": 11.54
+ },
+ {
+  "linea": 3,
+  "texto": "they",
+  "ini": 11.54,
+  "fin": 11.72
+ },
+ {
+  "linea": 3,
+  "texto": "asked",
+  "ini": 11.72,
+  "fin": 12.12
+ },
+ {
+  "linea": 3,
+  "texto": "her",
+  "ini": 12.12,
+  "fin": 12.28
+ },
+ {
+  "linea": 3,
+  "texto": "to",
+  "ini": 12.28,
+  "fin": 12.4
+ },
+ {
+  "linea": 3,
+  "texto": "marry",
+  "ini": 12.4,
+  "fin": 12.78
+ },
+ {
+  "linea": 3,
+  "texto": "his",
+  "ini": 12.78,
+  "fin": 13.14
+ },
+ {
+  "linea": 3,
+  "texto": "killer.",
+  "ini": 13.14,
+  "fin": 13.58
+ },
+ {
+  "linea": 3,
+  "texto": "Bad",
+  "ini": 13.58,
+  "fin": 14.3
+ },
+ {
+  "linea": 3,
+  "texto": "idea.",
+  "ini": 14.3,
+  "fin": 14.92
+ },
+ {
+  "linea": 4,
+  "texto": "Revenge",
+  "ini": 14.92,
+  "fin": 15.6
+ },
+ {
+  "linea": 4,
+  "texto": "one:",
+  "ini": 15.873,
+  "fin": 16.147
+ },
+ {
+  "linea": 4,
+  "texto": "twenty",
+  "ini": 16.147,
+  "fin": 16.42
+ },
+ {
+  "linea": 4,
+  "texto": "messengers,",
+  "ini": 16.42,
+  "fin": 17.12
+ },
+ {
+  "linea": 4,
+  "texto": "buried",
+  "ini": 17.12,
+  "fin": 17.7
+ },
+ {
+  "linea": 4,
+  "texto": "alive",
+  "ini": 17.7,
+  "fin": 18.12
+ },
+ {
+  "linea": 4,
+  "texto": "inside",
+  "ini": 18.12,
+  "fin": 18.6
+ },
+ {
+  "linea": 4,
+  "texto": "their",
+  "ini": 18.6,
+  "fin": 18.86
+ },
+ {
+  "linea": 4,
+  "texto": "own",
+  "ini": 18.86,
+  "fin": 19.1
+ },
+ {
+  "linea": 4,
+  "texto": "boat.",
+  "ini": 19.1,
+  "fin": 19.42
+ },
+ {
+  "linea": 5,
+  "texto": "Revenge",
+  "ini": 19.42,
+  "fin": 20.26
+ },
+ {
+  "linea": 5,
+  "texto": "two:",
+  "ini": 20.54,
+  "fin": 20.82
+ },
+ {
+  "linea": 5,
+  "texto": "she",
+  "ini": 20.82,
+  "fin": 21.4
+ },
+ {
+  "linea": 5,
+  "texto": "invited",
+  "ini": 21.4,
+  "fin": 21.72
+ },
+ {
+  "linea": 5,
+  "texto": "the",
+  "ini": 21.72,
+  "fin": 21.9
+ },
+ {
+  "linea": 5,
+  "texto": "next",
+  "ini": 21.9,
+  "fin": 22.08
+ },
+ {
+  "linea": 5,
+  "texto": "ones",
+  "ini": 22.08,
+  "fin": 22.28
+ },
+ {
+  "linea": 5,
+  "texto": "to",
+  "ini": 22.28,
+  "fin": 22.46
+ },
+ {
+  "linea": 5,
+  "texto": "a",
+  "ini": 22.46,
+  "fin": 22.6
+ },
+ {
+  "linea": 5,
+  "texto": "bathhouse",
+  "ini": 22.6,
+  "fin": 23.08
+ },
+ {
+  "linea": 5,
+  "texto": "and",
+  "ini": 23.08,
+  "fin": 23.46
+ },
+ {
+  "linea": 5,
+  "texto": "burned",
+  "ini": 23.46,
+  "fin": 23.82
+ },
+ {
+  "linea": 5,
+  "texto": "it",
+  "ini": 23.82,
+  "fin": 23.94
+ },
+ {
+  "linea": 5,
+  "texto": "with",
+  "ini": 23.94,
+  "fin": 24.04
+ },
+ {
+  "linea": 5,
+  "texto": "them",
+  "ini": 24.04,
+  "fin": 24.2
+ },
+ {
+  "linea": 5,
+  "texto": "inside.",
+  "ini": 24.2,
+  "fin": 24.62
+ },
+ {
+  "linea": 6,
+  "texto": "Revenge",
+  "ini": 24.62,
+  "fin": 25.34
+ },
+ {
+  "linea": 6,
+  "texto": "three:",
+  "ini": 25.34,
+  "fin": 25.74
+ },
+ {
+  "linea": 6,
+  "texto": "a",
+  "ini": 25.74,
+  "fin": 26.18
+ },
+ {
+  "linea": 6,
+  "texto": "funeral",
+  "ini": 26.18,
+  "fin": 26.58
+ },
+ {
+  "linea": 6,
+  "texto": "feast.",
+  "ini": 26.58,
+  "fin": 27.06
+ },
+ {
+  "linea": 6,
+  "texto": "She",
+  "ini": 27.06,
+  "fin": 27.48
+ },
+ {
+  "linea": 6,
+  "texto": "got",
+  "ini": 27.48,
+  "fin": 27.64
+ },
+ {
+  "linea": 6,
+  "texto": "them",
+  "ini": 27.64,
+  "fin": 27.84
+ },
+ {
+  "linea": 6,
+  "texto": "drunk",
+  "ini": 27.84,
+  "fin": 28.2
+ },
+ {
+  "linea": 6,
+  "texto": "and",
+  "ini": 28.2,
+  "fin": 28.58
+ },
+ {
+  "linea": 6,
+  "texto": "her",
+  "ini": 28.58,
+  "fin": 28.7
+ },
+ {
+  "linea": 6,
+  "texto": "soldiers",
+  "ini": 28.7,
+  "fin": 29.0
+ },
+ {
+  "linea": 6,
+  "texto": "killed",
+  "ini": 29.0,
+  "fin": 29.36
+ },
+ {
+  "linea": 6,
+  "texto": "five",
+  "ini": 29.727,
+  "fin": 30.093
+ },
+ {
+  "linea": 6,
+  "texto": "thousand.",
+  "ini": 30.093,
+  "fin": 30.46
+ },
+ {
+  "linea": 7,
+  "texto": "And",
+  "ini": 30.46,
+  "fin": 30.92
+ },
+ {
+  "linea": 7,
+  "texto": "revenge",
+  "ini": 30.92,
+  "fin": 31.32
+ },
+ {
+  "linea": 7,
+  "texto": "four:",
+  "ini": 31.67,
+  "fin": 32.02
+ },
+ {
+  "linea": 7,
+  "texto": "as",
+  "ini": 32.02,
+  "fin": 32.56
+ },
+ {
+  "linea": 7,
+  "texto": "tribute,",
+  "ini": 32.56,
+  "fin": 32.98
+ },
+ {
+  "linea": 7,
+  "texto": "she",
+  "ini": 32.98,
+  "fin": 33.54
+ },
+ {
+  "linea": 7,
+  "texto": "asked",
+  "ini": 33.54,
+  "fin": 33.8
+ },
+ {
+  "linea": 7,
+  "texto": "for",
+  "ini": 33.8,
+  "fin": 33.98
+ },
+ {
+  "linea": 7,
+  "texto": "three",
+  "ini": 33.98,
+  "fin": 34.48
+ },
+ {
+  "linea": 7,
+  "texto": "pigeons",
+  "ini": 34.48,
+  "fin": 34.96
+ },
+ {
+  "linea": 7,
+  "texto": "and",
+  "ini": 34.96,
+  "fin": 35.48
+ },
+ {
+  "linea": 7,
+  "texto": "three",
+  "ini": 35.48,
+  "fin": 35.9
+ },
+ {
+  "linea": 7,
+  "texto": "sparrows",
+  "ini": 35.9,
+  "fin": 36.5
+ },
+ {
+  "linea": 7,
+  "texto": "from",
+  "ini": 36.5,
+  "fin": 36.72
+ },
+ {
+  "linea": 7,
+  "texto": "every",
+  "ini": 36.72,
+  "fin": 37.1
+ },
+ {
+  "linea": 7,
+  "texto": "house.",
+  "ini": 37.1,
+  "fin": 37.6
+ },
+ {
+  "linea": 8,
+  "texto": "She",
+  "ini": 37.6,
+  "fin": 38.0
+ },
+ {
+  "linea": 8,
+  "texto": "tied",
+  "ini": 38.0,
+  "fin": 38.28
+ },
+ {
+  "linea": 8,
+  "texto": "fire",
+  "ini": 38.28,
+  "fin": 38.66
+ },
+ {
+  "linea": 8,
+  "texto": "to",
+  "ini": 38.66,
+  "fin": 38.86
+ },
+ {
+  "linea": 8,
+  "texto": "their",
+  "ini": 38.86,
+  "fin": 39.02
+ },
+ {
+  "linea": 8,
+  "texto": "feet.",
+  "ini": 39.02,
+  "fin": 39.2
+ },
+ {
+  "linea": 8,
+  "texto": "They",
+  "ini": 39.2,
+  "fin": 39.64
+ },
+ {
+  "linea": 8,
+  "texto": "flew",
+  "ini": 39.64,
+  "fin": 40.06
+ },
+ {
+  "linea": 8,
+  "texto": "home",
+  "ini": 40.06,
+  "fin": 40.4
+ },
+ {
+  "linea": 8,
+  "texto": "to",
+  "ini": 40.4,
+  "fin": 40.56
+ },
+ {
+  "linea": 8,
+  "texto": "their",
+  "ini": 40.56,
+  "fin": 40.7
+ },
+ {
+  "linea": 8,
+  "texto": "nests",
+  "ini": 40.7,
+  "fin": 41.12
+ },
+ {
+  "linea": 8,
+  "texto": "and",
+  "ini": 41.12,
+  "fin": 41.42
+ },
+ {
+  "linea": 8,
+  "texto": "the",
+  "ini": 41.42,
+  "fin": 41.54
+ },
+ {
+  "linea": 8,
+  "texto": "whole",
+  "ini": 41.54,
+  "fin": 41.8
+ },
+ {
+  "linea": 8,
+  "texto": "city",
+  "ini": 41.8,
+  "fin": 42.18
+ },
+ {
+  "linea": 8,
+  "texto": "burned!",
+  "ini": 42.18,
+  "fin": 43.06
+ },
+ {
+  "linea": 9,
+  "texto": "Her",
+  "ini": 43.06,
+  "fin": 43.52
+ },
+ {
+  "linea": 9,
+  "texto": "name",
+  "ini": 43.52,
+  "fin": 43.82
+ },
+ {
+  "linea": 9,
+  "texto": "was",
+  "ini": 43.82,
+  "fin": 44.04
+ },
+ {
+  "linea": 9,
+  "texto": "Olga",
+  "ini": 44.04,
+  "fin": 44.52
+ },
+ {
+  "linea": 9,
+  "texto": "of",
+  "ini": 44.52,
+  "fin": 44.82
+ },
+ {
+  "linea": 9,
+  "texto": "Kiev.",
+  "ini": 44.82,
+  "fin": 45.2
+ },
+ {
+  "linea": 9,
+  "texto": "And",
+  "ini": 45.2,
+  "fin": 45.68
+ },
+ {
+  "linea": 9,
+  "texto": "today",
+  "ini": 45.68,
+  "fin": 46.04
+ },
+ {
+  "linea": 9,
+  "texto": "she's",
+  "ini": 46.04,
+  "fin": 46.88
+ },
+ {
+  "linea": 9,
+  "texto": "a",
+  "ini": 46.88,
+  "fin": 47.04
+ },
+ {
+  "linea": 9,
+  "texto": "saint.",
+  "ini": 47.04,
+  "fin": 47.44
+ }
+]

@@ -1,0 +1,126 @@
+{
+ "titulo": "She Got Revenge 4 Times on the Same People",
+ "idioma": "en",
+ "pausa_s": 0.1,
+ "estilo": "stickman",
+ "escenas": "escenas_olga.py",
+ "tema_de": "Tema elegido del vídeo de stickman de historia más visto encontrado (Serious History, 'Extreme Stories of Revenge from History', 2,79M visitas, historia n.º 1). Guion, chistes y dibujos propios: no es una traducción.",
+ "gancho_pantalla": [
+  "SHE GOT REVENGE",
+  "4 TIMES"
+ ],
+ "miniatura": {
+  "texto": [
+   "4",
+   "REVENGES"
+  ]
+ },
+ "fuentes": [
+  "Crónica de Néstor (Povest' vremennykh let), años 945-946",
+  "León el Diácono, Historia, libro VI (muerte de Ígor)",
+  "Britannica: Saint Olga"
+ ],
+ "reglas_aplicadas": [
+  "1.ª frase = promesa de la miniatura; 2.ª abre pregunta (los pájaros) que se responde casi al final",
+  "un giro nuevo cada 3-5 s (contador de venganzas 1/4..4/4)",
+  "opinión propia: 'Mala idea.'",
+  "sin anunciar el final; 'es santa' enlaza con 'Esta mujer…'"
+ ],
+ "sin_subtitulos": [
+  "santa"
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "This woman got revenge four times… on the same people!",
+   "tts": "This woman got revenge four times… on the same people!",
+   "key": "four",
+   "escena": "palacio",
+   "golpe": true
+  },
+  {
+   "who": "D",
+   "texto": "And her last revenge… she did with birds.",
+   "tts": "And her last revenge… she did with birds.",
+   "key": "birds",
+   "escena": "pajaros"
+  },
+  {
+   "who": "D",
+   "texto": "In 945, the Drevlians killed her husband, Prince Igor.",
+   "tts": "In nine forty-five, the Drev-lee-ans killed her husband, Prince Igor.",
+   "key": "Igor",
+   "escena": "arboles"
+  },
+  {
+   "who": "D",
+   "texto": "Then they asked her to marry his killer. Bad idea.",
+   "tts": "Then they asked her to marry his killer. Bad idea.",
+   "key": "killer",
+   "escena": "propuesta"
+  },
+  {
+   "who": "D",
+   "texto": "Revenge one: twenty messengers, buried alive inside their own boat.",
+   "tts": "Revenge one: twenty messengers, buried alive inside their own boat.",
+   "key": "alive",
+   "escena": "fosa",
+   "golpe": true
+  },
+  {
+   "who": "D",
+   "texto": "Revenge two: she invited the next ones to a bathhouse… and burned it with them inside.",
+   "tts": "Revenge two: she invited the next ones to a bathhouse… and burned it with them inside.",
+   "key": "burned",
+   "escena": "banio"
+  },
+  {
+   "who": "D",
+   "texto": "Revenge three: a funeral feast. She got them drunk… and her soldiers killed five thousand.",
+   "tts": "Revenge three: a funeral feast. She got them drunk… and her soldiers killed five thousand.",
+   "key": "five",
+   "escena": "banquete"
+  },
+  {
+   "who": "D",
+   "texto": "And revenge four: as tribute, she asked for three pigeons and three sparrows from every house.",
+   "tts": "And revenge four: as tribute, she asked for three pigeons and three sparrows from every house.",
+   "key": "pigeons",
+   "escena": "palomas"
+  },
+  {
+   "who": "D",
+   "texto": "She tied fire to their feet. They flew home to their nests… and the whole city burned!",
+   "tts": "She tied fire to their feet. They flew home to their nests… and the whole city burned!",
+   "key": "burned",
+   "escena": "ciudad",
+   "golpe": true
+  },
+  {
+   "who": "D",
+   "texto": "Her name was Olga of Kiev. And today… she's a saint.",
+   "tts": "Her name was Olga of Kiev. And today… she's a saint.",
+   "key": "saint",
+   "escena": "santa"
+  }
+ ],
+ "fondos": {
+  "salon": "medieval slavic wooden great hall, carved wooden pillars, throne, fur rugs, candles",
+  "noche": "dark blue night sky over medieval wooden slavic town, stars, moon",
+  "bosque": "birch tree forest clearing, autumn, medieval",
+  "campo": "open dirt field near a river, wooden medieval fortress in the distance, cloudy sky",
+  "aldea": "medieval wooden slavic village, wooden houses with straw roofs, palisade",
+  "banquete": "medieval outdoor feast at dusk, long wooden table, grass field, burial mound",
+  "iglesia_oro": "interior of an orthodox church, golden icons, candles, warm light"
+ },
+ "textos_pantalla": {
+  "final": [
+   "OLGA",
+   "OF KIEV"
+  ],
+  "venganza": "REVENGE",
+  "igor": "IGOR",
+  "cinco_mil": "5,000",
+  "santa": "SHE'S A SAINT!"
+ }
+}
