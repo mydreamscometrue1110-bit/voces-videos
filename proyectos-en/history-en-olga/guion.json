@@ -1,18 +1,18 @@
 {
- "titulo": "She Got Revenge 4 Times on the Same People",
+ "titulo": "This Princess Burned a City With Birds",
  "idioma": "en",
  "pausa_s": 0.1,
  "estilo": "stickman",
  "escenas": "escenas_olga.py",
  "tema_de": "Tema elegido del vídeo de stickman de historia más visto encontrado (Serious History, 'Extreme Stories of Revenge from History', 2,79M visitas, historia n.º 1). Guion, chistes y dibujos propios: no es una traducción.",
  "gancho_pantalla": [
-  "SHE GOT REVENGE",
-  "4 TIMES"
+  "SHE BURNED A CITY",
+  "WITH BIRDS"
  ],
  "miniatura": {
   "texto": [
-   "4",
-   "REVENGES"
+   "BURNED",
+   "WITH BIRDS"
   ]
  },
  "fuentes": [
@@ -21,10 +21,11 @@
   "Britannica: Saint Olga"
  ],
  "reglas_aplicadas": [
-  "1.ª frase = promesa de la miniatura; 2.ª abre pregunta (los pájaros) que se responde casi al final",
-  "un giro nuevo cada 3-5 s (contador de venganzas 1/4..4/4)",
-  "opinión propia: 'Mala idea.'",
-  "sin anunciar el final; 'es santa' enlaza con 'Esta mujer…'"
+  "frame 0 = el momento más fuerte (ciudad ardiendo + Olga) y la promesa del título",
+  "2.ª frase abre la pregunta (¿cuáles fueron las otras tres?)",
+  "~30 s, un giro cada 3 s con contador 1/4..4/4",
+  "opinión propia: 'Bad idea.'",
+  "bucle: 'she's a saint.' → 'This princess burned a whole city…'"
  ],
  "sin_subtitulos": [
   "santa"
@@ -32,74 +33,74 @@
  "lineas": [
   {
    "who": "D",
-   "texto": "This woman got revenge four times… on the same people!",
-   "tts": "This woman got revenge four times… on the same people!",
-   "key": "four",
-   "escena": "palacio",
+   "texto": "This princess burned a whole city… with birds.",
+   "tts": "This princess burned a whole city… with birds.",
+   "key": "birds",
+   "escena": "gancho",
    "golpe": true
   },
   {
    "who": "D",
-   "texto": "And her last revenge… she did with birds.",
-   "tts": "And her last revenge… she did with birds.",
-   "key": "birds",
-   "escena": "pajaros"
+   "texto": "And that was only her fourth revenge.",
+   "tts": "And that was only her fourth revenge.",
+   "key": "fourth",
+   "escena": "palacio"
   },
   {
    "who": "D",
-   "texto": "In 945, the Drevlians killed her husband, Prince Igor.",
-   "tts": "In nine forty-five, the Drev-lee-ans killed her husband, Prince Igor.",
+   "texto": "In 945, they killed her husband, Prince Igor.",
+   "tts": "In nine forty-five, they killed her husband, Prince Igor.",
    "key": "Igor",
    "escena": "arboles"
   },
   {
    "who": "D",
-   "texto": "Then they asked her to marry his killer. Bad idea.",
-   "tts": "Then they asked her to marry his killer. Bad idea.",
+   "texto": "Then asked her to marry the killer. Bad idea.",
+   "tts": "Then asked her to marry the killer. Bad idea.",
    "key": "killer",
    "escena": "propuesta"
   },
   {
    "who": "D",
-   "texto": "Revenge one: twenty messengers, buried alive inside their own boat.",
-   "tts": "Revenge one: twenty messengers, buried alive inside their own boat.",
+   "texto": "Revenge one: twenty envoys, buried alive in their boat.",
+   "tts": "Revenge one: twenty envoys, buried alive in their boat.",
    "key": "alive",
    "escena": "fosa",
    "golpe": true
   },
   {
    "who": "D",
-   "texto": "Revenge two: she invited the next ones to a bathhouse… and burned it with them inside.",
-   "tts": "Revenge two: she invited the next ones to a bathhouse… and burned it with them inside.",
+   "texto": "Two: she burned the next ones in a bathhouse.",
+   "tts": "Two: she burned the next ones in a bathhouse.",
    "key": "burned",
    "escena": "banio"
   },
   {
    "who": "D",
-   "texto": "Revenge three: a funeral feast. She got them drunk… and her soldiers killed five thousand.",
-   "tts": "Revenge three: a funeral feast. She got them drunk… and her soldiers killed five thousand.",
+   "texto": "Three: she got them drunk… and her men killed five thousand.",
+   "tts": "Three: she got them drunk… and her men killed five thousand.",
    "key": "five",
    "escena": "banquete"
   },
   {
    "who": "D",
-   "texto": "And revenge four: as tribute, she asked for three pigeons and three sparrows from every house.",
-   "tts": "And revenge four: as tribute, she asked for three pigeons and three sparrows from every house.",
-   "key": "pigeons",
+   "texto": "Four: she asked for birds from every house…",
+   "tts": "Four: she asked for birds from every house…",
+   "key": "birds",
    "escena": "palomas"
   },
   {
    "who": "D",
-   "texto": "She tied fire to their feet. They flew home to their nests… and the whole city burned!",
-   "tts": "She tied fire to their feet. They flew home to their nests… and the whole city burned!",
-   "key": "burned",
+   "texto": "tied fire to their feet… and let them fly home.",
+   "tts": "tied fire to their feet… and let them fly home.",
+   "key": "fire",
    "escena": "ciudad",
    "golpe": true
   },
   {
    "who": "D",
-   "texto": "Her name was Olga of Kiev. And today… she's a saint.",
-   "tts": "Her name was Olga of Kiev. And today… she's a saint.",
+   "texto": "Her name was Olga. And today… she's a saint.",
+   "tts": "Her name was Olga. And today… she's a saint.",
    "key": "saint",
    "escena": "santa"
   }

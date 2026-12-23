@@ -131,3 +131,7 @@ def esc_santa(d,t,l,lt):
     stick(d,540,1620,1.5,t,'feliz',pose='abajo',aureola=True,**OLGA)
     d.text((540,260),TX['final'][0],190,AMARILLO,16); d.text((540,430),TX['final'][1],120,BLANCO,12)
     if lt>(FIN[l]-INI[l])*0.6: d.text((540,1700),TX['santa'],150*max(1,1.5-(lt-(FIN[l]-INI[l])*0.6)*4),AMARILLO,14)
+
+def esc_gancho(d,t,l,lt):                               # fotograma 0: lo más fuerte de la historia
+    esc_ciudad(d,t,l,lt+2.0)
+    stick(d,540,1640,1.45,t,'malo',pose='abajo',**OLGA)
