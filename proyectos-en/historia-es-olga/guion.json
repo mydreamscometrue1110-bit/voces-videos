@@ -1,0 +1,126 @@
+{
+ "titulo": "Se vengó 4 veces del mismo pueblo",
+ "idioma": "es",
+ "pausa_s": 0.1,
+ "estilo": "stickman",
+ "escenas": "escenas_olga.py",
+ "tema_de": "Tema elegido del vídeo de stickman de historia más visto encontrado (Serious History, 'Extreme Stories of Revenge from History', 2,79M visitas, historia n.º 1). Guion, chistes y dibujos propios: no es una traducción.",
+ "gancho_pantalla": [
+  "SE VENGÓ",
+  "4 VECES"
+ ],
+ "miniatura": {
+  "texto": [
+   "4",
+   "VENGANZAS"
+  ]
+ },
+ "fuentes": [
+  "Crónica de Néstor (Povest' vremennykh let), años 945-946",
+  "León el Diácono, Historia, libro VI (muerte de Ígor)",
+  "Britannica: Saint Olga"
+ ],
+ "reglas_aplicadas": [
+  "1.ª frase = promesa de la miniatura; 2.ª abre pregunta (los pájaros) que se responde casi al final",
+  "un giro nuevo cada 3-5 s (contador de venganzas 1/4..4/4)",
+  "opinión propia: 'Mala idea.'",
+  "sin anunciar el final; 'es santa' enlaza con 'Esta mujer…'"
+ ],
+ "sin_subtitulos": [
+  "santa"
+ ],
+ "lineas": [
+  {
+   "who": "D",
+   "texto": "Esta mujer se vengó cuatro veces… ¡del mismo pueblo!",
+   "tts": "Esta mujer se vengó cuatro veces… ¡del mismo pueblo!",
+   "key": "cuatro",
+   "escena": "palacio",
+   "golpe": true
+  },
+  {
+   "who": "D",
+   "texto": "Y la última venganza… la hizo con pájaros.",
+   "tts": "Y la última venganza… la hizo con pájaros.",
+   "key": "pájaros",
+   "escena": "pajaros"
+  },
+  {
+   "who": "D",
+   "texto": "Año 945. Los drevlianos matan a su marido, el príncipe Ígor.",
+   "tts": "Año novecientos cuarenta y cinco. Los drevlianos matan a su marido, el príncipe Ígor.",
+   "key": "Ígor",
+   "escena": "arboles"
+  },
+  {
+   "who": "D",
+   "texto": "Y encima le piden que se case con el asesino. Mala idea.",
+   "tts": "Y encima le piden que se case con el asesino. Mala idea.",
+   "key": "asesino",
+   "escena": "propuesta"
+  },
+  {
+   "who": "D",
+   "texto": "Primera venganza: veinte mensajeros, enterrados vivos dentro de su barco.",
+   "tts": "Primera venganza: veinte mensajeros, enterrados vivos dentro de su barco.",
+   "key": "vivos",
+   "escena": "fosa",
+   "golpe": true
+  },
+  {
+   "who": "D",
+   "texto": "Segunda: a los siguientes los invitó a un baño… y lo quemó con ellos dentro.",
+   "tts": "Segunda: a los siguientes los invitó a un baño… y lo quemó con ellos dentro.",
+   "key": "quemó",
+   "escena": "banio"
+  },
+  {
+   "who": "D",
+   "texto": "Tercera: un banquete. Los emborrachó… y sus soldados mataron a cinco mil.",
+   "tts": "Tercera: un banquete. Los emborrachó… y sus soldados mataron a cinco mil.",
+   "key": "cinco",
+   "escena": "banquete"
+  },
+  {
+   "who": "D",
+   "texto": "Y la cuarta: de tributo pidió tres palomas y tres gorriones por casa.",
+   "tts": "Y la cuarta: de tributo pidió tres palomas y tres gorriones por casa.",
+   "key": "palomas",
+   "escena": "palomas"
+  },
+  {
+   "who": "D",
+   "texto": "Les ató fuego a las patas. Volaron a sus nidos… ¡y la ciudad entera ardió!",
+   "tts": "Les ató fuego a las patas. Volaron a sus nidos… ¡y la ciudad entera ardió!",
+   "key": "ardió",
+   "escena": "ciudad",
+   "golpe": true
+  },
+  {
+   "who": "D",
+   "texto": "Se llamaba Olga de Kiev. Y hoy… es santa.",
+   "tts": "Se llamaba Olga de Kiev. Y hoy… es santa.",
+   "key": "santa",
+   "escena": "santa"
+  }
+ ],
+ "fondos": {
+  "salon": "medieval slavic wooden great hall, carved wooden pillars, throne, fur rugs, candles",
+  "noche": "dark blue night sky over medieval wooden slavic town, stars, moon",
+  "bosque": "birch tree forest clearing, autumn, medieval",
+  "campo": "open dirt field near a river, wooden medieval fortress in the distance, cloudy sky",
+  "aldea": "medieval wooden slavic village, wooden houses with straw roofs, palisade",
+  "banquete": "medieval outdoor feast at dusk, long wooden table, grass field, burial mound",
+  "iglesia_oro": "interior of an orthodox church, golden icons, candles, warm light"
+ },
+ "textos_pantalla": {
+  "final": [
+   "OLGA",
+   "DE KIEV"
+  ],
+  "venganza": "VENGANZA",
+  "igor": "ÍGOR",
+  "cinco_mil": "5.000",
+  "santa": "¡ES SANTA!"
+ }
+}

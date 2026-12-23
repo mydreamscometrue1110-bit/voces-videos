@@ -1,0 +1,686 @@
+[
+ {
+  "linea": 0,
+  "texto": "Esta",
+  "ini": 0.0,
+  "fin": 0.22
+ },
+ {
+  "linea": 0,
+  "texto": "mujer",
+  "ini": 0.22,
+  "fin": 0.5
+ },
+ {
+  "linea": 0,
+  "texto": "se",
+  "ini": 0.5,
+  "fin": 0.76
+ },
+ {
+  "linea": 0,
+  "texto": "vengó",
+  "ini": 0.76,
+  "fin": 1.04
+ },
+ {
+  "linea": 0,
+  "texto": "cuatro",
+  "ini": 1.04,
+  "fin": 1.34
+ },
+ {
+  "linea": 0,
+  "texto": "veces",
+  "ini": 1.34,
+  "fin": 1.7
+ },
+ {
+  "linea": 0,
+  "texto": "¡del",
+  "ini": 1.7,
+  "fin": 2.04
+ },
+ {
+  "linea": 0,
+  "texto": "mismo",
+  "ini": 2.04,
+  "fin": 2.32
+ },
+ {
+  "linea": 0,
+  "texto": "pueblo!",
+  "ini": 2.32,
+  "fin": 2.66
+ },
+ {
+  "linea": 1,
+  "texto": "Y",
+  "ini": 3.38,
+  "fin": 3.76
+ },
+ {
+  "linea": 1,
+  "texto": "la",
+  "ini": 3.76,
+  "fin": 3.88
+ },
+ {
+  "linea": 1,
+  "texto": "última",
+  "ini": 3.88,
+  "fin": 4.2
+ },
+ {
+  "linea": 1,
+  "texto": "venganza",
+  "ini": 4.2,
+  "fin": 4.78
+ },
+ {
+  "linea": 1,
+  "texto": "la",
+  "ini": 4.78,
+  "fin": 5.14
+ },
+ {
+  "linea": 1,
+  "texto": "hizo",
+  "ini": 5.14,
+  "fin": 5.36
+ },
+ {
+  "linea": 1,
+  "texto": "con",
+  "ini": 5.36,
+  "fin": 5.58
+ },
+ {
+  "linea": 1,
+  "texto": "pájaros.",
+  "ini": 5.58,
+  "fin": 6.08
+ },
+ {
+  "linea": 2,
+  "texto": "Año",
+  "ini": 6.24,
+  "fin": 6.42
+ },
+ {
+  "linea": 2,
+  "texto": "945.",
+  "ini": 6.42,
+  "fin": 7.52
+ },
+ {
+  "linea": 2,
+  "texto": "Los",
+  "ini": 8.4,
+  "fin": 8.54
+ },
+ {
+  "linea": 2,
+  "texto": "drevlianos",
+  "ini": 8.83,
+  "fin": 9.12
+ },
+ {
+  "linea": 2,
+  "texto": "matan",
+  "ini": 9.12,
+  "fin": 9.6
+ },
+ {
+  "linea": 2,
+  "texto": "a",
+  "ini": 9.6,
+  "fin": 9.72
+ },
+ {
+  "linea": 2,
+  "texto": "su",
+  "ini": 9.72,
+  "fin": 9.82
+ },
+ {
+  "linea": 2,
+  "texto": "marido,",
+  "ini": 9.82,
+  "fin": 10.26
+ },
+ {
+  "linea": 2,
+  "texto": "el",
+  "ini": 10.56,
+  "fin": 10.64
+ },
+ {
+  "linea": 2,
+  "texto": "príncipe",
+  "ini": 10.64,
+  "fin": 11.08
+ },
+ {
+  "linea": 2,
+  "texto": "Ígor.",
+  "ini": 11.08,
+  "fin": 11.42
+ },
+ {
+  "linea": 3,
+  "texto": "Y",
+  "ini": 11.68,
+  "fin": 11.7
+ },
+ {
+  "linea": 3,
+  "texto": "encima",
+  "ini": 11.7,
+  "fin": 12.1
+ },
+ {
+  "linea": 3,
+  "texto": "le",
+  "ini": 12.1,
+  "fin": 12.26
+ },
+ {
+  "linea": 3,
+  "texto": "piden",
+  "ini": 12.26,
+  "fin": 12.5
+ },
+ {
+  "linea": 3,
+  "texto": "que",
+  "ini": 12.5,
+  "fin": 12.66
+ },
+ {
+  "linea": 3,
+  "texto": "se",
+  "ini": 12.66,
+  "fin": 12.82
+ },
+ {
+  "linea": 3,
+  "texto": "case",
+  "ini": 12.82,
+  "fin": 13.06
+ },
+ {
+  "linea": 3,
+  "texto": "con",
+  "ini": 13.06,
+  "fin": 13.28
+ },
+ {
+  "linea": 3,
+  "texto": "el",
+  "ini": 13.28,
+  "fin": 13.38
+ },
+ {
+  "linea": 3,
+  "texto": "asesino.",
+  "ini": 13.38,
+  "fin": 13.88
+ },
+ {
+  "linea": 3,
+  "texto": "Mala",
+  "ini": 14.16,
+  "fin": 14.34
+ },
+ {
+  "linea": 3,
+  "texto": "idea.",
+  "ini": 14.34,
+  "fin": 14.6
+ },
+ {
+  "linea": 4,
+  "texto": "Primera",
+  "ini": 14.86,
+  "fin": 15.1
+ },
+ {
+  "linea": 4,
+  "texto": "venganza:",
+  "ini": 15.1,
+  "fin": 15.68
+ },
+ {
+  "linea": 4,
+  "texto": "veinte",
+  "ini": 15.9,
+  "fin": 16.12
+ },
+ {
+  "linea": 4,
+  "texto": "mensajeros,",
+  "ini": 16.12,
+  "fin": 16.76
+ },
+ {
+  "linea": 4,
+  "texto": "enterrados",
+  "ini": 16.76,
+  "fin": 17.52
+ },
+ {
+  "linea": 4,
+  "texto": "vivos",
+  "ini": 17.52,
+  "fin": 17.92
+ },
+ {
+  "linea": 4,
+  "texto": "dentro",
+  "ini": 17.92,
+  "fin": 18.18
+ },
+ {
+  "linea": 4,
+  "texto": "de",
+  "ini": 18.18,
+  "fin": 18.38
+ },
+ {
+  "linea": 4,
+  "texto": "su",
+  "ini": 18.38,
+  "fin": 18.52
+ },
+ {
+  "linea": 4,
+  "texto": "barco.",
+  "ini": 18.52,
+  "fin": 18.86
+ },
+ {
+  "linea": 5,
+  "texto": "Segunda:",
+  "ini": 20.0,
+  "fin": 20.42
+ },
+ {
+  "linea": 5,
+  "texto": "a",
+  "ini": 20.74,
+  "fin": 20.78
+ },
+ {
+  "linea": 5,
+  "texto": "los",
+  "ini": 20.78,
+  "fin": 20.88
+ },
+ {
+  "linea": 5,
+  "texto": "siguientes",
+  "ini": 20.88,
+  "fin": 21.3
+ },
+ {
+  "linea": 5,
+  "texto": "los",
+  "ini": 21.3,
+  "fin": 21.52
+ },
+ {
+  "linea": 5,
+  "texto": "invitó",
+  "ini": 21.52,
+  "fin": 21.92
+ },
+ {
+  "linea": 5,
+  "texto": "a",
+  "ini": 21.92,
+  "fin": 22.04
+ },
+ {
+  "linea": 5,
+  "texto": "un",
+  "ini": 22.04,
+  "fin": 22.04
+ },
+ {
+  "linea": 5,
+  "texto": "baño",
+  "ini": 22.04,
+  "fin": 22.36
+ },
+ {
+  "linea": 5,
+  "texto": "y",
+  "ini": 22.36,
+  "fin": 22.8
+ },
+ {
+  "linea": 5,
+  "texto": "lo",
+  "ini": 22.8,
+  "fin": 22.94
+ },
+ {
+  "linea": 5,
+  "texto": "quemó",
+  "ini": 22.94,
+  "fin": 23.16
+ },
+ {
+  "linea": 5,
+  "texto": "con",
+  "ini": 23.16,
+  "fin": 23.32
+ },
+ {
+  "linea": 5,
+  "texto": "ellos",
+  "ini": 23.32,
+  "fin": 23.46
+ },
+ {
+  "linea": 5,
+  "texto": "dentro.",
+  "ini": 23.46,
+  "fin": 23.82
+ },
+ {
+  "linea": 6,
+  "texto": "Tercera:",
+  "ini": 24.18,
+  "fin": 24.74
+ },
+ {
+  "linea": 6,
+  "texto": "un",
+  "ini": 25.08,
+  "fin": 25.16
+ },
+ {
+  "linea": 6,
+  "texto": "banquete.",
+  "ini": 25.16,
+  "fin": 25.62
+ },
+ {
+  "linea": 6,
+  "texto": "Los",
+  "ini": 25.62,
+  "fin": 25.94
+ },
+ {
+  "linea": 6,
+  "texto": "emborrachó",
+  "ini": 25.94,
+  "fin": 26.52
+ },
+ {
+  "linea": 6,
+  "texto": "y",
+  "ini": 26.52,
+  "fin": 26.94
+ },
+ {
+  "linea": 6,
+  "texto": "sus",
+  "ini": 26.94,
+  "fin": 27.06
+ },
+ {
+  "linea": 6,
+  "texto": "soldados",
+  "ini": 27.06,
+  "fin": 27.46
+ },
+ {
+  "linea": 6,
+  "texto": "mataron",
+  "ini": 27.46,
+  "fin": 27.98
+ },
+ {
+  "linea": 6,
+  "texto": "a",
+  "ini": 27.98,
+  "fin": 28.12
+ },
+ {
+  "linea": 6,
+  "texto": "cinco",
+  "ini": 28.327,
+  "fin": 28.533
+ },
+ {
+  "linea": 6,
+  "texto": "mil.",
+  "ini": 28.533,
+  "fin": 28.74
+ },
+ {
+  "linea": 7,
+  "texto": "Y",
+  "ini": 28.74,
+  "fin": 28.84
+ },
+ {
+  "linea": 7,
+  "texto": "la",
+  "ini": 28.84,
+  "fin": 28.96
+ },
+ {
+  "linea": 7,
+  "texto": "cuarta:",
+  "ini": 28.96,
+  "fin": 29.34
+ },
+ {
+  "linea": 7,
+  "texto": "de",
+  "ini": 29.6,
+  "fin": 29.7
+ },
+ {
+  "linea": 7,
+  "texto": "tributo",
+  "ini": 29.7,
+  "fin": 30.2
+ },
+ {
+  "linea": 7,
+  "texto": "pidió",
+  "ini": 30.2,
+  "fin": 30.44
+ },
+ {
+  "linea": 7,
+  "texto": "tres",
+  "ini": 30.44,
+  "fin": 30.74
+ },
+ {
+  "linea": 7,
+  "texto": "palomas",
+  "ini": 30.74,
+  "fin": 31.26
+ },
+ {
+  "linea": 7,
+  "texto": "y",
+  "ini": 31.26,
+  "fin": 31.42
+ },
+ {
+  "linea": 7,
+  "texto": "tres",
+  "ini": 31.42,
+  "fin": 31.62
+ },
+ {
+  "linea": 7,
+  "texto": "gorriones",
+  "ini": 31.81,
+  "fin": 32.0
+ },
+ {
+  "linea": 7,
+  "texto": "por",
+  "ini": 32.0,
+  "fin": 32.24
+ },
+ {
+  "linea": 7,
+  "texto": "casa.",
+  "ini": 32.24,
+  "fin": 32.56
+ },
+ {
+  "linea": 8,
+  "texto": "Les",
+  "ini": 32.78,
+  "fin": 32.9
+ },
+ {
+  "linea": 8,
+  "texto": "ató",
+  "ini": 32.9,
+  "fin": 33.16
+ },
+ {
+  "linea": 8,
+  "texto": "fuego",
+  "ini": 33.16,
+  "fin": 33.38
+ },
+ {
+  "linea": 8,
+  "texto": "a",
+  "ini": 33.38,
+  "fin": 33.54
+ },
+ {
+  "linea": 8,
+  "texto": "las",
+  "ini": 33.54,
+  "fin": 33.66
+ },
+ {
+  "linea": 8,
+  "texto": "patas.",
+  "ini": 33.66,
+  "fin": 34.1
+ },
+ {
+  "linea": 8,
+  "texto": "Volaron",
+  "ini": 34.42,
+  "fin": 34.78
+ },
+ {
+  "linea": 8,
+  "texto": "a",
+  "ini": 34.78,
+  "fin": 34.9
+ },
+ {
+  "linea": 8,
+  "texto": "sus",
+  "ini": 34.9,
+  "fin": 35.04
+ },
+ {
+  "linea": 8,
+  "texto": "nidos",
+  "ini": 35.04,
+  "fin": 35.44
+ },
+ {
+  "linea": 8,
+  "texto": "¡y",
+  "ini": 35.44,
+  "fin": 35.92
+ },
+ {
+  "linea": 8,
+  "texto": "la",
+  "ini": 35.92,
+  "fin": 36.02
+ },
+ {
+  "linea": 8,
+  "texto": "ciudad",
+  "ini": 36.02,
+  "fin": 36.24
+ },
+ {
+  "linea": 8,
+  "texto": "entera",
+  "ini": 36.24,
+  "fin": 36.7
+ },
+ {
+  "linea": 8,
+  "texto": "ardió!",
+  "ini": 36.7,
+  "fin": 37.08
+ },
+ {
+  "linea": 9,
+  "texto": "Se",
+  "ini": 37.88,
+  "fin": 38.14
+ },
+ {
+  "linea": 9,
+  "texto": "llamaba",
+  "ini": 38.14,
+  "fin": 38.5
+ },
+ {
+  "linea": 9,
+  "texto": "Olga",
+  "ini": 38.5,
+  "fin": 38.72
+ },
+ {
+  "linea": 9,
+  "texto": "de",
+  "ini": 38.72,
+  "fin": 38.9
+ },
+ {
+  "linea": 9,
+  "texto": "Kiev.",
+  "ini": 38.9,
+  "fin": 39.16
+ },
+ {
+  "linea": 9,
+  "texto": "Y",
+  "ini": 39.66,
+  "fin": 39.82
+ },
+ {
+  "linea": 9,
+  "texto": "hoy",
+  "ini": 39.82,
+  "fin": 39.98
+ },
+ {
+  "linea": 9,
+  "texto": "es",
+  "ini": 39.98,
+  "fin": 40.38
+ },
+ {
+  "linea": 9,
+  "texto": "santa.",
+  "ini": 40.38,
+  "fin": 40.64
+ }
+]

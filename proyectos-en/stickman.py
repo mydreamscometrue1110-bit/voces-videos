@@ -124,7 +124,7 @@ def cabeza(d,cx,cy,s,t,expr,habla,muerto,cara,mira,viejo,barba,parp):
     elif expr=='sorpresa': d.ell((cx-16*s,my-8*s,cx+16*s,my+30*s),ROJO_B,NEGRO,6*s)
     else: d.line([(cx-20*s,my+4*s),(cx+20*s,my+2*s)],7*s)
 
-def stick(d,x,y,s=1.0,t=0.0,expr='normal',sombrero=None,pose='abajo',habla=False,muerto=False,cuerpo=NEGRO,cara=None,ropa=None,mira=0,viejo=False,barba=None,suelo=True):
+def stick(d,x,y,s=1.0,t=0.0,expr='normal',sombrero=None,pose='abajo',habla=False,muerto=False,cuerpo=NEGRO,cara=None,ropa=None,mira=0,viejo=False,barba=None,suelo=True,pelo=None,mujer=False,aureola=False,borracho=False):
     """Personaje: cabeza grande y expresiva sobre cuerpo de palo. (x,y)=pies."""
     cara=cara or (CADAVER if muerto else PIEL)
     if suelo and pose!='sentado': d.sombra(x,y+4*s,110*s,20*s,90)
@@ -150,7 +150,18 @@ def stick(d,x,y,s=1.0,t=0.0,expr='normal',sombrero=None,pose='abajo',habla=False
     else:                A=[(hom,(x-75*s,hom[1]+120*s)),(hom,(x+75*s,hom[1]+120*s))]
     for a,b in A: d.line([a,b],w,cuerpo); d.circ(b[0],b[1],12*s,cara,NEGRO,5*s)   # manos
     parp=(not muerto) and (t*0.7+x*0.003)%3.2<0.12
+    if aureola: d.ell((cab[0]-130*s,cab[1]-150*s,cab[0]+130*s,cab[1]+60*s),(255,225,90),(200,150,20),6*s)
+    if pelo:                                              # melena larga con trenzas, detrás de la cabeza
+        d.ell((cab[0]-104*s,cab[1]-112*s,cab[0]+104*s,cab[1]+70*s),pelo,NEGRO,7*s)
+        for k in (-1,1):
+            for j in range(4): d.ell((cab[0]+k*88*s-22*s,cab[1]+20*s+j*42*s,cab[0]+k*88*s+22*s,cab[1]+68*s+j*42*s),pelo,NEGRO,5*s)
     cabeza(d,cab[0],cab[1],s,t,expr,habla,muerto,cara,mira,viejo,barba,parp)
+    if mujer and not muerto:                              # pestañas y labios
+        for e in (cab[0]-36*s,cab[0]+36*s):
+            for k in (-1,0,1): d.line([(e+k*14*s,cab[1]-12*s-28*s),(e+k*20*s,cab[1]-12*s-44*s)],4*s)
+    if borracho:
+        for k in (-1,1): d.ell((cab[0]+k*58*s-20*s,cab[1]+18*s,cab[0]+k*58*s+20*s,cab[1]+38*s),(240,120,120),None)
+    if pelo: d.arc((cab[0]-92*s,cab[1]-104*s,cab[0]+92*s,cab[1]+40*s),195,345,26*s,pelo)
     top=cab[1]-100*s+14*s
     if sombrero=='mitra':
         d.poly([(cab[0]-64*s,top+10*s),(cab[0]+64*s,top+10*s),(cab[0]+50*s,top-120*s),(cab[0],top-175*s),(cab[0]-50*s,top-120*s)],(250,248,240),NEGRO,7*s)
@@ -158,6 +169,16 @@ def stick(d,x,y,s=1.0,t=0.0,expr='normal',sombrero=None,pose='abajo',habla=False
         d.line([(cab[0],top-165*s),(cab[0],top+6*s)],12*s,(220,170,30)); d.line([(cab[0]-58*s,top-40*s),(cab[0]+58*s,top-40*s)],12*s,(220,170,30))
         d.line([(cab[0]-64*s,top+10*s),(cab[0]+64*s,top+10*s),(cab[0]+50*s,top-120*s),(cab[0],top-175*s),(cab[0]-50*s,top-120*s),(cab[0]-64*s,top+10*s)],7*s)
         d.circ(cab[0],top-70*s,14*s,(200,30,50),NEGRO,4*s)
+    elif sombrero=='corona':
+        d.poly([(cab[0]-70*s,top+4*s),(cab[0]+70*s,top+4*s),(cab[0]+78*s,top-70*s),(cab[0]+40*s,top-30*s),(cab[0],top-84*s),(cab[0]-40*s,top-30*s),(cab[0]-78*s,top-70*s)],(245,200,40),NEGRO,7*s)
+        for k in (-40,0,40): d.circ(cab[0]+k*s,top-14*s,9*s,(210,30,60) if k else (40,120,220),NEGRO,3*s)
+    elif sombrero=='gorro':                                  # gorro de piel (drevlianos)
+        d.ell((cab[0]-80*s,top-70*s,cab[0]+80*s,top+30*s),(120,80,50),NEGRO,7*s)
+        d.rect((cab[0]-92*s,top-4*s,cab[0]+92*s,top+30*s),(200,170,130),NEGRO,6*s,14*s)
+    elif sombrero=='casco':                                  # casco cónico con nasal (soldados de Kiev)
+        d.poly([(cab[0]-84*s,top+20*s),(cab[0]+84*s,top+20*s),(cab[0],top-110*s)],(160,165,175),NEGRO,7*s)
+        d.poly([(cab[0]+10*s,top+16*s),(cab[0]+84*s,top+20*s),(cab[0],top-110*s)],(120,125,135),None)
+        d.rect((cab[0]-90*s,top+8*s,cab[0]+90*s,top+30*s),(190,150,60),NEGRO,5*s); d.rect((cab[0]-8*s,top+24*s,cab[0]+8*s,top+80*s),(160,165,175),NEGRO,4*s)
     elif sombrero=='capucha':
         d.arc((cab[0]-100*s,cab[1]-108*s,cab[0]+100*s,cab[1]+108*s),170,370,26*s,(90,60,40))
         d.arc((cab[0]-113*s,cab[1]-121*s,cab[0]+113*s,cab[1]+121*s),170,370,5*s)
@@ -269,6 +290,7 @@ def esc_carcel(d,t,l,lt):
     d.line([(0,1500),(W,1500)],26,(40,40,45))
 def esc_final(d,t,l,lt):
     esc_juicio(d,t,l,lt); d.text((540,430),TX['final'][0],170,AMARILLO,16); d.text((540,600),TX['final'][1],120,BLANCO,12)
+if g.get('escenas'): exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),g['escenas'])).read(),globals())
 ESC={k[4:]:v for k,v in globals().items() if k.startswith('esc_')}
 
 # ---------------- subtítulos ----------------
@@ -303,7 +325,7 @@ def render(n):
             while ImageFont.truetype(FUENTE,t0).getlength(x)>960: t0-=4
             return t0
         d.text((540,230),a,tam(a)*e,AMARILLO,16); d.text((540,400),b,tam(b)*e,BLANCO,16)
-    elif t<dur-0.6 and L[l]['escena'] not in('final','culpable'): subtitulo(d,t)
+    elif t<dur-0.6 and L[l]['escena'] not in g.get('sin_subtitulos',['final','culpable']): subtitulo(d,t)
     im=im.resize((W,H),Image.LANCZOS)
     # cámara: empuje lento por escena + temblor en el veredicto
     z=1+0.06*min(1,lt/max(.1,FIN[l]-INI[l]))+0.07*max(0,1-lt/0.18)*(l>0); sx=sy=0   # empuje + golpe de zoom en cada corte
@@ -327,7 +349,7 @@ if __name__=='__main__':
     with Pool(4) as pool:
         for fr in pool.imap(render,range(NF),chunksize=6): ff.stdin.write(fr.tobytes())
     ff.stdin.close(); ff.wait()
-    cortes=INI[1:]; golpes=[0.0]+[INI[i]+0.45 for i,l in enumerate(L) if l['escena']=='culpable']+[INI[i] for i,l in enumerate(L) if l['escena'] in('carcel','pregunta')]
+    cortes=INI[1:]; golpes=[0.0]+[INI[i]+0.45 for i,l in enumerate(L) if l['escena']=='culpable']+[INI[i] for i,l in enumerate(L) if l['escena'] in('carcel','pregunta') or (l.get('golpe') and i)]
     ent=['-i',VOZ]; filt=[]; k=1
     for j,c in enumerate(cortes): ent+=['-i',f'{SFX}/swish_soft_{j%2+1}.mp3']; filt.append(f'[{k+1}]adelay={int(max(0,c-0.1)*1000)}:all=1,volume=0.4[s{k}]'); k+=1
     for j,c in enumerate(golpes): ent+=['-i',f'{SFX}/impact_hit_{j%2+1}.mp3']; filt.append(f'[{k+1}]adelay={int(c*1000)}:all=1,volume=0.6[s{k}]'); k+=1
