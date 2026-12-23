@@ -1,0 +1,11 @@
+{
+ "titulo": "Tus nudillos te dicen cuántos días tiene cada mes",
+ "voz": "Liam (TX3LPaxmHKxFdv7VOQHJ), eleven_v4, [excited], stability .5, similarity .85 — igual que truco-once",
+ "lineas": [
+  {"texto": "¿Cuántos años tenías cuando descubriste que tus nudillos te dicen cuántos días tiene cada mes?"},
+  {"texto": "Cierra el puño. Nudillo: treinta y uno. Hueco: treinta."},
+  {"texto": "Enero, nudillo: treinta y uno. Febrero, hueco: veintiocho. Marzo, nudillo. Abril, hueco. Mayo. Junio. Julio."},
+  {"texto": "Y agosto vuelve al primer nudillo: treinta y uno. ¡Listo!"},
+  {"texto": "Ahora tú: ¿cuántos días tiene noviembre?"}
+ ]
+}
