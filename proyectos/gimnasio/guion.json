@@ -1,0 +1,15 @@
+{
+ "titulo": "¿Otra vez lo dejas para el lunes?",
+ "voz": "Liam (TX3LPaxmHKxFdv7VOQHJ), eleven_v4, stability .5, similarity .85; etiquetas [shouting]/[excited] por frase (muestra probada)",
+ "lineas": [
+  {"tag": "shouting", "texto": "¿Otra vez lo dejas para el lunes?"},
+  {"tag": "shouting", "texto": "Llevas meses diciendo: «el lunes empiezo». ¿Y qué ha cambiado? Nada."},
+  {"tag": "excited",  "texto": "Mientras tú estás tirado en el sofá, mirando el móvil…"},
+  {"tag": "shouting", "texto": "otros están en el gimnasio. Sudando. Construyendo el cuerpo que tú solo ves en vídeos."},
+  {"tag": "shouting", "texto": "¿Y piensas rendirte? ¡Rendirse no es una opción!"},
+  {"tag": "shouting", "texto": "Porque si lo dejas hoy, el esfuerzo de ayer no habrá servido para nada."},
+  {"tag": "shouting", "texto": "Nadie va a venir a levantarte de ese sofá. Nadie."},
+  {"tag": "shouting", "texto": "Así que levántate. Coge la mochila. Y vete. ¡Hoy! No el lunes."},
+  {"tag": "excited",  "texto": "Guarda este vídeo para el día que no tengas ganas."}
+ ]
+}
