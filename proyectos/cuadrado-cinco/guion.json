@@ -1,0 +1,12 @@
+{
+ "titulo": "Multiplica cualquier número acabado en 5 por sí mismo en 2 segundos",
+ "voz": "Liam (TX3LPaxmHKxFdv7VOQHJ), eleven_v4, [excited], stability .5, similarity .85 — igual que truco-once",
+ "comprobacion": "35×35=1225 · 75×75=5625 · 85×85=7225 (respuesta del reto, no se dice)",
+ "lineas": [
+  {"texto": "¿Cuántos años tenías cuando descubriste que puedes multiplicar treinta y cinco por treinta y cinco en dos segundos?"},
+  {"texto": "Quita el cinco: te queda un tres. Multiplícalo por el siguiente: tres por cuatro, doce."},
+  {"texto": "Pega un veinticinco detrás: mil doscientos veinticinco. ¡Listo!"},
+  {"texto": "Funciona con cualquiera que acabe en cinco. Setenta y cinco: siete por ocho, cincuenta y seis… cinco mil seiscientos veinticinco."},
+  {"texto": "Ahora tú: ¿ochenta y cinco por ochenta y cinco?"}
+ ]
+}
