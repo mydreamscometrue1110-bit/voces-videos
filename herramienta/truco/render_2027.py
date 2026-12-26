@@ -17,7 +17,7 @@ from render_movil import P_PIE, P_MOVIL, P_ARRIBA, muneco, mezcla_pose, corazon,
 SUELO = 1350
 render_truco.SUELO_Y = SUELO
 FILA = SUELO                      # fila del público (delante)
-SH, SC = .85, .75                # escala héroe / público
+SH, SC = .85, .85                # escala héroe / público
 GRIS = (165, 165, 165)
 AZUL_T = (40, 120, 235)
 
@@ -27,8 +27,8 @@ FECHAS = [("DIC", 27, 0.0), ("DIC", 28, 2.2), ("DIC", 29, 3.0), ("DIC", 30, 3.7)
 T_ENE = 5.4
 PASOS = [1.0] + [f[2] for f in FECHAS[1:]]          # el héroe sube un escalón por fecha (empieza HOY)
 NPASO = len(PASOS)
-SW, SRISE, SX0 = 44, 52, 400
-XC = [75, 190, 305]                  # público
+SW, SRISE, SX0 = 42, 52, 330
+XC = [72, 172, 272]                  # público
 CAE = [8.2, 8.8, 9.6]
 ORDEN = [1, 0, 2]                          # quién cae en cada fecha
 T_TXT1, T_TXT2, T_TXT3 = 12.1, 12.8, 13.6
@@ -165,7 +165,7 @@ def main():
             ty_tag = PC["hd"][1] - 50
             pop = 1 + .25 * (1 - ease_out((t - jcae - .55) / .25)) if tag == "2028" else 1
             if tag == "¡2027!": pop = 1 + .2 * (1 - ease_out((t - T_ENE) / .25))
-            etiqueta(capa, PC["hd"][0], ty_tag, tag, tcol, 1, 1.0 * pop)
+            etiqueta(capa, PC["hd"][0], ty_tag, tag, tcol, 1, 1.15 * pop)
 
         # ---- fuegos artificiales ----
         for (tf, fx, fy, fc) in fuegos:
@@ -204,6 +204,17 @@ def main():
             if False:
                 texto_centro(capa, "HOY", cx + 190, 230, 44, ORO, clamp((t - .15) / .2) * (1 - clamp((t - 2.0) / .2)), fnt=F_BLACK)
 
+        # ---- remate: bocadillo «EMPIEZO EN 2028» sobre el público ----
+        TB = CAE[-1] + .5
+        if t >= TB:
+            k = back_out((t - TB) / .3)
+            bx, by = 165, 985
+            bw, bh = 300 * k, 150 * k
+            if k > .05:
+                d.rounded_rectangle([bx - bw / 2, by - bh / 2, bx + bw / 2, by + bh / 2], 28 * k, fill=(250, 250, 250, 255))
+                d.polygon([(bx - 20 * k, by + bh / 2 - 2), (bx + 25 * k, by + bh / 2 - 2), (bx - 35 * k, by + bh / 2 + 45 * k)], fill=(250, 250, 250, 255))
+                texto_centro(capa, "«EMPIEZO", bx, by - 30 * k, 48, (30, 30, 30), 1, escala=max(k, .01))
+                texto_centro(capa, "EN 2028»", bx, by + 30 * k, 52, ROJO, 1, escala=max(k, .01))
         # ---- textos ----
         aT = (1 - clamp((t - 2.6) / .3))
         if aT > 0:
@@ -214,7 +225,7 @@ def main():
                 texto_centro(capa, txt, W / 2, y, sz, c, clamp((t - ts) / .1), escala=max(k, .01))
                 if c == ORO: texto_centro(glow, txt, W / 2, y, sz, ORO, .7, escala=max(k, .01))
         if t >= T_TXT3:
-            texto_centro(capa, "Comenta HOY si empiezas", W / 2, 490, 48, (210, 210, 210), clamp((t - T_TXT3) / .25), fnt=F_BOLD)
+            texto_centro(capa, "Comenta HOY si empiezas", 420, 490, 46, (210, 210, 210), clamp((t - T_TXT3) / .25), fnt=F_BOLD)
 
         g = glow.filter(ImageFilter.GaussianBlur(20))
         im.alpha_composite(g); im.alpha_composite(g)

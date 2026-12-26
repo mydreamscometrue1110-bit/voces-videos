@@ -4,6 +4,8 @@ Referencia: @stickstrive_shorts «I'll start in 2027» — 4,35 M vistas con ~6.
 
 - `video-sin-musica.mp4` + sonido en tendencia (recomendado) · `video.mp4` con música propia.
 
+**Portada:** el fotograma del segundo ~11,8 (calendario 21 ENE, bocadillo «EMPIEZO EN 2028», héroe arriba) — `portada.jpg`. En «Editar portada» elige ese momento y añade el texto «¿2027 o HOY?».
+
 **Descripción:**
 «Empiezo en 2027» … y en febrero «empiezo en 2028». Tú empieza hoy 👇
 
