@@ -19,3 +19,17 @@ Búsquedas: «truco matemático», «cálculo mental truco», «truco que no te 
 - Lo que más se guarda es el cuerpo/salud (plancha 596 k guardados, brazo 433 k).
 - Duran 30–80 s, más que los nuestros (17–33 s).
 - Los de mates que funcionan terminan con una pregunta directa al espectador (comentarios).
+
+## Nicho motivación con muñecos (segunda búsqueda)
+| Visitas | Duración | Cuenta | Voz |
+|---|---|---|---|
+| 17,8 M | 14 s | @trapzd.true «Motivation fades fast» (Motivación / Disciplina / Obsesión en barras) | sin voz |
+| 12,5 M | 42 s | @bioeat1 «Motivation vs Discipline» | sin voz |
+| 11,8 M | 63 s | @sticklinemind | sin voz |
+| 8,4 M | 26 s | @youcookit0 «Discipline beats everything» (DAY 1 → DAY 365, escaleras HYPE/EGO/TALENT/DISCIPLINE) | sin voz |
+| 8,0 M | 31 s | @bradpit_tm «Mentality» | sin voz |
+| 6,7 M | 21 s | @moneyinmono (montón de monedas jefe/trabajador) | sin voz |
+| 11,3 M | 18 s | @focusmode_ (cita en español) | voz |
+| 2,1 M | 25 s | @marpesthetic «Deja el teléfono» | voz gritando |
+
+Patrón: fondo negro, muñecos blancos, comparación con etiquetas cortas, historia visual con desenlace, música en tendencia, sin narración.
