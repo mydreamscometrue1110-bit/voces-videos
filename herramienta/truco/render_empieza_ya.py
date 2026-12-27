@@ -38,7 +38,7 @@ GUION = [
     ("Pero ¿sabes qué no está bien?", "cima0"),
     ("No intentarlo.", "cima"),
 ]
-PAUSA = .3
+PAUSA = .16
 ZS = 62
 
 

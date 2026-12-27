@@ -35,7 +35,7 @@ GUION = [
     ("Haz que este capítulo de tu vida sea tan bueno que todo lo que pasaste por fin tenga sentido.",
      {"capítulo", "bueno", "sentido."}, "libro"),
 ]
-PAUSA = .3
+PAUSA = .16
 
 
 # ---------------- voz ----------------
