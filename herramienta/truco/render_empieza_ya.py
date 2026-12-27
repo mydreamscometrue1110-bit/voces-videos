@@ -43,18 +43,16 @@ ZS = 62
 
 
 def voz(P):
-    from piper import PiperVoice, SynthesisConfig
-    v = PiperVoice.load(str(VOZ))
-    cfg = SynthesisConfig(length_scale=1.0, noise_scale=.6, noise_w_scale=.7)
+    from voz_edge import sintetizar
     sr = 44100; trozos = []; t = .5; esc = []
     for k, (txt, _) in enumerate(GUION):
-        raw = P / f"voz_{k}.wav"
-        with wave.open(str(raw), "wb") as w: v.synthesize_wav(txt.replace("«", "").replace("»", ""), w, syn_config=cfg)
+        raw = P / f"voz_{k}.mp3"
+        sintetizar(txt, raw)
         grave = P / f"voz_{k}_g.wav"
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), "-af",
-                        "asetrate=22050*0.87,aresample=44100,atempo=1.1,silenceremove=start_periods=1:start_threshold=-45dB,"
+                        "aresample=44100,silenceremove=start_periods=1:start_threshold=-45dB,"
                         "areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
-                        "equalizer=f=110:t=q:w=1:g=5,equalizer=f=3500:t=q:w=1:g=2,acompressor=threshold=-20dB:ratio=3:attack=5:release=80",
+                        "equalizer=f=120:t=q:w=1:g=4,equalizer=f=3000:t=q:w=1:g=2,acompressor=threshold=-20dB:ratio=3:attack=5:release=80,aecho=0.8:0.6:35|60:0.12|0.07",
                         "-ar", str(sr), "-ac", "1", str(grave)], check=True)
         x = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(grave), "-f", "f32le", "-"], capture_output=True).stdout, np.float32)
         raw.unlink(); grave.unlink()
