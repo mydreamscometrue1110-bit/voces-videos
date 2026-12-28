@@ -23,9 +23,9 @@ GUION = [
     ("¿No estás cansado de vivir la misma vida de siempre que vive todo el mundo?", "rueda"),
     ("¿Y no te da miedo vivir así el resto de tu vida?", "reloj"),
     ("Así que más vale que empieces ya.", "reloj2"),
-    ("Y no es «empiezo mañana».", "cal1"),
-    ("No es «empiezo la semana que viene».", "cal2"),
-    ("No es «empiezo el mes que viene».", "cal3"),
+    ("Y no es: «empiezo mañana».", "cal1"),
+    ("No es: «empiezo la semana que viene».", "cal2"),
+    ("No es: «empiezo el mes que viene».", "cal3"),
     ("Tienes que empezar ya. ¿Por qué?", "rompe"),
     ("Porque siempre va a haber problemas.", "muro1"),
     ("Siempre va a haber obstáculos.", "muro2"),
@@ -38,7 +38,7 @@ GUION = [
     ("Pero ¿sabes qué no está bien?", "cima0"),
     ("No intentarlo.", "cima"),
 ]
-PAUSA = .16
+PAUSA = .1
 ZS = 62
 
 
@@ -57,7 +57,7 @@ def voz(P):
         x = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(grave), "-f", "f32le", "-"], capture_output=True).stdout, np.float32)
         raw.unlink(); grave.unlink()
         esc.append((t, t + len(x) / sr)); trozos.append((t, x))
-        t += len(x) / sr + PAUSA + (.5 if k in (0, 4, 8, 12, 17) else 0)
+        t += len(x) / sr + PAUSA + (.22 if k in (0, 4, 8, 12, 17) else 0)
     return esc, trozos, t + 1.8
 
 

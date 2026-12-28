@@ -1,10 +1,18 @@
 """Voz neuronal de Microsoft (gratis, muy fluida) para las locuciones. Pasa por el proxy del entorno."""
-import asyncio, os, time
+import asyncio, hashlib, os, subprocess, time
+from pathlib import Path
+
+CACHE_CB = Path(__file__).parent / "voces_cb"   # locuciones de Chatterbox (voz tipo Brian) ya verificadas
 
 VOZ = "en-US-AndrewMultilingualNeural"   # narrador tipo viral; habla español con fluidez
 
 
 def sintetizar(texto, salida, voz=VOZ, rate="+2%", pitch="-4Hz"):
+    limpio = texto.replace("«", "").replace("»", "").replace("…", ",")
+    cb = CACHE_CB / (hashlib.md5(limpio.encode()).hexdigest()[:12] + ".wav")
+    if cb.exists():
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(cb), "-af", "atempo=1.2", str(salida)], check=True)
+        return
     import edge_tts
     os.environ.setdefault("SSL_CERT_FILE", "/root/.ccr/ca-bundle.crt")
     px = os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy")
