@@ -31,7 +31,7 @@ const W=540,H=960;
 const renderer=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});
 renderer.setPixelRatio(2);renderer.setSize(W,H);
 renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
-renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=0.92;
+renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.0;
 document.body.prepend(renderer.domElement);
 
 // ---------- rng determinista
@@ -41,25 +41,25 @@ const scene=new THREE.Scene();
 const camera=new THREE.PerspectiveCamera(55,W/H,0.1,900);
 
 // cielo con degradado + sol
-const skyMat=new THREE.ShaderMaterial({side:THREE.BackSide,depthWrite:false,uniforms:{sun:{value:new THREE.Vector3(-0.5,0.16,-1).normalize()},k:{value:1}},
+const skyMat=new THREE.ShaderMaterial({side:THREE.BackSide,depthWrite:false,uniforms:{sun:{value:new THREE.Vector3(-0.4,0.75,-0.6).normalize()},k:{value:1}},
 vertexShader:`varying vec3 vd;void main(){vd=normalize(position);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);gl_Position.z=gl_Position.w;}`,
 fragmentShader:`varying vec3 vd;uniform vec3 sun;uniform float k;void main(){float h=vd.y;
-vec3 top=vec3(.10,.13,.42),mid=vec3(.75,.30,.38),low=vec3(.95,.48,.26);
+vec3 top=vec3(.12,.38,.95),mid=vec3(.38,.66,1.0),low=vec3(.78,.9,1.0);
 vec3 c=mix(low,mid,smoothstep(-.05,.12,h));c=mix(c,top,smoothstep(.1,.6,h));
-float s=max(dot(vd,sun),0.);c+=vec3(1.,.75,.45)*pow(s,400.)*5.+vec3(1.,.45,.2)*pow(s,10.)*.35;
+float s=max(dot(vd,sun),0.);c+=vec3(1.,1.,.95)*pow(s,500.)*4.+vec3(1.,.95,.8)*pow(s,12.)*.25;
 gl_FragColor=vec4(c*k,1.);}`});
 const sky=new THREE.Mesh(new THREE.SphereGeometry(800,32,16),skyMat);scene.add(sky);
-scene.fog=new THREE.Fog(0xb8604a,120,560);
+scene.fog=new THREE.Fog(0xbfe0ff,150,600);
 
-const hemi=new THREE.HemisphereLight(0xffd2b0,0x3a2a50,0.9);scene.add(hemi);
-const sunL=new THREE.DirectionalLight(0xffc59a,3.2);sunL.position.set(-60,40,-90);
+const hemi=new THREE.HemisphereLight(0xcfe8ff,0x6a8a50,1.1);scene.add(hemi);
+const sunL=new THREE.DirectionalLight(0xfff6ea,2.6);sunL.position.set(-50,90,-60);
 sunL.castShadow=true;sunL.shadow.mapSize.set(2048,2048);
 Object.assign(sunL.shadow.camera,{left:-90,right:90,top:90,bottom:-90,near:1,far:300});sunL.shadow.bias=-0.0006;sunL.shadow.normalBias=0.03;
 scene.add(sunL);
 
 const blocks=[]; // {mesh, final:Vector3, delay}
 const box=new THREE.BoxGeometry(1,1,1);
-function mat(c,e=0){return new THREE.MeshStandardMaterial({color:c,roughness:.82,metalness:0,emissive:e?c:0,emissiveIntensity:e})}
+function mat(c,e=0){return new THREE.MeshPhysicalMaterial({color:c,roughness:.42,metalness:0,clearcoat:.35,clearcoatRoughness:.3,emissive:e?c:0,emissiveIntensity:e})}
 function addBox(x,y,z,w,h,d,color,opt={}){
   const m=new THREE.Mesh(box,opt.mat||mat(color));m.scale.set(w,h,d);m.position.set(x,y,z);
   m.castShadow=opt.cast!==false;m.receiveShadow=true;scene.add(m);
@@ -79,8 +79,8 @@ function tree(x,y,z,dl){addBox(x,y+1.5,z,.8,3,.8,0x7a4a2a,{delay:dl});
 seed=7;
 island(0,0,0,14,14,0); tree(-4,0.5,3,.1); tree(4.5,0.5,-3.5,.15);
 const course=[ // plataformas del obby
- [0,1,-12,4,1,4,0xff5d5d],[0,2,-19,3,1,3,0xffb13b],[4,3,-25,3,1,3,0x4cc9f0],[-1,4,-31,3,1,3,0xb388ff],
- [0,4.5,-40,8,1,8,0xe8e3d9],[0,6,-50,3,1,3,0xff5d5d],[-5,7,-55,3,1,3,0xffb13b],[-5,8,-62,3,1,3,0x4cc9f0],
+ [0,1,-12,4,1,4,0xff2e2e],[0,2,-19,3,1,3,0xffc400],[4,3,-25,3,1,3,0x00a8ff],[-1,4,-31,3,1,3,0x9b4dff],
+ [0,4.5,-40,8,1,8,0xf2f2f2],[0,6,-50,3,1,3,0xff2e2e],[-5,7,-55,3,1,3,0xffc400],[-5,8,-62,3,1,3,0x00a8ff],
  [-5,8,-70,6,1,6,0x6cc24a]];
 course.forEach((p,i)=>addBox(p[0],p[1],p[2],p[3],p[4],p[5],p[6],{delay:.2+i*.07}));
 // barra giratoria
@@ -92,13 +92,15 @@ island(-5,26,-92,10,10,1.1); tree(-8,26.5,-89,1.2);
 for(let i=0;i<5;i++)addBox(-3,27+i*1.0,-94,2,1,2,0xe8e3d9,{delay:1.2+i*.03});
 addBox(-3,33.5,-94,.25,4,.25,0xffffff,{delay:1.35});
 const flag=addBox(-2,34.6,-94,1.8,1.1,.1,0xff8a3d,{delay:1.4,mat:mat(0xff8a3d,.4)});
+// checkpoints de neón
+[[0,1.55,-12],[0,4.05,-40],[-5,26.55,-90]].forEach((p,i)=>addBox(p[0],p[1],p[2],2.2,.15,2.2,0x2bff6a,{delay:1+i*.05,mat:mat(0x2bff6a,1.4),cast:false}));
 // islas lejanas y nubes
 seed=99;
 for(let i=0;i<14;i++){const a=rnd()*Math.PI*2,r=70+rnd()*110;const x=Math.cos(a)*r,z=Math.sin(a)*r-40,y=-10+rnd()*40;
   island(x,y,z,6+rnd()*10,6+rnd()*10,1.3+rnd()*.5); if(rnd()<.7)tree(x,y+.5,z,1.6);}
 const clouds=[];
 for(let i=0;i<22;i++){const g=new THREE.Group();const cx=(rnd()-.5)*320,cy=18+rnd()*40,cz=-40+(rnd()-.5)*300;
-  const n=3+Math.floor(rnd()*4);for(let j=0;j<n;j++){const m=new THREE.Mesh(box,new THREE.MeshStandardMaterial({color:0xffffff,roughness:1,emissive:0xffb38a,emissiveIntensity:.15}));
+  const n=3+Math.floor(rnd()*4);for(let j=0;j<n;j++){const m=new THREE.Mesh(box,new THREE.MeshStandardMaterial({color:0xffffff,roughness:1,emissive:0xffffff,emissiveIntensity:.6}));
   m.scale.set(6+rnd()*8,2+rnd()*2,4+rnd()*6);m.position.set(j*5-n*2.5,rnd()*2,rnd()*3);g.add(m);}
   g.position.set(cx,cy,cz);scene.add(g);clouds.push(g);}
 // lava
@@ -108,8 +110,8 @@ fragmentShader:`varying vec2 vu;uniform float t;
 float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5);}
 float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+1.),f.x),f.y);}
 void main(){vec2 p=vu*.08;float v=n(p+t*.15)*.6+n(p*2.3-t*.1)*.3+n(p*5.+t*.3)*.1;
-vec3 c=mix(vec3(.16,.01,0.),vec3(.9,.25,.02),smoothstep(.45,.8,v));c=mix(c,vec3(1.,.75,.3),smoothstep(.82,.97,v));
-gl_FragColor=vec4(c*1.1,1.);}`});
+vec3 c=mix(vec3(.85,.12,.05),vec3(1.,.38,.08),smoothstep(.4,.75,v));c=mix(c,vec3(1.,.8,.35),smoothstep(.85,.97,v));
+gl_FragColor=vec4(c*1.0,1.);}`});
 const lava=new THREE.Mesh(new THREE.PlaneGeometry(500,500,80,80),lavaMat);lava.rotation.x=-Math.PI/2;lava.position.y=-30;scene.add(lava);
 
 // monedas
@@ -131,7 +133,7 @@ hero.scale.setScalar(.75);scene.add(hero);
 // ---------- composición
 const composer=new EffectComposer(renderer);
 composer.addPass(new RenderPass(scene,camera));
-const bloom=new UnrealBloomPass(new THREE.Vector2(W,H),0.45,0.55,0.88);composer.addPass(bloom);
+const bloom=new UnrealBloomPass(new THREE.Vector2(W,H),0.3,0.5,0.92);composer.addPass(bloom);
 composer.addPass(new OutputPass());
 
 // ---------- utilidades
@@ -168,7 +170,7 @@ function setStage(mode){ // 0 alambre,1 luz,2 sombras,3 completo
   sunL.castShadow = mode>=2;
   sky.visible = mode>=3; scene.fog = mode>=3 ? FOG : null;
   scene.background = mode>=3 ? null : new THREE.Color(mode===0?0x050507:0x0c0c12);
-  bloom.strength = mode>=3 ? .45 : (mode===0?.9:.25);
+  bloom.strength = mode>=3 ? .3 : (mode===0?.9:.25);
   hemi.intensity = mode===0?0:(mode===1?.35:.9);
   lava.visible = mode>=1; clouds.forEach(c=>c.visible=mode>=3);
 }
