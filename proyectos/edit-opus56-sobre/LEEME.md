@@ -6,3 +6,6 @@ Datos en pantalla: Opus 5.6 salió el 21-12-2026, tiene 1M de tokens de contexto
 
 ## Versión 3D
 `escenas3d.html` sustituye en 3D cuatro escenas: 21 de diciembre (fotogramas 300–405), iris (600–690), catedral (690–810) y estrellas (1158–1212). Para montarla: se extraen los fotogramas de la parte 2D numerados desde 150, se sobrescriben con los de la pelea (0–149) y con los 3D, y se codifica todo junto.
+
+## Pelea cinematográfica (v2)
+`pelea2.html`: plano 16:9 dentro del vertical, bosque denso, contraluz, desenfoque de fondo, etalonaje, viñeta y grano. Se renderiza con motion blur usando 4 subfotogramas por fotograma (`node cap_mb.js 0 150 mb`) y se promedian con `python3 avg_mb.py mb destino`.
