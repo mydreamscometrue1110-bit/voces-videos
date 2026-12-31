@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:IB;src:url(InterDisplay-Black.otf)}
+html,body{margin:0;background:#000;overflow:hidden;width:540px;height:960px}
+canvas{position:absolute;left:0;top:0}
+#top{position:absolute;left:0;right:0;top:120px;text-align:center;font-family:IB;font-size:40px;color:#fff;
+ text-shadow:0 3px 14px rgba(0,0,0,.8),0 0 2px #000;letter-spacing:-.5px}
+#flash{position:absolute;inset:0;background:#fff;opacity:0}
+#tint{position:absolute;inset:0;background:#7a3cff;mix-blend-mode:soft-light;opacity:0}
+</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<div id="tint"></div><div id="top"></div><div id="flash"></div>
+<script type="module">
+import * as THREE from 'three';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+const W=540,H=960;
+const R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});
+R.setPixelRatio(2);R.setSize(W,H);R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;
+R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.0;
+document.body.prepend(R.domElement);
+let seed=3;const rnd=()=>{seed=(seed*16807)%2147483647;return (seed-1)/2147483646};
+const S=new THREE.Scene();
+const FOGC=new THREE.Color(0x98a596);
+S.background=FOGC.clone();S.fog=new THREE.FogExp2(FOGC.clone(),0.034);
+const cam=new THREE.PerspectiveCamera(50,W/H,.1,300);
+const hemi=new THREE.HemisphereLight(0xdfe8d8,0x2e3a26,1.1);S.add(hemi);
+const sun=new THREE.DirectionalLight(0xfff1d6,2.4);sun.position.set(-12,25,-8);sun.castShadow=true;
+sun.shadow.mapSize.set(2048,2048);Object.assign(sun.shadow.camera,{left:-20,right:20,top:20,bottom:-20});S.add(sun);
+// suelo
+const g=new THREE.Mesh(new THREE.PlaneGeometry(200,200),new THREE.MeshStandardMaterial({color:0x3d5a2c,roughness:1}));
+g.rotation.x=-Math.PI/2;g.receiveShadow=true;S.add(g);
+// hierba (instanciada)
+const gb=new THREE.BoxGeometry(.08,.5,.08);gb.translate(0,.25,0);
+const grass=new THREE.InstancedMesh(gb,new THREE.MeshStandardMaterial({color:0x5f8a3a,roughness:1}),5000);
+const M=new THREE.Matrix4(),Q=new THREE.Quaternion(),E=new THREE.Euler(),P=new THREE.Vector3(),SC=new THREE.Vector3();
+for(let i=0;i<5000;i++){P.set((rnd()-.5)*40,0,(rnd()-.5)*40);E.set((rnd()-.5)*.5,rnd()*6,(rnd()-.5)*.5);Q.setFromEuler(E);const s=.6+rnd()*1.2;SC.set(1,s,1);M.compose(P,Q,SC);grass.setMatrixAt(i,M);}
+grass.receiveShadow=true;S.add(grass);
+// árboles
+const trunkM=new THREE.MeshStandardMaterial({color:0x3b2f25,roughness:1});const leafM=new THREE.MeshStandardMaterial({color:0x2f4a2a,roughness:1});
+for(let i=0;i<60;i++){const x=(rnd()-.5)*50,z=-4-rnd()*30;const h=10+rnd()*8,w=.5+rnd()*.7;
+ const t=new THREE.Mesh(new THREE.CylinderGeometry(w*.8,w,h,8),trunkM);t.position.set(x,h/2,z);t.castShadow=true;S.add(t);
+ const l=new THREE.Mesh(new THREE.SphereGeometry(3+rnd()*2,8,6),leafM);l.position.set(x,h+1,z);l.castShadow=true;S.add(l);}
+// rayos de luz (god rays)
+const rayTex=(()=>{const c=document.createElement('canvas');c.width=64;c.height=256;const x=c.getContext('2d');
+ const gr=x.createLinearGradient(0,0,0,256);gr.addColorStop(0,'rgba(255,250,230,0.9)');gr.addColorStop(1,'rgba(255,250,230,0)');x.fillStyle=gr;x.fillRect(0,0,64,256);
+ const g2=x.createLinearGradient(0,0,64,0);g2.addColorStop(0,'rgba(0,0,0,1)');g2.addColorStop(.5,'rgba(0,0,0,0)');g2.addColorStop(1,'rgba(0,0,0,1)');
+ x.globalCompositeOperation='destination-out';x.fillStyle=g2;x.fillRect(0,0,64,256);return new THREE.CanvasTexture(c);})();
+const rays=[];for(let i=0;i<9;i++){const m=new THREE.Mesh(new THREE.PlaneGeometry(2+rnd()*2,30),new THREE.MeshBasicMaterial({map:rayTex,transparent:true,opacity:.18,blending:THREE.AdditiveBlending,depthWrite:false,side:THREE.DoubleSide,fog:false}));
+ m.position.set((rnd()-.5)*24,12,-4-rnd()*14);m.rotation.set(0,0,-.35);S.add(m);rays.push(m);}
+
+// muñecos
+function fighter(body,accent){const G=new THREE.Group();const mat=c=>new THREE.MeshStandardMaterial({color:c,roughness:.6});
+ const part=(w,h,d,c,x,y,z,pivot)=>{const geo=new THREE.BoxGeometry(w,h,d);if(pivot)geo.translate(0,-h/2+.1,0);const m=new THREE.Mesh(geo,mat(c));m.position.set(x,y,z);m.castShadow=true;G.add(m);return m;};
+ const o={G};o.head=part(1,1,1,body,0,3.15,0);o.torso=part(1.5,1.5,.8,body,0,1.95,0);
+ o.sash=part(1.55,.25,.85,accent,0,1.5,0);
+ o.aL=part(.5,1.4,.5,body,-1,2.6,0,1);o.aR=part(.5,1.4,.5,body,1,2.6,0,1);
+ o.lL=part(.6,1.3,.6,0x5a5a62,-.38,1.25,0,1);o.lR=part(.6,1.3,.6,0x5a5a62,.38,1.25,0,1);
+ const eye=new THREE.MeshBasicMaterial({color:accent});
+ for(const x of [-.22,.22]){const e=new THREE.Mesh(new THREE.BoxGeometry(.14,.1,.04),eye);e.position.set(x,3.25,.51);G.add(e);}
+ S.add(G);return o;}
+const A=fighter(0xeeeeee,0xff2a2a),B=fighter(0xdedede,0xa45bff);
+const sword=new THREE.Mesh(new THREE.BoxGeometry(.12,2.6,.12),new THREE.MeshStandardMaterial({color:0x222226,metalness:.8,roughness:.3}));
+sword.position.set(0,-1.6,0);A.aR.add(sword);
+
+// VFX
+const slashM=new THREE.MeshBasicMaterial({color:0xff2020,transparent:true,blending:THREE.AdditiveBlending,depthWrite:false,side:THREE.DoubleSide,fog:false});
+const slash=new THREE.Mesh(new THREE.TorusGeometry(2.6,.22,8,64,Math.PI*1.3),slashM);S.add(slash);
+const slash2=new THREE.Mesh(new THREE.TorusGeometry(2.3,.08,6,64,Math.PI*1.3),new THREE.MeshBasicMaterial({color:0xffffff,transparent:true,blending:THREE.AdditiveBlending,depthWrite:false,side:THREE.DoubleSide,fog:false}));S.add(slash2);
+const orbM=new THREE.MeshBasicMaterial({color:0xb070ff,transparent:true,blending:THREE.AdditiveBlending,depthWrite:false,fog:false});
+const orb=new THREE.Mesh(new THREE.SphereGeometry(1,24,16),orbM);S.add(orb);
+const pl=new THREE.PointLight(0x9a50ff,0,30,1.5);S.add(pl);
+const pr=new THREE.PointLight(0xff3020,0,25,1.5);S.add(pr);
+// chispas
+const NS=600;const sp=new THREE.BufferGeometry();const spos=new Float32Array(NS*3);sp.setAttribute('position',new THREE.BufferAttribute(spos,3));
+const sdat=[];seed=11;for(let i=0;i<NS;i++){const th=rnd()*Math.PI*2,ph=Math.acos(2*rnd()-1),v=4+rnd()*14;sdat.push([Math.sin(ph)*Math.cos(th)*v,Math.abs(Math.cos(ph))*v*.8+2,Math.sin(ph)*Math.sin(th)*v,rnd()]);}
+const sparks=new THREE.Points(sp,new THREE.PointsMaterial({color:0xffd27a,size:.12,transparent:true,blending:THREE.AdditiveBlending,depthWrite:false,fog:false}));S.add(sparks);
+function burst(center,t,col,size){sparks.material.color.set(col);sparks.material.size=size;sparks.visible=t>=0&&t<1.2;
+ for(let i=0;i<NS;i++){const d=sdat[i];const tt=t*(.6+d[3]*.6);spos[i*3]=center.x+d[0]*tt;spos[i*3+1]=center.y+d[1]*tt-6*tt*tt;spos[i*3+2]=center.z+d[2]*tt;}
+ sp.attributes.position.needsUpdate=true;sparks.material.opacity=Math.max(0,1-t/1.2);}
+
+const comp=new EffectComposer(R);comp.addPass(new RenderPass(S,cam));
+const bloom=new UnrealBloomPass(new THREE.Vector2(W,H),.9,.6,.75);comp.addPass(bloom);comp.addPass(new OutputPass());
+
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),seg=(t,a,b)=>cl((t-a)/(b-a)),lerp=(a,b,x)=>a+(b-a)*x,eo=x=>1-Math.pow(1-x,3);
+const V=(x,y,z)=>new THREE.Vector3(x,y,z);
+function pose(F,p){F.aL.rotation.set(p.aL||0,0,p.aLz||0);F.aR.rotation.set(p.aR||0,0,p.aRz||0);F.lL.rotation.x=p.lL||0;F.lR.rotation.x=p.lR||0;F.torso.rotation.y=p.tw||0;}
+
+window.renderAt=function(t){
+ // posiciones base: A a la izquierda mirando a +x, B a la derecha mirando a -x
+ let ax=lerp(-7,-1.6,eo(seg(t,.1,.7))),ay=0,bx=1.6,by=0,bRot=0,aRot=0;
+ // golpe 1 (0.6-1.2), impacto 1.0
+ let aPose={aR:lerp(.3,-2.6,seg(t,.1,.6)),aL:.6,lL:-.6,lR:.5};
+ if(t>.6)aPose={aR:lerp(-2.6,1.2,eo(seg(t,.6,.85))),aRz:0,aL:-.4,lL:.4,lR:-.6,tw:-.6};
+ let bPose={aL:-1.4,aR:-1.4,aLz:.4,aRz:-.4,lL:.2,lR:-.2};
+ // B carga energía (2.0-3.2)
+ if(t>1.9){bPose={aL:-2.9,aR:-2.9,aLz:.5,aRz:-.5,lL:.3,lR:-.3};by=lerp(0,1.8,eo(seg(t,2.0,3.0)));}
+ // explosión (3.2): A sale volando
+ if(t>3.2){const u=seg(t,3.2,4.2);ax=lerp(-1.6,-9,eo(u));ay=Math.sin(Math.PI*u)*2.5;aRot=u*5;bPose={aL:-1.2,aR:-1.6,aLz:1.2,aRz:-1.2,lL:.2,lR:-.2};by=lerp(1.8,.4,u);}
+ // A vuelve con tajo giratorio (4.2-5)
+ if(t>4.2){const u=seg(t,4.2,4.8);ax=lerp(-9,-1.8,eo(u));ay=Math.sin(Math.PI*u)*3;aRot=lerp(0,Math.PI*4,eo(u));aPose={aR:-1.6,aRz:1.4,aL:.5,lL:-.8,lR:.6};}
+ A.G.position.set(ax,ay,0);A.G.rotation.set(0,Math.PI/2+aRot,0);B.G.position.set(bx,by,0);B.G.rotation.set(0,-Math.PI/2+bRot,0);
+ pose(A,aPose);pose(B,bPose);
+ // VFX
+ const s1=seg(t,.6,1.1),s2=seg(t,4.3,5.0);
+ slash.visible=slash2.visible=(t>.6&&t<1.15)||(t>4.3);
+ if(t<2){slash.position.set(0,2.4,0);slash.rotation.set(0,Math.PI/2,lerp(-.4,1.9,eo(s1)));slashM.opacity=1-s1;slash.scale.setScalar(1+s1*.4);}
+ else{slash.position.set(ax,2.2,0);slash.rotation.set(Math.PI/2,0,lerp(0,7,eo(s2)));slashM.opacity=.9*(1-s2*.6);slash.scale.setScalar(1+s2*1.2);}
+ slash2.position.copy(slash.position);slash2.rotation.copy(slash.rotation);slash2.scale.copy(slash.scale);slash2.material.opacity=slashM.opacity;
+ pr.position.copy(slash.position);pr.intensity=slash.visible?60*slashM.opacity:0;
+ const charge=seg(t,2.0,3.2);orb.visible=t>2&&t<3.7;orb.position.set(bx,by+4.6,0);
+ const ob=t<3.2?lerp(.2,1.6,charge)*(1+.08*Math.sin(t*40)):lerp(1.6,9,seg(t,3.2,3.7));orb.scale.setScalar(ob);orbM.opacity=t<3.2?.85:1-seg(t,3.2,3.7);
+ pl.position.copy(orb.position);pl.intensity=t>2&&t<3.8?lerp(0,140,charge)*(t<3.2?1:1-seg(t,3.2,3.8)):0;
+ // chispas
+ if(t>=.95&&t<2.1)burst(V(0,2.4,0),t-.95,0xffd27a,.13);else if(t>=3.2&&t<4.4)burst(V(bx,by+4,0),t-3.2,0xd7a8ff,.16);else if(t>=4.65)burst(V(0,2.5,0),t-4.65,0xff6a4a,.14);else sparks.visible=false;
+ // niebla tintada por la energía
+ const pur=t>2&&t<3.9?Math.min(charge*1.2,1)*(t<3.2?1:1-seg(t,3.2,3.9)):0;
+ const fc=FOGC.clone().lerp(new THREE.Color(0x5b3a8c),pur*.85);S.fog.color.copy(fc);S.background.copy(fc);
+ hemi.intensity=lerp(1.1,.5,pur);sun.intensity=lerp(2.4,.8,pur);
+ document.getElementById('tint').style.opacity=pur*.7;
+ rays.forEach((r,i)=>r.material.opacity=.16*(1-pur)+.04*Math.sin(t*2+i));
+ // cámaras
+ let cp,lk,fov=45;
+ if(t<.95){cp=V(lerp(-2,0,t),2.2,lerp(12,11,t));lk=V(-1.5,2.2,0);fov=45;}                 // plano general
+ else if(t<1.9){const u=seg(t,.95,1.9);cp=V(2.5+u,2.8,8-u*.8);lk=V(0,2.4,0);fov=42;}   // primer plano del impacto
+ else if(t<3.2){const u=seg(t,1.9,3.2);cp=V(5-u*2,1+u*1.5,10);lk=V(bx,by+3.6,0);fov=lerp(50,42,u);}   // contrapicado carga
+ else if(t<4.2){const u=seg(t,3.2,4.2);cp=V(-3-u*3,3,11);lk=V(ax,ay+2,0);fov=50;}        // A sale volando
+ else{const u=seg(t,4.2,5);cp=V(-1+u*2,2.6+u,11.5-u*2);lk=V(ax*.5,2.4,0);fov=48;}            // tajo final
+ const shake=(t>.95&&t<1.25)||(t>3.2&&t<3.5)||(t>4.65&&t<4.9)?.18:0;
+ cp.x+=Math.sin(t*97)*shake;cp.y+=Math.cos(t*83)*shake;
+ cam.position.copy(cp);cam.lookAt(lk);cam.fov=fov;cam.updateProjectionMatrix();
+ bloom.strength=.8+pur*.6;
+ comp.render();
+ // texto y flash
+ const top=document.getElementById('top');top.textContent='esto lo ha animado una IA.';top.style.opacity=t<4.6?1:1-seg(t,4.6,4.85);
+ const fl=document.getElementById('flash');let f=0;
+ if(t>.95&&t<1.1)f=.9*(1-seg(t,.95,1.1));if(t>3.2&&t<3.4)f=Math.max(f,.8*(1-seg(t,3.2,3.4)));if(t>4.75)f=seg(t,4.75,5.0);
+ fl.style.opacity=f;
+};
+window.cineListo=true;
+</script></body></html>
