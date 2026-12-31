@@ -18,6 +18,7 @@ import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
 import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
 const W=540,H=960;
 const R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});
 R.setPixelRatio(2);R.setSize(W,H);R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;
@@ -55,7 +56,7 @@ const rays=[];for(let i=0;i<9;i++){const m=new THREE.Mesh(new THREE.PlaneGeometr
 
 // muñecos
 function fighter(body,accent){const G=new THREE.Group();const mat=c=>new THREE.MeshStandardMaterial({color:c,roughness:.6});
- const part=(w,h,d,c,x,y,z,pivot)=>{const geo=new THREE.BoxGeometry(w,h,d);if(pivot)geo.translate(0,-h/2+.1,0);const m=new THREE.Mesh(geo,mat(c));m.position.set(x,y,z);m.castShadow=true;G.add(m);return m;};
+ const part=(w,h,d,c,x,y,z,pivot)=>{const geo=new RoundedBoxGeometry(w,h,d,3,Math.min(w,h,d)*.12);if(pivot)geo.translate(0,-h/2+.1,0);const m=new THREE.Mesh(geo,mat(c));m.position.set(x,y,z);m.castShadow=true;G.add(m);return m;};
  const o={G};o.head=part(1,1,1,body,0,3.15,0);o.torso=part(1.5,1.5,.8,body,0,1.95,0);
  o.sash=part(1.55,.25,.85,accent,0,1.5,0);
  o.aL=part(.5,1.4,.5,body,-1,2.6,0,1);o.aR=part(.5,1.4,.5,body,1,2.6,0,1);
@@ -66,6 +67,16 @@ function fighter(body,accent){const G=new THREE.Group();const mat=c=>new THREE.M
 const A=fighter(0xeeeeee,0xff2a2a),B=fighter(0xdedede,0xa45bff);
 const sword=new THREE.Mesh(new THREE.BoxGeometry(.12,2.6,.12),new THREE.MeshStandardMaterial({color:0x222226,metalness:.8,roughness:.3}));
 sword.position.set(0,-1.6,0);A.aR.add(sword);
+const blade=new THREE.Mesh(new THREE.BoxGeometry(.05,2.4,.14),new THREE.MeshBasicMaterial({color:0xff4a3a}));blade.position.set(0,-.1,0);sword.add(blade);
+const guard=new THREE.Mesh(new THREE.BoxGeometry(.5,.12,.2),new THREE.MeshStandardMaterial({color:0x8a1010,metalness:.6,roughness:.3}));guard.position.set(0,1.2,0);sword.add(guard);
+for(const F of [A,B]){const pad=new THREE.MeshStandardMaterial({color:0x2a2a30,roughness:.5,metalness:.3});
+ for(const x of [-.95,.95]){const s=new THREE.Mesh(new RoundedBoxGeometry(.7,.3,.7,2,.08),pad);s.position.set(x,2.75,0);s.castShadow=true;F.G.add(s);}
+ const visor=new THREE.Mesh(new THREE.BoxGeometry(.8,.22,.06),new THREE.MeshStandardMaterial({color:0x111114,roughness:.2,metalness:.8}));visor.position.set(0,3.25,.5);F.G.add(visor);}
+const dustTex=(()=>{const c=document.createElement('canvas');c.width=c.height=256;const x=c.getContext('2d');const g=x.createRadialGradient(128,128,40,128,128,128);g.addColorStop(0,'rgba(255,255,255,0)');g.addColorStop(.6,'rgba(255,255,255,.8)');g.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=g;x.fillRect(0,0,256,256);return new THREE.CanvasTexture(c);})();
+const dustM=new THREE.MeshBasicMaterial({map:dustTex,color:0xc8bea6,transparent:true,depthWrite:false,side:THREE.DoubleSide});
+const dust=new THREE.Mesh(new THREE.PlaneGeometry(2.6,2.6),dustM);dust.rotation.x=-Math.PI/2;dust.position.y=.08;S.add(dust);
+const trail=[];for(let i=0;i<8;i++){const m=new THREE.Mesh(new THREE.BoxGeometry(.06,2.4,.14),new THREE.MeshBasicMaterial({color:0xff3020,transparent:true,blending:THREE.AdditiveBlending,depthWrite:false}));S.add(m);trail.push(m);}
+const _wp=new THREE.Vector3(),_wq=new THREE.Quaternion();
 
 // VFX
 const slashM=new THREE.MeshBasicMaterial({color:0xff2020,transparent:true,blending:THREE.AdditiveBlending,depthWrite:false,side:THREE.DoubleSide,fog:false});
@@ -105,6 +116,12 @@ window.renderAt=function(t){
  if(t>4.2){const u=seg(t,4.2,4.8);ax=lerp(-9,-1.8,eo(u));ay=Math.sin(Math.PI*u)*3;aRot=lerp(0,Math.PI*4,eo(u));aPose={aR:-1.6,aRz:1.4,aL:.5,lL:-.8,lR:.6};}
  A.G.position.set(ax,ay,0);A.G.rotation.set(0,Math.PI/2+aRot,0);B.G.position.set(bx,by,0);B.G.rotation.set(0,-Math.PI/2+bRot,0);
  pose(A,aPose);pose(B,bPose);
+ {let di=-1,dc=null;for(const [t0,x] of [[.95,0],[3.2,1.6],[4.65,0]]){if(t>=t0&&t<t0+.7){di=t-t0;dc=x;}}
+  dust.visible=di>=0;if(di>=0){dust.position.x=dc;dust.scale.setScalar(1+di*9);dustM.opacity=.35*(1-di/.7);}}
+ window.__hist=window.__hist||{};
+ trail.forEach((m,i)=>{const tt=t-(i+1)*.018;m.visible=false;});
+ if((t>.55&&t<1.0)||(t>4.2&&t<4.9)){A.G.updateMatrixWorld(true);
+  trail.forEach((m,i)=>{const tt=t-(i+1)*.02;const sv=window.renderAt.__pose(tt);m.position.copy(sv.p);m.quaternion.copy(sv.q);m.visible=true;m.material.opacity=.5*(1-i/8);});}
  // VFX
  const s1=seg(t,.6,1.1),s2=seg(t,4.3,5.0);
  slash.visible=slash2.visible=(t>.6&&t<1.15)||(t>4.3);
@@ -141,5 +158,13 @@ window.renderAt=function(t){
  if(t>.95&&t<1.1)f=.9*(1-seg(t,.95,1.1));if(t>3.2&&t<3.4)f=Math.max(f,.8*(1-seg(t,3.2,3.4)));if(t>4.75)f=seg(t,4.75,5.0);
  fl.style.opacity=f;
 };
+window.renderAt.__pose=function(tt){ // posición del filo en un instante anterior (para la estela)
+ let ax=lerp(-7,-1.6,eo(seg(tt,.1,.7))),ay=0,aRot=0;let aR=lerp(.3,-2.6,seg(tt,.1,.6)),aRz=0,tw=0;
+ if(tt>.6){aR=lerp(-2.6,1.2,eo(seg(tt,.6,.85)));tw=-.6;}
+ if(tt>4.2){const u=seg(tt,4.2,4.8);ax=lerp(-9,-1.8,eo(u));ay=Math.sin(Math.PI*u)*3;aRot=lerp(0,Math.PI*4,eo(u));aR=-1.6;aRz=1.4;}
+ const g=new THREE.Object3D();g.position.set(ax,ay,0);g.rotation.set(0,Math.PI/2+aRot,0);
+ const arm=new THREE.Object3D();arm.position.copy(A.aR.position);arm.rotation.set(aR,0,aRz);g.add(arm);
+ const sw=new THREE.Object3D();sw.position.set(0,-1.6,0);arm.add(sw);g.updateMatrixWorld(true);
+ const p=new THREE.Vector3(),q=new THREE.Quaternion();sw.getWorldPosition(p);sw.getWorldQuaternion(q);return {p,q};};
 window.cineListo=true;
 </script></body></html>
