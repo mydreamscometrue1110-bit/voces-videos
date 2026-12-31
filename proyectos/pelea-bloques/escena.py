@@ -617,12 +617,12 @@ def camera(t, pk, pv):
         u = sm(seg(t, 3.4, 4.6)); a = math.radians(lerp(-100, -10, u)); c = Vector((2.3, 0, 1.4))
         pos = c + Vector((math.cos(a) * 6.5, math.sin(a) * 6.5, .3)); tgt = c + Vector((0, 0, .4)); lens = 30; foc = 6.5
     elif t < 6.5:
-        u = seg(t, 4.6, 6.5); pos = lerpv((2.2, -4.8, .35), (3.0, -3.3, .45), u); tgt = Vector((4.6, 0, 2.0)); lens = 26; foc = (pos - Vector((4.6, 0, 1.5))).length
+        u = seg(t, 4.6, 6.5); pos = lerpv((1.0, -7.2, .4), (2.0, -5.6, .5), u); tgt = Vector((4.6, 0, 2.0)); lens = 26; foc = (pos - Vector((4.6, 0, 1.5))).length
     elif t < 8.0:
         k = int((t - 6.5) / .5) % 3
-        if k == 0: pos = Vector((-1.6, -1.7, 2.1)); tgt = Vector((2.4, 0, 1.6)); lens = 35
-        elif k == 1: pos = Vector((1.5, -3.7, 1.2)); tgt = Vector((1.5, 0, 1.6)); lens = 30
-        else: pos = Vector((0.2, -2.2, .45)); tgt = Vector((2.3, 0, 2.0)); lens = 24
+        if k == 0: pos = Vector((-2.6, -3.6, 2.0)); tgt = Vector((2.0, 0, 1.6)); lens = 35
+        elif k == 1: pos = Vector((1.5, -5.6, 1.3)); tgt = Vector((1.5, 0, 1.6)); lens = 30
+        else: pos = Vector((0.4, -3.9, .45)); tgt = Vector((2.0, 0, 2.0)); lens = 24
         foc = (pos - Vector((1.5, 0, 1.6))).length
     elif t < 9.5:
         u = seg(t, 8.0, 9.5); pos = lerpv((0.5, -8.5, 2.0), (-1.5, -10.5, 2.4), u); tgt = Vector((lerp(1.0, -5, u), 0, 1.6)); lens = 26; foc = 9
@@ -630,9 +630,9 @@ def camera(t, pk, pv):
         pos = Vector((-7.5, -6.5, 1.1)); tgt = Vector((kp.x, 0, max(.8, kp.z))); lens = 32; foc = (pos - kp).length
     elif t < 12.8:
         k = int((t - 11.0) / .6)
-        if k == 0: pos = Vector((kp.x - 3, -.9, .3)); tgt = Vector((3, 0, 1.3)); lens = 28; foc = 3.2
+        if k == 0: pos = Vector((kp.x - 4.5, -1.7, .5)); tgt = Vector((3, 0, 1.3)); lens = 28; foc = 4.8
         elif k == 1: pos = Vector((-.5, -3.2, .25)); tgt = Vector((kp.x, 0, 1.2)); lens = 26; foc = (pos - kp).length
-        else: pos = Vector((5.8, .9, .35)); tgt = Vector((kp.x, 0, 1.2)); lens = 30; foc = (pos - kp).length
+        else: pos = Vector((6.6, -2.6, .4)); tgt = Vector((kp.x, 0, 1.2)); lens = 30; foc = (pos - kp).length
     elif t < 14.0:
         pos = Vector((1.5, -8.5, 1.0)); tgt = vp.copy(); lens = 26; foc = (pos - vp).length
     elif t < 15.2:
@@ -676,7 +676,7 @@ def fx(t, tv, pk, pv):
     # aura de carga ámbar (4,6–8,0)
     ch = seg(ta, 4.6, 5.2) * (1 - seg(ta, 8.0, 8.3))
     aura.location = vp + Vector((0, 0, .2)); aura.scale = [1 + .08 * math.sin(tv * 23)] * 3
-    aura_dval.default_value = .12 * ch
+    aura_dval.default_value = .05 * ch
     aura_eval.default_value = ch * (9 + 3 * math.sin(tv * 31))
     for g in fistglow:
         g.hide_render = ch < .05; g.scale = [.6 + ch * .6 + .1 * math.sin(tv * 40)] * 3
